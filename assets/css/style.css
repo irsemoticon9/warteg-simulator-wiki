@@ -402,6 +402,13 @@ h1, h2, h3 { text-wrap: balance; }
   .price-table td { padding: 8px 9px; }
   .price-table.scroll-x { -webkit-overflow-scrolling: touch; }
 }
+/* Header sempit: tombol Install tetap 44x44 tanpa menggeser halaman */
+@media (max-width: 420px) {
+  .masthead-row { gap: 8px; }
+  .brand strong, .brand small { display: none; }
+  .masthead-search { width: min(220px, 40vw); }
+  .install-btn { margin-left: 0; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
