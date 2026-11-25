@@ -172,15 +172,9 @@
     return /iPad|iPhone|iPod/.test(userAgent) || (platform === "MacIntel" && maxTouchPoints > 1);
   }
 
-  function initShortcutHint() {
-    if (navigator.standalone === true) return;
-    var forced = /[?&]shortcut-test=ios(?:[&#]|$)/.test(window.location.search || "");
-    if (!forced && !isIOSDevice(navigator.userAgent, navigator.platform, navigator.maxTouchPoints)) return;
-    var seen = null;
-    try { seen = localStorage.getItem("warteg-wiki-ios-shortcut-hint"); } catch (e) {}
-    if (seen === "1") return;
-
+  function openShortcutModal() {
     var previous = document.activeElement;
+    if (document.getElementById("shortcut-modal")) return;
     document.body.insertAdjacentHTML("beforeend",
       '<div id="shortcut-modal" class="shortcut-modal" role="dialog" aria-modal="true" aria-labelledby="shortcut-title">' +
       '<div class="shortcut-card">' +
@@ -215,6 +209,16 @@
       if (!card.contains(e.target)) close();
     });
     document.addEventListener("keydown", onKeyDown, true);
+  }
+
+  function initShortcutHint() {
+    if (navigator.standalone === true) return;
+    var forced = /[?&]shortcut-test=ios(?:[&#]|$)/.test(window.location.search || "");
+    if (!forced && !isIOSDevice(navigator.userAgent, navigator.platform, navigator.maxTouchPoints)) return;
+    var seen = null;
+    try { seen = localStorage.getItem("warteg-wiki-ios-shortcut-hint"); } catch (e) {}
+    if (seen === "1") return;
+    openShortcutModal();
   }
 
   function initInstallButton() {
