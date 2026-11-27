@@ -121,7 +121,8 @@
 
       <h2>Tabel 25 ikan</h2>
       <p>Harga jual di bawah adalah nilai dari data game v0.2B. Keterangan "semua" berarti ikan
-      bisa muncul di semua fase, musim, atau cuaca.</p>
+      bisa muncul di semua fase, musim, atau cuaca. Versi 0.2C tidak menambah ikan baru, jadi
+      daftar 25 ikan ini tetap lengkap.</p>
       <table class="price-table scroll-x">
         <thead><tr><th>Nama</th><th class="num">Harga Jual</th><th class="num">Kesulitan</th><th>Gerak</th><th class="num">Bobot</th><th>Muncul (fase)</th><th class="num">Ukuran (cm)</th><th>Musim</th><th>Cuaca</th><th>Pancing min.</th><th>Favorit (×2,0)</th></tr></thead>
         <tbody>
@@ -171,6 +172,10 @@
         <li>Pancing dibeli dari Pak Yanto lewat toko pancingnya, yang terbuka dari pilihan dialog beli pancing.</li>
         <li>Kalau kamu punya beberapa pancing, yang dipakai selalu yang levelnya paling tinggi.</li>
       </ul>
+      <p>Pancing yang sudah dibeli bisa dijual lagi ke Pak Yanto seharga <strong>75%</strong> dari
+      harga beli. Aturannya memakai <code>jual_pancing = 0.75</code>, jadi harga jual pancing
+      dihitung dari harga beli dikali 0,75 lalu dibulatkan. Pancing terakhir yang masih kamu
+      miliki tidak bisa dijual.</p>
 
       <h3>Mini-game simpul saat membeli pancing</h3>
       <p>Membeli pancing baru lewat Pak Yanto memakai mini-game simpul:</p>

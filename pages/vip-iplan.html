@@ -81,6 +81,13 @@
         <li>Pembelian langsung dikonfirmasi otomatis setelah sukses.</li>
       </ul>
 
+      <h2>Kartu Mitra Mei</h2>
+      <p>Kartu Mitra Mei memakai flag <code>mei_diskon</code>. Saat flag ini aktif, harga yang
+      dikenakan turun <strong>10%</strong>. Hasilnya dibulatkan ke <strong>ratusan terdekat</strong>,
+      jadi kelipatan Rp 100, mengikuti rumus
+      <code>int(round(harga * (100 - 10) / 100.0 / 100.0)) * 100</code>. Rincian hadiah dan item
+      spesial lainnya ada di halaman <a href="relasi-hadiah.html">Relasi &amp; Kado</a>.</p>
+
       <h2>Special Launch Kit</h2>
       <table class="price-table">
         <thead><tr><th>Hal</th><th>Keterangan</th></tr></thead>
