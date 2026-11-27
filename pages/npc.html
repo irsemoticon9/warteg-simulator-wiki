@@ -118,8 +118,15 @@
           <tr><td>Tirto</td><td>Pagi &amp; Siang: Rabu, Sabtu, Minggu; Malam: Senin, Rabu, Sabtu</td><td>Tidak ada</td></tr>
           <tr><td>Pak Joko</td><td>Malam</td><td>Selasa, Kamis, Minggu</td></tr>
           <tr><td>Bima</td><td>Pagi &amp; Siang: Senin, Selasa, Rabu; Malam: Senin, Rabu, Kamis, Jumat, Sabtu</td><td>Tidak ada</td></tr>
+          <tr><td>Murid (<code>murid_b</code>)</td><td>Belum terbaca</td><td>Belum terbaca</td></tr>
+          <tr><td>Pak Rustam (<code>pemancing_asing</code>)</td><td>Belum terbaca</td><td>Belum terbaca</td></tr>
         </tbody>
       </table>
+      <div class="callout"><b>Nama baru di 0.2C:</b> Murid (<code>murid_b</code>) dan Pak Rustam
+      (<code>pemancing_asing</code>) terbaca langsung dari PackedScene hasil ekspor. Empat scene NPC
+      lainnya hanya berupa entri <code>.tscn.remap</code> tanpa nama tampil yang terbaca, jadi tidak
+      dimasukkan ke daftar ini.
+      Keduanya terbaca sebagai NPC dari PackedScene; apakah mereka mampir sebagai pelanggan belum bisa dipastikan.</div>
       <ul>
         <li>Tirto <strong>bisa</strong> jadi tamu warung; selain itu dia menjual Vitamin di
         Puskesmas hanya saat dia sedang berada di dalam.</li>
@@ -169,6 +176,21 @@
       <p>Ada juga <strong>obrolan khusus</strong> yang baru aktif setelah cutscene tertentu
       selesai. Nada bicara Bu Yani berubah setelah urusan di Puskesmas tuntas, misalnya.
       Pilihanmu saat cutscene tawar-menawar juga ikut menentukan siapa yang dia bela.</p>
+
+      <h2>Status salting dan malu</h2>
+      <p>Untuk warga romantis, poin relasi juga mengubah gaya obrolan. Berdasarkan
+      <code>npc_malu.gd</code>, status <strong>salting</strong> mulai aktif pada poin
+      <strong>60</strong>, lalu berganti jadi <strong>malu</strong> pada poin <strong>80</strong>.
+      Status ini hanya dipakai kalau gender pemain cocok dengan gate warga itu. Daftar kalimatnya
+      ada di <code>npc_data.gd</code>, dengan varian umum dan varian menurut fase Pagi, Siang, atau
+      Malam.</p>
+      <ul>
+        <li>Bima, salting: <em>"Kopi buatanku makin enak ya. Katanya. Orang bilang. Bukan kamu yang bilang... tapi kamu boleh bilang."</em></li>
+        <li>Bima, malu: <em>"Aku nggak pandai ngomong. Tapi kalau kamu di sini aku... ya, nggak mau kamu pergi dulu."</em></li>
+      </ul>
+      <p>Kedua contoh di atas terbaca dari kunci <code>obrolan_salting</code> dan
+      <code>obrolan_malu</code> untuk <code>bima</code> di <code>npc_data.gd</code>. Ambang statusnya
+      berasal dari <code>npc_malu.gd</code>.</p>
     </div>
   </article>
 
