@@ -160,7 +160,7 @@
       html += '<a href="#' + h.id + '">' + h.textContent + "</a>";
     });
     note.innerHTML = html + "</nav>" +
-      '<div class="rail-note"><b>Sumber:</b> dipanen langsung dari kode game v0.2C (decompile). Angka adalah nilai asli, bukan perkiraan.</div>';
+      '<div class="rail-note"><b>Sumber:</b> dipanen langsung dari kode game v0.2D (decompile). Angka adalah nilai asli, bukan perkiraan.</div>';
     var links = note.querySelectorAll("nav a");
     var obs = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
