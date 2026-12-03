@@ -1,15 +1,15 @@
 # Warteg Simulator Wiki (Unofficial)
 
-Wiki fan-made berisi panduan Warteg Simulator versi 0.2D (kode versi 35, paket
+Wiki fan-made berisi panduan Warteg Simulator versi 0.2E (kode versi 38, paket
 `com.wartegsim.perlium`). Semua angka diambil dari hasil membongkar APK yang
 terpasang, bukan perkiraan. Wiki ini berisi 20 halaman panduan dan dibuat dengan
 bantuan AI.
 
 Sumber data: `base.apk` + `split_assetPackInstallTime.apk` dari perangkat MuMu. Keduanya
 dibongkar dengan jadx (untuk manifest) dan Godot RE Tools (untuk aset dan
-GDScript v0.2D, bytecode 4.5.0-stable). Versi 0.2D dan versionCode 35 diambil dari
+GDScript v0.2E, bytecode 4.5.0-stable). Versi 0.2E dan versionCode 38 diambil dari
 metadata manifest `base.apk` dan `project.godot` hasil recovery. Berkas `project.godot`
-kini tersedia di hasil recovery 0.2D. `game_version.gd` hanya membaca
+kini tersedia di hasil recovery 0.2E. `game_version.gd` hanya membaca
 application/config/version dengan nilai cadangan 0.1b.
 
 ## Menjalankan lokal
@@ -35,7 +35,7 @@ Lalu buka http://localhost:8471.
 
 ## Catatan versi aset
 
-File `index.html` dan semua halaman di `pages/` memuat `app.js?v=24` dan
-`style.css?v=24`. Naikkan angka versi setiap kali mengubah file JS/CSS supaya
+File `index.html` dan semua halaman di `pages/` memuat `app.js?v=25` dan
+`style.css?v=25`. Naikkan angka versi setiap kali mengubah file JS/CSS supaya
 browser tidak memakai salinan lama dari cache.
-Versi 24 dipakai karena pembaruan konten 0.2D.
+Versi 25 dipakai karena pembaruan konten 0.2E.
