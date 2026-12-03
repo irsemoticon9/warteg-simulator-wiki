@@ -38,24 +38,29 @@
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>Event Kampung</h1>
-      <p class="lede">Ada tiga acara warga yang terdaftar di game: Kampung Meriah, Cerdas
-      Cermat, dan Adu Layangan. Pak Damar membawa acara ini di tiga lokasi berbeda, dan
-      jadwalnya bisa dilihat di aplikasi Kalender.</p>
+      <p class="lede">Ada enam acara warga yang terdaftar di game: Kampung Meriah, Cerdas
+      Cermat, Adu Layangan, Kerja Bakti, Kembang Api, dan Lomba Mancing. Pak Damar membawa acara
+      ini, dan jadwalnya bisa dilihat di aplikasi Kalender.</p>
 
-      <h2>Tiga acara yang terdaftar</h2>
+      <h2>Enam acara yang terdaftar</h2>
       <table class="price-table">
         <thead><tr><th>Acara</th><th>Minigame</th><th>Keterangan</th></tr></thead>
         <tbody>
           <tr><td>Kampung Meriah</td><td>Makan kerupuk + balap karung</td><td>Lapangan, Musim Panas hari 17</td></tr>
           <tr><td>Cerdas Cermat</td><td>Kuis cerdas cermat</td><td>Sekolah, Musim Cerah hari 20</td></tr>
           <tr><td>Adu Layangan</td><td>Layangan</td><td>Puncak Gunung, Musim Panas hari 27; ada uang tambahan untuk layangan yang ditangkap</td></tr>
+          <tr><td>Kerja Bakti</td><td>Bersihkan selokan</td><td>Pak Damar membagi tugas; sampah organik dan anorganik dipisahkan</td></tr>
+          <tr><td>Kembang Api</td><td>Menonton kembang api</td><td>Roket diluncurkan bergantian dengan warna berbeda</td></tr>
+          <tr><td>Lomba Mancing</td><td>Lomba mancing</td><td>Lima lemparan, siapa dapat ikan terberat menang</td></tr>
         </tbody>
       </table>
-      <div class="callout"><b>Sumber angka:</b> angka di tabel di bawah diambil dari tiga berkas
-      acara (<code>kampung_meriah.tres</code>, <code>cerdas_cermat.tres</code>,
-      <code>adu_layangan.tres</code>) yang ikut terbongkar dari
-      <code>split_assetPackInstallTime.apk</code>. Kalau sebuah pengaturan tidak ditulis di
-      berkas, game memakai nilai bawaan skrip.</div>
+      <p>Tiga acara pertama punya tanggal tetap yang terbaca dari data game. Tiga acara baru
+      0.2E jadwalnya ada di Kalender di dalam game. Hari acara tidak pernah hujan.</p>
+      <div class="callout"><b>Sumber angka:</b> jadwal tiga acara lama diambil dari berkas
+      <code>kampung_meriah.tres</code>, <code>cerdas_cermat.tres</code>, dan
+      <code>adu_layangan.tres</code> dari <code>split_assetPackInstallTime.apk</code>. Mekanik tiga
+      acara baru dibaca dari skrip minigame 0.2E. Kalau sebuah pengaturan tidak ditulis di berkas,
+      game memakai nilai bawaan skrip.</div>
 
       <h2>Jadwal dan hadiah tiap acara</h2>
       <table class="price-table">
@@ -112,6 +117,27 @@
       Hadiah peserta <strong>Rp 12.500</strong> untuk Kampung Meriah dan
       <strong>Rp 15.000</strong> untuk dua acara lainnya. Semua warga yang hadir mendapat
       <strong>3 poin relasi</strong> baik kamu juara atau bukan.</p>
+
+      <h2>Tiga acara baru di 0.2E</h2>
+      <h3>Kerja Bakti Selokan</h3>
+      <p>Pak Damar meminta kamu membersihkan selokan selama 50 detik. Seret sampah ke tong
+      <strong>Organik</strong> (daun, kulit pisang, ranting, batok kelapa) atau
+      <strong>Anorganik</strong> (botol, kaleng, plastik, sandal). Sampah yang sampai ke saringan
+      di kiri menyumbat selokan dan membuat air naik. Kalau air meluap, acara selesai. Salah
+      memilih tong mengurangi nilai. Dani, Jamal, Pak Joko, Bu Yani, dan Ustad Saipul bisa
+      membantu. Nilai di atas 80% dapat 3 bintang, di atas 45% dapat 2 bintang, selainnya 1.</p>
+
+      <h3>Kembang Api</h3>
+      <p>Kamu menonton rangkaian roket yang diluncurkan bergantian. Setiap roket meledak dengan
+      warna berbeda, ada tujuh warna termasuk putih. Roket muncul dengan jeda antara
+      <strong>0,55 sampai 1,15 detik</strong>. Acara ini lebih merupakan tontonan bersama warga
+      daripada lomba.</p>
+
+      <h3>Lomba Mancing</h3>
+      <p>Kamu dan tiga lawan setiap orang mendapat <strong>5 lemparan</strong>. Pemenangnya
+      adalah ikan terberat yang didapat, bukan jumlah ikan. Berat dihitung dari panjang ikan.
+      Lawan yang mungkin muncul antara lain Pak Yanto, Dani, Jamal, Pak Joko, Ustad Saipul,
+      Bima, dan Rani. Pak Yanto paling kuat dengan peluang 0,75.</p>
 
       <h2>Pengumuman dan syarat lain</h2>
       <ul>
