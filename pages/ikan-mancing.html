@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=25">
+<link rel="stylesheet" href="../assets/css/style.css?v=26">
 </head>
 <body data-page="ikan-mancing">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -58,6 +58,12 @@
         dipakai.</li>
         <li>Kalau umpan habis atau pancing belum dibeli, sesi tidak bisa dimulai.</li>
       </ul>
+
+      <figure class="figure narrow">
+        <img src="../assets/img/game/perahu.webp" alt="Perahu mancing di Dermaga" width="736" height="432" loading="lazy">
+        <figcaption>Perahu yang kamu kemudikan dari Dermaga. Indikator LOW, MEDIUM, atau HIGH
+        muncul di atas layar saat berlayar.</figcaption>
+      </figure>
 
       <h3>Membaca indikator ikan</h3>
       <p>Saat perahu berjalan, indikator di atas menunjukkan keramaian ikan: <strong>LOW</strong>,
@@ -92,37 +98,37 @@
       yang bisa nyangkut sekali tarik. Kawanan ikan langka lebih sedikit jumlahnya.</p>
 
       <h2>Tabel 25 ikan</h2>
-      <p>Harga jual di bawah adalah nilai dari data game v0.2C. Keterangan "semua" berarti ikan
-      bisa muncul di semua fase, musim, atau cuaca. Versi 0.2C tidak menambah ikan baru, jadi
+      <p>Harga jual di bawah diambil dari <code>fish_list.tres</code>. Keterangan "semua" berarti
+      ikan bisa muncul di semua fase, musim, atau cuaca. 0.2E tidak menambah ikan baru, jadi
       daftar 25 ikan ini tetap lengkap.</p>
       <table class="price-table scroll-x">
-        <thead><tr><th>Nama</th><th class="num">Harga Jual</th><th class="num">Kesulitan</th><th>Gerak</th><th class="num">Bobot</th><th>Muncul (fase)</th><th class="num">Ukuran (cm)</th><th>Musim</th><th>Cuaca</th><th>Pancing min.</th><th>Favorit (×2,0)</th></tr></thead>
+        <thead><tr><th class="thumb-td"></th><th>Nama</th><th class="num">Harga Jual</th><th class="num">Kesulitan</th><th>Gerak</th><th class="num">Bobot</th><th>Muncul (fase)</th><th class="num">Ukuran (cm)</th><th>Musim</th><th>Cuaca</th><th>Pancing min.</th><th>Favorit (×2,0)</th></tr></thead>
         <tbody>
-          <tr><td>Ikan Teri</td><td class="rp">2.400</td><td class="num">0,10</td><td>Lincah</td><td class="num">26,0</td><td>Pagi</td><td class="num">6-9</td><td>semua</td><td>semua</td><td>Bambu</td><td>waktu: Pagi</td></tr>
-          <tr><td>Ikan Selar</td><td class="rp">4.000</td><td class="num">0,22</td><td>Lincah</td><td class="num">20,0</td><td>Pagi + Siang</td><td class="num">12-20</td><td>Panas + Cerah</td><td>semua</td><td>Bambu</td><td>musim: Panas</td></tr>
-          <tr><td>Ikan Kembung</td><td class="rp">4.800</td><td class="num">0,20</td><td>Tenang</td><td class="num">30,0</td><td>semua</td><td class="num">15-22</td><td>semua</td><td>semua</td><td>Bambu</td><td>tidak ada</td></tr>
-          <tr><td>Ikan Belanak</td><td class="rp">5.200</td><td class="num">0,25</td><td>Lincah</td><td class="num">16,0</td><td>Pagi + Malam</td><td class="num">20-32</td><td>semua</td><td>semua</td><td>Bambu</td><td>cuaca: Mendung</td></tr>
-          <tr><td>Ikan Lele</td><td class="rp">5.600</td><td class="num">0,25</td><td>Tenggelam</td><td class="num">18,0</td><td>Siang + Malam</td><td class="num">20-35</td><td>semua</td><td>semua</td><td>Bambu</td><td>cuaca: Mendung + Hujan</td></tr>
-          <tr><td>Ikan Nila</td><td class="rp">6.000</td><td class="num">0,22</td><td>Tenang</td><td class="num">18,0</td><td>Pagi + Siang</td><td class="num">18-30</td><td>Cerah + Hujan</td><td>semua</td><td>Bambu</td><td>musim: Cerah</td></tr>
-          <tr><td>Ikan Mujair</td><td class="rp">5.200</td><td class="num">0,20</td><td>Tenang</td><td class="num">18,0</td><td>Pagi + Siang</td><td class="num">14-24</td><td>semua</td><td>semua</td><td>Bambu</td><td>cuaca: Cerah</td></tr>
-          <tr><td>Ikan Betok</td><td class="rp">3.200</td><td class="num">0,15</td><td>Lincah</td><td class="num">14,0</td><td>Siang</td><td class="num">10-16</td><td>Hujan</td><td>semua</td><td>Bambu</td><td>cuaca: Hujan</td></tr>
-          <tr><td>Ikan Bandeng</td><td class="rp">7.200</td><td class="num">0,35</td><td>Tenang</td><td class="num">22,0</td><td>semua</td><td class="num">25-40</td><td>semua</td><td>semua</td><td>Bambu</td><td>tidak ada</td></tr>
-          <tr><td>Ikan Mas</td><td class="rp">7.200</td><td class="num">0,30</td><td>Tenang</td><td class="num">12,0</td><td>semua</td><td class="num">25-40</td><td>Cerah + Hujan</td><td>semua</td><td>Fiber</td><td>tidak ada</td></tr>
-          <tr><td>Ikan Tongkol</td><td class="rp">9.600</td><td class="num">0,45</td><td>Lincah</td><td class="num">18,0</td><td>semua</td><td class="num">30-45</td><td>Panas + Cerah</td><td>semua</td><td>Fiber</td><td>cuaca: Cerah</td></tr>
-          <tr><td>Julung-julung</td><td class="rp">6.800</td><td class="num">0,40</td><td>Lincah</td><td class="num">12,0</td><td>Pagi</td><td class="num">20-30</td><td>Panas + Cerah</td><td>Cerah</td><td>Fiber</td><td>tidak ada</td></tr>
-          <tr><td>Ikan Gurame</td><td class="rp">12.000</td><td class="num">0,50</td><td>Tenggelam</td><td class="num">8,0</td><td>Siang + Malam</td><td class="num">30-50</td><td>Cerah + Hujan</td><td>semua</td><td>Fiber</td><td>musim: Hujan</td></tr>
-          <tr><td>Ikan Patin</td><td class="rp">8.800</td><td class="num">0,40</td><td>Tenggelam</td><td class="num">10,0</td><td>Siang + Malam</td><td class="num">30-50</td><td>semua</td><td>Mendung + Hujan</td><td>Fiber</td><td>cuaca: Hujan</td></tr>
-          <tr><td>Ikan Bawal</td><td class="rp">11.200</td><td class="num">0,45</td><td>Lincah</td><td class="num">9,0</td><td>Siang + Malam</td><td class="num">22-32</td><td>semua</td><td>semua</td><td>Fiber</td><td>tidak ada</td></tr>
-          <tr><td>Ikan Cakalang</td><td class="rp">11.200</td><td class="num">0,55</td><td>Lincah</td><td class="num">8,0</td><td>Pagi + Malam</td><td class="num">40-60</td><td>Panas + Cerah</td><td>semua</td><td>Karbon</td><td>waktu: Pagi</td></tr>
-          <tr><td>Ikan Kuwe</td><td class="rp">15.200</td><td class="num">0,60</td><td>Ngacak</td><td class="num">6,0</td><td>Siang + Malam</td><td class="num">30-50</td><td>Cerah + Hujan</td><td>semua</td><td>Karbon</td><td>tidak ada</td></tr>
-          <tr><td>Ekor Kuning</td><td class="rp">12.800</td><td class="num">0,55</td><td>Lincah</td><td class="num">7,0</td><td>Pagi + Siang</td><td class="num">25-40</td><td>Panas + Cerah</td><td>Cerah + Mendung</td><td>Karbon</td><td>cuaca: Cerah</td></tr>
-          <tr><td>Bawal Putih</td><td class="rp">13.600</td><td class="num">0,60</td><td>Ngacak</td><td class="num">5,0</td><td>Siang + Malam</td><td class="num">30-45</td><td>semua</td><td>semua</td><td>Karbon</td><td>tidak ada</td></tr>
-          <tr><td>Kakap Merah</td><td class="rp">16.000</td><td class="num">0,60</td><td>Ngacak</td><td class="num">10,0</td><td>semua</td><td class="num">35-60</td><td>semua</td><td>semua</td><td>Karbon</td><td>tidak ada</td></tr>
-          <tr><td>Ikan Gabus</td><td class="rp">12.000</td><td class="num">0,55</td><td>Ngacak</td><td class="num">7,0</td><td>Malam</td><td class="num">30-50</td><td>Cerah + Hujan</td><td>semua</td><td>Karbon</td><td>waktu: Malam; cuaca: Hujan</td></tr>
-          <tr><td>Ikan Tenggiri</td><td class="rp">24.000</td><td class="num">0,75</td><td>Tenggelam</td><td class="num">6,0</td><td>Siang + Malam</td><td class="num">50-80</td><td>semua</td><td>semua</td><td>Pro</td><td>tidak ada</td></tr>
-          <tr><td>Ikan Sidat</td><td class="rp">30.400</td><td class="num">0,80</td><td>Tenggelam</td><td class="num">3,0</td><td>Malam</td><td class="num">50-90</td><td>Hujan</td><td>Hujan</td><td>Pro</td><td>tidak ada</td></tr>
-          <tr><td>Kerapu Macan</td><td class="rp">36.000</td><td class="num">0,85</td><td>Ngacak</td><td class="num">3,0</td><td>Siang + Malam</td><td class="num">40-70</td><td>semua</td><td>semua</td><td>Pro</td><td>cuaca: Cerah</td></tr>
-          <tr><td>Sepatu Bekas</td><td class="rp">0</td><td class="num">0,05</td><td>Tenang</td><td class="num">6,0</td><td>semua</td><td class="num">25-30</td><td>semua</td><td>semua</td><td>Bambu</td><td>tidak ada (sampah)</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-teri.webp" alt="Ikan Teri" width="44" height="44" loading="lazy"></td><td>Ikan Teri</td><td class="rp">2.400</td><td class="num">0,10</td><td>Lincah</td><td class="num">26,0</td><td>Pagi</td><td class="num">6-9</td><td>semua</td><td>semua</td><td>Bambu</td><td>waktu: Pagi</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-selar.webp" alt="Ikan Selar" width="44" height="44" loading="lazy"></td><td>Ikan Selar</td><td class="rp">4.000</td><td class="num">0,22</td><td>Lincah</td><td class="num">20,0</td><td>Pagi + Siang</td><td class="num">12-20</td><td>Panas + Cerah</td><td>semua</td><td>Bambu</td><td>musim: Panas</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-kembung.webp" alt="Ikan Kembung" width="44" height="44" loading="lazy"></td><td>Ikan Kembung</td><td class="rp">4.800</td><td class="num">0,20</td><td>Tenang</td><td class="num">30,0</td><td>semua</td><td class="num">15-22</td><td>semua</td><td>semua</td><td>Bambu</td><td>tidak ada</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-belanak.webp" alt="Ikan Belanak" width="44" height="44" loading="lazy"></td><td>Ikan Belanak</td><td class="rp">5.200</td><td class="num">0,25</td><td>Lincah</td><td class="num">16,0</td><td>Pagi + Malam</td><td class="num">20-32</td><td>semua</td><td>semua</td><td>Bambu</td><td>cuaca: Mendung</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-lele.webp" alt="Ikan Lele" width="44" height="44" loading="lazy"></td><td>Ikan Lele</td><td class="rp">5.600</td><td class="num">0,25</td><td>Tenggelam</td><td class="num">18,0</td><td>Siang + Malam</td><td class="num">20-35</td><td>semua</td><td>semua</td><td>Bambu</td><td>cuaca: Mendung + Hujan</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-nila.webp" alt="Ikan Nila" width="44" height="44" loading="lazy"></td><td>Ikan Nila</td><td class="rp">6.000</td><td class="num">0,22</td><td>Tenang</td><td class="num">18,0</td><td>Pagi + Siang</td><td class="num">18-30</td><td>Cerah + Hujan</td><td>semua</td><td>Bambu</td><td>musim: Cerah</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-mujair.webp" alt="Ikan Mujair" width="44" height="44" loading="lazy"></td><td>Ikan Mujair</td><td class="rp">5.200</td><td class="num">0,20</td><td>Tenang</td><td class="num">18,0</td><td>Pagi + Siang</td><td class="num">14-24</td><td>semua</td><td>semua</td><td>Bambu</td><td>cuaca: Cerah</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-betok.webp" alt="Ikan Betok" width="44" height="44" loading="lazy"></td><td>Ikan Betok</td><td class="rp">3.200</td><td class="num">0,15</td><td>Lincah</td><td class="num">14,0</td><td>Siang</td><td class="num">10-16</td><td>Hujan</td><td>semua</td><td>Bambu</td><td>cuaca: Hujan</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-bandeng.webp" alt="Ikan Bandeng" width="44" height="44" loading="lazy"></td><td>Ikan Bandeng</td><td class="rp">7.200</td><td class="num">0,35</td><td>Tenang</td><td class="num">22,0</td><td>semua</td><td class="num">25-40</td><td>semua</td><td>semua</td><td>Bambu</td><td>tidak ada</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-mas.webp" alt="Ikan Mas" width="44" height="44" loading="lazy"></td><td>Ikan Mas</td><td class="rp">7.200</td><td class="num">0,30</td><td>Tenang</td><td class="num">12,0</td><td>semua</td><td class="num">25-40</td><td>Cerah + Hujan</td><td>semua</td><td>Fiber</td><td>tidak ada</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-tongkol.webp" alt="Ikan Tongkol" width="44" height="44" loading="lazy"></td><td>Ikan Tongkol</td><td class="rp">9.600</td><td class="num">0,45</td><td>Lincah</td><td class="num">18,0</td><td>semua</td><td class="num">30-45</td><td>Panas + Cerah</td><td>semua</td><td>Fiber</td><td>cuaca: Cerah</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-julung-julung.webp" alt="Julung-julung" width="44" height="44" loading="lazy"></td><td>Julung-julung</td><td class="rp">6.800</td><td class="num">0,40</td><td>Lincah</td><td class="num">12,0</td><td>Pagi</td><td class="num">20-30</td><td>Panas + Cerah</td><td>Cerah</td><td>Fiber</td><td>tidak ada</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-gurame.webp" alt="Ikan Gurame" width="44" height="44" loading="lazy"></td><td>Ikan Gurame</td><td class="rp">12.000</td><td class="num">0,50</td><td>Tenggelam</td><td class="num">8,0</td><td>Siang + Malam</td><td class="num">30-50</td><td>Cerah + Hujan</td><td>semua</td><td>Fiber</td><td>musim: Hujan</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-patin.webp" alt="Ikan Patin" width="44" height="44" loading="lazy"></td><td>Ikan Patin</td><td class="rp">8.800</td><td class="num">0,40</td><td>Tenggelam</td><td class="num">10,0</td><td>Siang + Malam</td><td class="num">30-50</td><td>semua</td><td>Mendung + Hujan</td><td>Fiber</td><td>cuaca: Hujan</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-bawal.webp" alt="Ikan Bawal" width="44" height="44" loading="lazy"></td><td>Ikan Bawal</td><td class="rp">11.200</td><td class="num">0,45</td><td>Lincah</td><td class="num">9,0</td><td>Siang + Malam</td><td class="num">22-32</td><td>semua</td><td>semua</td><td>Fiber</td><td>tidak ada</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-cakalang.webp" alt="Ikan Cakalang" width="44" height="44" loading="lazy"></td><td>Ikan Cakalang</td><td class="rp">11.200</td><td class="num">0,55</td><td>Lincah</td><td class="num">8,0</td><td>Pagi + Malam</td><td class="num">40-60</td><td>Panas + Cerah</td><td>semua</td><td>Karbon</td><td>waktu: Pagi</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-kuwe.webp" alt="Ikan Kuwe" width="44" height="44" loading="lazy"></td><td>Ikan Kuwe</td><td class="rp">15.200</td><td class="num">0,60</td><td>Ngacak</td><td class="num">6,0</td><td>Siang + Malam</td><td class="num">30-50</td><td>Cerah + Hujan</td><td>semua</td><td>Karbon</td><td>tidak ada</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-ekor-kuning.webp" alt="Ekor Kuning" width="44" height="44" loading="lazy"></td><td>Ekor Kuning</td><td class="rp">12.800</td><td class="num">0,55</td><td>Lincah</td><td class="num">7,0</td><td>Pagi + Siang</td><td class="num">25-40</td><td>Panas + Cerah</td><td>Cerah + Mendung</td><td>Karbon</td><td>cuaca: Cerah</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-bawal-putih.webp" alt="Bawal Putih" width="44" height="44" loading="lazy"></td><td>Bawal Putih</td><td class="rp">13.600</td><td class="num">0,60</td><td>Ngacak</td><td class="num">5,0</td><td>Siang + Malam</td><td class="num">30-45</td><td>semua</td><td>semua</td><td>Karbon</td><td>tidak ada</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-kakap-merah.webp" alt="Kakap Merah" width="44" height="44" loading="lazy"></td><td>Kakap Merah</td><td class="rp">16.000</td><td class="num">0,60</td><td>Ngacak</td><td class="num">10,0</td><td>semua</td><td class="num">35-60</td><td>semua</td><td>semua</td><td>Karbon</td><td>tidak ada</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-gabus.webp" alt="Ikan Gabus" width="44" height="44" loading="lazy"></td><td>Ikan Gabus</td><td class="rp">12.000</td><td class="num">0,55</td><td>Ngacak</td><td class="num">7,0</td><td>Malam</td><td class="num">30-50</td><td>Cerah + Hujan</td><td>semua</td><td>Karbon</td><td>waktu: Malam; cuaca: Hujan</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-tenggiri.webp" alt="Ikan Tenggiri" width="44" height="44" loading="lazy"></td><td>Ikan Tenggiri</td><td class="rp">24.000</td><td class="num">0,75</td><td>Tenggelam</td><td class="num">6,0</td><td>Siang + Malam</td><td class="num">50-80</td><td>semua</td><td>semua</td><td>Pro</td><td>tidak ada</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-sidat.webp" alt="Ikan Sidat" width="44" height="44" loading="lazy"></td><td>Ikan Sidat</td><td class="rp">30.400</td><td class="num">0,80</td><td>Tenggelam</td><td class="num">3,0</td><td>Malam</td><td class="num">50-90</td><td>Hujan</td><td>Hujan</td><td>Pro</td><td>tidak ada</td></tr>
+          <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/ikan-kerapu.webp" alt="Kerapu Macan" width="44" height="44" loading="lazy"></td><td>Kerapu Macan</td><td class="rp">36.000</td><td class="num">0,85</td><td>Ngacak</td><td class="num">3,0</td><td>Siang + Malam</td><td class="num">40-70</td><td>semua</td><td>semua</td><td>Pro</td><td>cuaca: Cerah</td></tr>
+          <tr><td class="thumb-td"></td><td>Sepatu Bekas</td><td class="rp">0</td><td class="num">0,05</td><td>Tenang</td><td class="num">6,0</td><td>semua</td><td class="num">25-30</td><td>semua</td><td>semua</td><td>Bambu</td><td>tidak ada (sampah)</td></tr>
         </tbody>
       </table>
       <div class="callout warn"><b>Sepatu Bekas</b> satu-satunya tangkapan yang cuma bisa dibuang,
@@ -144,6 +150,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made · by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=25"></script>
+<script src="../assets/js/app.js?v=26"></script>
 </body>
 </html>

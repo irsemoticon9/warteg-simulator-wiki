@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SMS &amp; Balasan · Warteg Simulator Wiki</title>
-<meta name="description" content="Sistem balasan SMS di Warteg Simulator 0.2E: 15 pengirim, 479 pesan, aturan balasan, dan perbedaan dengan SmsRomantis untuk enam penerima.">
+<meta name="description" content="Sistem balasan SMS di Warteg Simulator 0.2E: 15 pengirim, 487 pesan, aturan balasan, dan perbedaan dengan SmsRomantis untuk enam penerima.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="SMS &amp; Balasan · Warteg Simulator Wiki">
-<meta property="og:description" content="Sistem balasan SMS di Warteg Simulator 0.2E: 15 pengirim, 479 pesan, aturan balasan, dan perbedaan dengan SmsRomantis untuk enam penerima.">
+<meta property="og:description" content="Sistem balasan SMS di Warteg Simulator 0.2E: 15 pengirim, 487 pesan, aturan balasan, dan perbedaan dengan SmsRomantis untuk enam penerima.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/sms.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=25">
+<link rel="stylesheet" href="../assets/css/style.css?v=26">
 </head>
 <body data-page="sms">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -38,7 +38,10 @@
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>SMS &amp; Balasan</h1>
-      <p class="lede">Di Warteg Simulator 0.2E ada dua sistem SMS yang jalan bersama. SmsRomantis\n      adalah sistem lama untuk enam penerima, dijelaskan di halaman\n      <a href="romansa.html">Romansa</a>. SmsBalasPesan adalah sistem balasan umum yang lebih\n      luas, dengan 15 pengirim dan 479 pesan. Daftar pengirim, contoh balasan,
+      <p class="lede">Di Warteg Simulator 0.2E ada dua sistem SMS yang jalan bersama. SmsRomantis
+      adalah sistem lama untuk enam penerima, dijelaskan di halaman
+      <a href="romansa.html">Romansa</a>. SmsBalasPesan adalah sistem balasan umum yang lebih
+      luas, dengan 15 pengirim dan 487 pesan. Daftar pengirim, contoh balasan,
       dan aturan yang terbaca dari isi program ada di bawah.</p>
 
       <h2>Dua sistem yang jalan bersama</h2>
@@ -46,7 +49,7 @@
         <thead><tr><th>Sistem</th><th>Jangkauan</th><th>Catatan</th></tr></thead>
         <tbody>
           <tr><td><code>SmsRomantis</code></td><td>Enam penerima romantis</td><td>Rani, Dani, Tirto, Laras, Bima, dan Putri. SMS tingkat sedang: 20 poin. Balasan: 40 poin. Tiga pilihan, maksimal 2 kali per minggu. Rinciannya ada di <a href="romansa.html">Romansa</a>.</td></tr>
-          <tr><td><code>SmsBalasPesan</code></td><td><strong>15 pengirim</strong> dan <strong>479 pesan</strong></td><td>Teks pesan disimpan per pengirim di berkas <code>sms_balas_pesan.gd</code>. Balasan diambil dari daftar khusus untuk teks itu, atau dari kategori umum, romantis, dan pacar.</td></tr>
+          <tr><td><code>SmsBalasPesan</code></td><td><strong>15 pengirim</strong> dan <strong>487 pesan</strong></td><td>Teks pesan disimpan per pengirim di berkas <code>sms_balas_pesan.gd</code>. Balasan diambil dari daftar khusus untuk teks itu, atau dari kategori umum, romantis, dan pacar.</td></tr>
         </tbody>
       </table>
       <p>Keduanya berjalan sendiri-sendiri. SMS romantis untuk jalur enam warga tetap memakai
@@ -72,13 +75,13 @@
           <tr><td><code>pak_damar</code></td><td>17</td><td>Siap, Pak RT. Depan warteg saya sapu.</td></tr>
           <tr><td><code>mei</code></td><td>6</td><td>Nampan barunya model apa, Mei?</td></tr>
           <tr><td><code>laras</code></td><td>65</td><td>Pagi, Laras. Kain barunya warna apa?</td></tr>
-          <tr><td><code>tirto</code></td><td>69</td><td>Siap, Dok. Air putih dan tidur cukup.</td></tr>
-          <tr><td><code>rani</code></td><td>69</td><td>Halo, Rani. Kamu juga ya.</td></tr>
-          <tr><td><code>dani</code></td><td>70</td><td>Selamat pagi! Semangat patrolinya.</td></tr>
+          <tr><td><code>tirto</code></td><td>70</td><td>Siap, Dok. Air putih dan tidur cukup.</td></tr>
+          <tr><td><code>rani</code></td><td>73</td><td>Halo, Rani. Kamu juga ya.</td></tr>
+          <tr><td><code>dani</code></td><td>73</td><td>Selamat pagi! Semangat patrolinya.</td></tr>
           <tr><td><code>putri</code></td><td>73</td><td>Toko sudah buka. Hari ini aku mulai dengan menata kartu ucapan.</td></tr>
         </tbody>
       </table>
-      <p>Jumlah seluruhnya <strong>479 pesan</strong>. Isi ke-479 pesan tidak ditranskrip di wiki.
+      <p>Jumlah seluruhnya <strong>487 pesan</strong>. Isi ke-487 pesan tidak ditranskrip di wiki.
       Contoh di tabel diambil dari pilihan balasan yang tercatat di dalam data, jadi teksnya
       kalimat pemain, bukan kalimat balasan dari NPC (warga di dalam game).</p>
 
@@ -115,7 +118,7 @@
       <code>sms_balas.gd</code>. Sebagian data waktu ada di <code>sms_balas_pesan.gd</code>.</p>
 
       <h2>Ringkasan</h2>
-      <p>SMS romantis lama tetap menjadi bagian dari enam jalur di\n<a href="romansa.html">Romansa</a>, sedangkan balasan umum memakai 15 pengirim dan\n479 pesan di halaman ini. Kalau kamu menanyakan poin, status pacar, atau adegan yang
+      <p>SMS romantis lama tetap menjadi bagian dari enam jalur di <a href="romansa.html">Romansa</a>, sedangkan balasan umum memakai 15 pengirim dan 487 pesan di halaman ini. Kalau kamu menanyakan poin, status pacar, atau adegan yang
       terkunci untuk kategori <code>pacar</code>, lihat <a href="pacaran.html">Pacaran</a>.</p>
     </div>
   </article>
@@ -127,6 +130,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made · by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=25"></script>
+<script src="../assets/js/app.js?v=26"></script>
 </body>
 </html>
