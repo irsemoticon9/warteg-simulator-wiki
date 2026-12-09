@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ikan &amp; Mancing · Warteg Simulator Wiki</title>
-<meta name="description" content="Panduan memancing di Warteg Simulator v0.2E: perahu dan indikator LOW/MEDIUM/HIGH, kedalaman kail 20-50 meter, upgrade Kail dan Tas Ikan, umpan, serta 25 ikan dengan harga jual asli.">
+<meta name="description" content="Panduan memancing di Warteg Simulator v0.2F: perahu dan indikator LOW/MEDIUM/HIGH, kedalaman kail 20-50 meter, upgrade Kail dan Tas Ikan, umpan, serta 25 ikan dengan harga jual asli.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Ikan &amp; Mancing · Warteg Simulator Wiki">
-<meta property="og:description" content="Panduan memancing di Warteg Simulator v0.2E: perahu dan indikator LOW/MEDIUM/HIGH, kedalaman kail 20-50 meter, upgrade Kail dan Tas Ikan, umpan, serta 25 ikan dengan harga jual asli.">
+<meta property="og:description" content="Panduan memancing di Warteg Simulator v0.2F: perahu dan indikator LOW/MEDIUM/HIGH, kedalaman kail 20-50 meter, upgrade Kail dan Tas Ikan, umpan, serta 25 ikan dengan harga jual asli.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/ikan-mancing.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=26">
+<link rel="stylesheet" href="../assets/css/style.css?v=27">
 </head>
 <body data-page="ikan-mancing">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -38,7 +38,7 @@
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>Ikan &amp; Mancing</h1>
-      <p class="lede">Di 0.2E kamu mengemudikan perahu dari Dermaga/Pantai lalu memancing di
+      <p class="lede">Di 0.2F kamu mengemudikan perahu dari Dermaga/Pantai lalu memancing di
       laut. Indikator LOW, MEDIUM, atau HIGH memberi tahu ramainya ikan di satu titik. Di bawah
       ada aturan sekali mancing, cara menaikkan kail dan Tas Ikan, serta daftar 25 ikan.</p>
 
@@ -64,6 +64,16 @@
         <figcaption>Perahu yang kamu kemudikan dari Dermaga. Indikator LOW, MEDIUM, atau HIGH
         muncul di atas layar saat berlayar.</figcaption>
       </figure>
+
+      <h3>Mode kail satuan + konfirmasi selesai</h3>
+      <p><code>MancingAlat.satuan</code>, <code>mancing_satuan</code>. Kalau <code>kail</code> lebih dari 1, bisa
+      berganti <code>Kail banyak sekaligus</code> + <code>Kail satu-satu</code>. <code>MancingAlat.kail_dipakai</code>. Kalau
+      <code>satuan</code>, hanya satu kail per tarik; kalau tidak, <code>kail_dipakai=kail</code>. <code>KailGame</code>.
+      <code>KailGame.ganti_mode_kail</code>. Kapasitas memakai <code>kail_dipakai</code>. </p>
+      <p><code>KailGame</code>. <code>KailPanel</code>. <code>konfirmasi_selesai</code>. <code>KailPanel.konfirmasi</code>.
+      <code>Selesai mancing sekarang?</code>. <code>Ya, selesai</code>. <code>Lanjut mancing</code>.
+      Umpan tidak kembali. Ikan yang sudah didapat tetap tersimpan. <code>akhiri</code>.
+      <code>batal_keluar</code>. <code>konfirmasi</code>.</p>
 
       <h3>Membaca indikator ikan</h3>
       <p>Saat perahu berjalan, indikator di atas menunjukkan keramaian ikan: <strong>LOW</strong>,
@@ -93,13 +103,13 @@
       <p><strong>Dasi Pita</strong> dari Putri menambah 1 ikan sekali mancing saat dibawa di tas.</p>
 
       <h2>Ikan di laut</h2>
-      <p>0.2E tidak lagi mengundi ikan satu per satu dari daftar. Ikan berenang dalam kawanan di
+      <p>0.2F tidak lagi mengundi ikan satu per satu dari daftar. Ikan berenang dalam kawanan di
       laut, dan kamu menyambar ikan yang kena kail. Makin tinggi tingkat kail, makin banyak ikan
       yang bisa nyangkut sekali tarik. Kawanan ikan langka lebih sedikit jumlahnya.</p>
 
       <h2>Tabel 25 ikan</h2>
       <p>Harga jual di bawah diambil dari <code>fish_list.tres</code>. Keterangan "semua" berarti
-      ikan bisa muncul di semua fase, musim, atau cuaca. 0.2E tidak menambah ikan baru, jadi
+      ikan bisa muncul di semua fase, musim, atau cuaca. 0.2F tidak menambah ikan baru, jadi
       daftar 25 ikan ini tetap lengkap.</p>
       <table class="price-table scroll-x">
         <thead><tr><th class="thumb-td"></th><th>Nama</th><th class="num">Harga Jual</th><th class="num">Kesulitan</th><th>Gerak</th><th class="num">Bobot</th><th>Muncul (fase)</th><th class="num">Ukuran (cm)</th><th>Musim</th><th>Cuaca</th><th>Pancing min.</th><th>Favorit (×2,0)</th></tr></thead>
@@ -137,7 +147,7 @@
       jualnya tidak terpengaruh ukuran.</p>
 
       <h2>Pancing dan umpan</h2>
-      <p>Di 0.2E pancing bambu awalnya dari Pak Yanto, lalu kail dan Tas Ikan yang ditingkatkan
+      <p>Di 0.2F pancing bambu awalnya dari Pak Yanto, lalu kail dan Tas Ikan yang ditingkatkan
       di tokonya. Umpan cacing Rp 2.500 per biji dan habis setiap kali kamu melempar. Jumlah
       umpan yang dibutuhkan mengikuti muatan Tas Ikan.</p>
     </div>
@@ -148,8 +158,8 @@
 
 <footer class="footer wrap">
   <span><b>Unofficial Wiki</b></span>
-  <span>Fan-made · by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
+  <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=26"></script>
+<script src="../assets/js/app.js?v=27"></script>
 </body>
 </html>

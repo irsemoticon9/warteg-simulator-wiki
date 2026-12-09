@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Belanja &amp; Inventory · Warteg Simulator Wiki</title>
-<meta name="description" content="Tempat belanja di Warteg Simulator v0.2E: jam buka pedagang, bahan pasar, perabot dengan diskon 15%, Warteg Level 2, pakaian Butik Cantika, hadiah, dan vitamin.">
+<meta name="description" content="Tempat belanja di Warteg Simulator v0.2F: jam buka pedagang, bahan pasar, perabot dengan diskon 15%, Warteg Level 2, pakaian Butik Cantika, hadiah, dan vitamin.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Belanja &amp; Inventory · Warteg Simulator Wiki">
-<meta property="og:description" content="Tempat belanja di Warteg Simulator v0.2E: jam buka pedagang, bahan pasar, perabot dengan diskon 15%, Warteg Level 2, pakaian Butik Cantika, hadiah, dan vitamin.">
+<meta property="og:description" content="Tempat belanja di Warteg Simulator v0.2F: jam buka pedagang, bahan pasar, perabot dengan diskon 15%, Warteg Level 2, pakaian Butik Cantika, hadiah, dan vitamin.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/belanja-inventory.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=26">
+<link rel="stylesheet" href="../assets/css/style.css?v=27">
 </head>
 <body data-page="belanja-inventory">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -166,9 +166,9 @@
       <table class="price-table">
         <thead><tr><th>Kategori</th><th>Harga</th><th>Daftar</th></tr></thead>
         <tbody>
-          <tr><td>Standar</td><td class="rp">100.000, 150.000, 300.000</td><td>Celemek Hijau, Celemek Cokelat, Cardigan/Kemeja Hoodie (4 set per gender)</td></tr>
+          <tr><td>Standar</td><td class="rp">100.000, 150.000, 300.000</td><td>Celemek + Cardigan/Kemeja Hoodie. Cewek 5 set. Cowok 4 set.</td></tr>
           <tr><td>Standar dengan diskon Laras</td><td class="rp">90.000, 135.000, 270.000</td><td>Diskon 10% hanya untuk pakaian standar</td></tr>
-          <tr><td>Premium</td><td class="rp">5.000 per set</td><td>10 set: 5 cowok dan 5 cewek</td></tr>
+          <tr><td>Premium</td><td class="rp">5.000 per set (iOS 9.000)</td><td>11 set: 5 cowok dan 6 cewek. <code>cewe_outfit5</code>. <code>cewe_premium6</code>. <code>OutfitPremium</code>. </td></tr>
           <tr><td>VIP</td><td class="rp">hadiah khusus VIP</td><td>Overall Topi Beruang (cewek), Kemeja Hitam Kargo (cowok)</td></tr>
           <tr><td>Special Launch Edition</td><td class="rp">paket terpisah</td><td>Cowok dan cewek, dibuka lewat Special Launch Kit</td></tr>
         </tbody>
@@ -209,7 +209,7 @@
       <a href="relasi-hadiah.html">Relasi &amp; Kado</a>.</p>
 
       <h2>Gerobak dari Pak Joko</h2>
-      <p>0.2E menjual dua gerobak di Toko Bangunan Jaya Abadi, Jalan Serba Ada. Pak Joko
+      <p>0.2F menjual dua gerobak di Toko Bangunan Jaya Abadi, Jalan Serba Ada. Pak Joko
       mengabarkannya lewat SMS.</p>
       <table class="price-table">
         <thead><tr><th>Gerobak</th><th class="num">Harga</th><th>Syarat dan aturan</th></tr></thead>
@@ -231,8 +231,12 @@
       menaruh furnitur dan kasur. Tidur di rumah memulai hari baru. Furnitur yang tercatat
       mencakup kategori lantai, alas, dan dinding. Ada juga furnitur penanda tempat tidur dan
       ganti baju.</p>
-      <p>Harga tiap furnitur belum ditulis di sini karena daftar harga tersimpan di berkas
-      resource yang tidak ikut terbaca. Kasur adalah salah satu furnitur yang bisa ditaruh.</p>
+      <p><code>furnitur.tres</code>, <code>FurniturDaftar</code>. 51 <code>FurniturItem</code>. Field
+      <code>harga</code>. Contoh terverifikasi <code>kasur</code> Kasur Set Rp750.000.
+      <code>meja_tv</code> Meja TV Rp850.000. <code>kulkas</code> Kulkas Rp650.000.
+      <code>lemari</code> Lemari Baju Rp400.000. <code>papan_catatan</code> Papan Catatan memakai
+      <code>FurniturItem.harga</code> bawaan Rp50.000. Kasur adalah salah satu furnitur yang bisa
+      ditaruh.</p>
       <ul class="card-grid">
         <li><figure><img src="../assets/img/game/kasur.webp" alt="Kasur" width="240" height="180" loading="lazy"><figcaption>Kasur<span class="sub">tempat tidur</span></figcaption></figure></li>
       </ul>
@@ -258,8 +262,8 @@
 
 <footer class="footer wrap">
   <span><b>Unofficial Wiki</b></span>
-  <span>Fan-made · by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
+  <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=26"></script>
+<script src="../assets/js/app.js?v=27"></script>
 </body>
 </html>

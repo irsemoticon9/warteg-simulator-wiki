@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Catatan Versi · Warteg Simulator Wiki</title>
-<meta name="description" content="Catatan versi Warteg Simulator: apa yang berubah di 0.2E, 0.2D, 0.2C, 0.2B, 0.1c, dan 0.1b, dari pacaran dan hadiah, item spesial, cerita dan mini-game, SMS, sampai Warteg Level 2 dan profil warga di HP.">
+<meta name="description" content="Catatan versi Warteg Simulator: apa yang berubah di 0.2F, 0.2E, 0.2D, 0.2C, 0.2B, 0.1c, dan 0.1b, dari pacaran dan hadiah, item spesial, cerita dan mini-game, SMS, sampai Warteg Level 2 dan profil warga di HP.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -13,8 +13,8 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
-<meta property="og:title" content="Catatan Versi · Warteg Simulator Wiki">
-<meta property="og:description" content="Catatan versi Warteg Simulator: apa yang berubah di 0.2E, 0.2D, 0.2C, 0.2B, 0.1c, dan 0.1b, dari pacaran dan hadiah, item spesial, cerita dan mini-game, SMS, sampai Warteg Level 2 dan profil warga di HP.">
+<meta property="og:title" content="Catatan Versi Warteg Simulator Wiki">
+<meta property="og:description" content="Catatan versi Warteg Simulator: apa yang berubah di 0.2F, 0.2E, 0.2D, 0.2C, 0.2B, 0.1c, dan 0.1b, dari pacaran dan hadiah, item spesial, cerita dan mini-game, SMS, sampai Warteg Level 2 dan profil warga di HP.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/changelog.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=26">
+<link rel="stylesheet" href="../assets/css/style.css?v=27">
 </head>
 <body data-page="changelog">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -41,10 +41,78 @@
       <p class="lede">Daftar perubahan antar versi Warteg Simulator, dibaca langsung dari kode
       game. Cocokkan halaman panduan lain dengan versi yang tercantum di sini.</p>
 
+      <h2>Versi 0.2F</h2>
+      <p>Versi aktif: <strong>versionCode 39</strong>, paket <code>com.wartegsim.perlium</code>.
+      Halaman lain mengikuti <strong>0.2F</strong>. Versi 0.2E di bawah tetap disimpan sebagai
+      catatan historis.</p>
+
+      <h3>Versi dan sumber</h3>
+      <ul>
+        <li>Recovery APK 0.2F. <code>project.godot</code>. <code>application/config/version="0.2F"</code>. Godot 4.7.
+        <code>application/config/version_ios="1.4"</code>. Android <code>minSdk=29</code>. <code>targetSdk=36</code>.</li>
+        <li>Perbandingan <code>scripts/</code>. <code>scripts</code> 389 menjadi 415. +26 baru. 73 berubah. Tidak ada
+        skrip lama yang dihapus. Addons tidak ikut hitungan.</li>
+      </ul>
+
+      <h3>Menu, panggangan, dan etalase</h3>
+      <ul>
+        <li><code>menu.tres</code> 19 +1 menjadi <strong>30 +1</strong>. +3 <code>Ayam Panggang</code>, <code>Ikan Panggang</code>,
+        <code>Daging Steak</code>. +8 resep lauk <code>Oncom</code>, <code>Tumis Buncis</code>, <code>Tumis Tauge</code>, <code>Sayur Nangka</code>,
+        <code>Jamur Crispy</code>, <code>Capcay</code>, <code>Sate Usus</code>, <code>Semur Jengkol</code>. <code>ResepLauk</code> total 16.</li>
+        <li><strong>Panggangan</strong>. <code>Panggangan</code>. <code>maks=2</code>. Rp150.000. <code>Ayam Panggang</code>,
+        <code>Ikan Panggang</code>, <code>Daging Steak</code>. <code>Penggorengan</code>. <code>PengaturanWarung</code>. <code>Goreng + Panggang</code>,
+        <code>Goreng saja</code>, <code>Panggang saja</code>.</li>
+        <li><strong>Etalase Tambahan.</strong> <code>Etalase</code>. <code>maks=2</code>. Rp300.000 + Rp450.000.
+        Slot <code>8 -> 16 -> 24</code>. <code>Nampan</code>. <code>maks=24</code>. </li>
+        <li><strong>Pengaturan Warung.</strong> <code>QRIS</code>. <code>Masak</code>. <code>Minuman</code>. <code>Dispenser</code>.
+        <code>PengaturanWarung</code>. </li>
+      </ul>
+
+      <h3>Pegawai, rumah, outfit</h3>
+      <ul>
+        <li><strong>Pegawai.</strong> <code>PegawaiAturan.tampil_di_game=true</code>. <code>WartegLevel2</code>.
+        <code>warteg</code>. <code>gerobak</code>. <code>ikan</code>. <code>masak</code>. <code>minum</code>. <code>potong</code>. <code>maks_pegawai=3</code>.
+        <code>maks_tanpa_gerobak=1</code>. +1 per <code>Gerobak</code>. <code>Kirana</code>. <code>Pegawai VIP</code>. <code>latihan</code>.
+        <code>upah</code>. </li>
+        <li><strong>Furnitur.</strong> <code>furnitur.tres</code>. 51. <code>FurniturItem</code>. <code>harga</code>. <code>kasur</code>
+        Kasur Set Rp750.000. <code>meja_tv</code> Meja TV Rp850.000. <code>kulkas</code> Kulkas Rp650.000. </li>
+        <li><strong>Outfit.</strong> <code>cewe_outfit5</code>. <code>Hijab Rok Lavender</code>. Rp300.000.
+        <code>cewe_premium6</code>. <code>Hijab Mawar Pita</code>. <code>Premium</code>. <code>buket_tirto</code>. <code>Buket dari Tirto</code>.
+        <code>Koleksi</code>. </li>
+      </ul>
+
+      <h3>Pacaran, SMS, cerita</h3>
+      <ul>
+        <li><strong>Pacaran.</strong> +30 <code>_pcs</code>. 5 per pacar. <code>Pacaran.ADEGAN_PACARAN</code>.
+        <code>ReplayGaleri</code>. </li>
+        <li><strong>KunjunganPacar.</strong> 2 per pacar per minggu. <code>waktu</code>. <code>pagi</code>. <code>malam</code>.
+        <code>KunjunganData</code>. <code>BahanMinuman</code>. <code>Ke Gunung</code>. <code>Nonton Bioskop</code>. <code>Main di Taman</code>.
+        <code>Liat Sunset</code>. <code>Ke Akuarium</code>. </li>
+        <li><strong>Kencan mancing.</strong> <code>JEDA_HARI=2</code>. <code>ACTION=2</code>. <code>MancingAlat.tas()*2</code>.
+        <code>poin_acak</code>. <code>DatePantomim</code>. </li>
+        <li><strong>ChatPacar.</strong> <code>ngambek</code>. <code>kangen</code>. <code>menyapa</code>. <code>ChatPacarData</code>.
+        Satu per pacar per hari. </li>
+        <li><strong>SmsCemburu.</strong> <code>CEMBURU</code>. <code>CEMBURU_HADIAH</code>. <code>_cs6</code>. <code>_cs7</code>. <code>_cs8</code>.
+        <code>SmsTambahan</code>. <code>SmsRomantis</code>. </li>
+        <li><strong>Cerita.</strong> <code>scenes_spesial</code> 128 menjadi 158. <code>.dlg</code>. +87.
+        <code>SceneStep</code>. <code>TAMPIL_CG</code>. <code>SEMBUNYI_CG</code>. <code>PERAYAAN_TAMAT</code>. </li>
+      </ul>
+
+      <h3>Mancing, serangga</h3>
+      <ul>
+        <li><strong>Mancing satuan.</strong> <code>mancing_satuan</code>. <code>kail_dipakai</code>. <code>kail</code>. <code>tas</code>.
+        </li>
+        <li><strong>Konfirmasi selesai.</strong> <code>KailGame</code>. <code>KailPanel</code>. <code>konfirmasi_selesai</code>.
+        <code>akhiri</code>. <code>Lanjut mancing</code>. <code>Umpan</code> tidak kembali. Ikan tetap tersimpan. </li>
+        <li><strong>Serangga.</strong> <code>Batal</code>. <code>BugCatchMinigame</code>. </li>
+        <li><strong>TrenMakanan.</strong> 1-2 per minggu. <code>PERIODE</code>. <code>HARI_PERTAMA</code>.
+        <code>FAKTOR_HARGA</code>. <code>KALI_PESANAN</code>. </li>
+      </ul>
+
       <h2>Versi 0.2E</h2>
-      <p>Versi yang terpasang sekarang: <strong>versionCode 38</strong>, paket
+      <p>Versi sebelumnya: <strong>versionCode 38</strong>, paket
       <code>com.wartegsim.perlium</code>, diperbarui 2 Desember 2026. Angka di halaman lain
-      mengikuti <strong>0.2E</strong>. Versi 0.2D di bawah tetap disimpan sebagai catatan historis.</p>
+      mengikuti <strong>0.2F</strong>. Versi 0.2D di bawah tetap disimpan sebagai catatan historis.</p>
 
       <h3>Versi dan sumber</h3>
       <ul>
@@ -94,7 +162,7 @@
       <h2>Versi 0.2D</h2>
       <p>Versi sebelumnya: <strong>versionCode 35</strong>, paket
       <code>com.wartegsim.perlium</code>. Angka di halaman lain sekarang mengikuti
-      <strong>0.2E</strong>. Bagian 0.2C di bawah tetap disimpan sebagai catatan historis.</p>
+      <strong>0.2F</strong>. Bagian 0.2C di bawah tetap disimpan sebagai catatan historis.</p>
 
       <h3>Versi dan sumber</h3>
       <ul>
@@ -373,8 +441,8 @@
 
 <footer class="footer wrap">
   <span><b>Unofficial Wiki</b></span>
-  <span>Fan-made · by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
+  <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=26"></script>
+<script src="../assets/js/app.js?v=27"></script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Menu &amp; Harga · Warteg Simulator Wiki</title>
-<meta name="description" content="Data menu Warteg Simulator v0.2E: 19 menu plus minyak, harga jual, modal, porsi, stok, peluang dipesan, resep lauk, 11 minuman, dan pasar mingguan.">
+<meta name="description" content="Data menu Warteg Simulator v0.2F: 30 menu plus minyak, harga jual, modal, porsi, stok, peluang dipesan, resep lauk, 11 minuman, dan pasar mingguan.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Menu &amp; Harga · Warteg Simulator Wiki">
-<meta property="og:description" content="Data menu Warteg Simulator v0.2E: 19 menu plus minyak, harga jual, modal, porsi, stok, peluang dipesan, resep lauk, 11 minuman, dan pasar mingguan.">
+<meta property="og:description" content="Data menu Warteg Simulator v0.2F: 30 menu plus minyak, harga jual, modal, porsi, stok, peluang dipesan, resep lauk, 11 minuman, dan pasar mingguan.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/menu-harga.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=26">
+<link rel="stylesheet" href="../assets/css/style.css?v=27">
 </head>
 <body data-page="menu-harga">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -38,18 +38,18 @@
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>Menu &amp; Harga</h1>
-      <p class="lede">0.2E punya 19 menu warteg dan satu barang persediaan, yaitu minyak
+      <p class="lede">0.2F punya 30 menu warteg dan satu barang persediaan, yaitu minyak
       goreng. Semua angka di halaman ini diambil dari berkas data menu (<code>menu.tres</code>)
       yang berhasil dipulihkan. Kalau satu nilai tidak ditulis di berkas itu, game memakai angka
       bawaan dari skripnya.</p>
 
       <div class="callout"><b>Sumber data:</b> <code>menu.tres</code> berhasil dipulihkan sebagai
-      format berkas Godot (RSRC 4.7) dan berisi 19 menu serta satu perlengkapan. Harga, modal, stok, bahan, dan peluang
+      format berkas Godot (RSRC 4.7) dan berisi 30 menu serta satu perlengkapan. Harga, modal, stok, bahan, dan peluang
       di tabel diambil dari berkas itu. Tanda 'bawaan' berarti nilainya tidak ditulis di berkas,
       jadi game memakai angka dari <code>menu_item.gd</code> (skrip aturan tiap menu).</div>
 
       <h2>Daftar menu</h2>
-      <p>Nama dan rincian 19 menu diambil dari <code>menu.tres</code>. Daftar nomor menu di
+      <p>Nama dan rincian 30 menu diambil dari <code>menu.tres</code>. Daftar nomor menu di
       <code>kuis_bank.gd</code> hanya berisi nomornya. Harga di bawah adalah harga dasar sebelum
       kamu mengubahnya.</p>
       <table class="price-table scroll-x">
@@ -71,6 +71,17 @@
           <tr><td>Tempe Goreng</td><td class="rp">3.000 bawaan</td><td class="rp">1.500 bawaan</td><td class="num">0</td><td class="num">0,3 bawaan</td><td>Tempe</td></tr>
           <tr><td>Terong Balado</td><td class="rp">4.000</td><td class="rp">2.000</td><td class="num">0</td><td class="num">0,3 bawaan</td><td>Terong</td></tr>
           <tr><td>Udang Pedas</td><td class="rp">9.000</td><td class="rp">5.500</td><td class="num">0</td><td class="num">0,25</td><td>Udang</td></tr>
+          <tr><td>Oncom</td><td class="rp">3.000</td><td class="rp">1.500</td><td class="num">0</td><td class="num">0,25</td><td>Oncom mentah</td></tr>
+          <tr><td>Tumis Buncis</td><td class="rp">3.500</td><td class="rp">1.700</td><td class="num">0</td><td class="num">0,25</td><td>Buncis</td></tr>
+          <tr><td>Tumis Tauge Tahu</td><td class="rp">3.500</td><td class="rp">1.800</td><td class="num">0</td><td class="num">0,25</td><td>Tauge dan tahu</td></tr>
+          <tr><td>Sayur Nangka</td><td class="rp">4.000</td><td class="rp">2.000</td><td class="num">0</td><td class="num">0,25</td><td>Nangka muda</td></tr>
+          <tr><td>Jamur Crispy</td><td class="rp">4.500</td><td class="rp">2.300</td><td class="num">0</td><td class="num">0,25</td><td>Jamur tiram</td></tr>
+          <tr><td>Capcay Goreng</td><td class="rp">5.000</td><td class="rp">2.800</td><td class="num">0</td><td class="num">0,25</td><td>Sayur capcay</td></tr>
+          <tr><td>Sate Usus</td><td class="rp">5.000</td><td class="rp">2.500</td><td class="num">0</td><td class="num">0,25</td><td>Usus ayam</td></tr>
+          <tr><td>Semur Jengkol</td><td class="rp">6.500</td><td class="rp">3.800</td><td class="num">0</td><td class="num">0,2</td><td>Jengkol</td></tr>
+          <tr><td>Ayam Panggang</td><td class="rp">11.000</td><td class="rp">6.000</td><td class="num">0</td><td class="num">0,2</td><td>Ayam Mentah</td></tr>
+          <tr><td>Ikan Panggang</td><td class="rp">11.000</td><td class="rp">6.000</td><td class="num">0</td><td class="num">0,15</td><td>Ikan Mentah</td></tr>
+          <tr><td>Daging Steak</td><td class="rp">17.000</td><td class="rp">9.000</td><td class="num">0</td><td class="num">0,15</td><td>Daging Mentah</td></tr>
           <tr><td>Sambal Merah</td><td class="rp">1.000</td><td class="rp">500</td><td class="num">0</td><td class="num">0,35</td><td>Cabai merah</td></tr>
           <tr><td>Sambal Ijo</td><td class="rp">1.000</td><td class="rp">500</td><td class="num">0</td><td class="num">0,25</td><td>Cabai ijo</td></tr>
           <tr><td>Lalapan</td><td class="rp">2.000</td><td class="rp">1.000</td><td class="num">0</td><td class="num">0,25</td><td>Sayur lalapan</td></tr>
@@ -81,13 +92,20 @@
         <code>MenuItem</code> (aturan dasar satu menu): harga 3.000, modal 1.500, 5 porsi per
         pembelian, stok 15, hari ke-1, dan peluang 0,3.</li>
         <li>Jumlah porsi per pembelian (<code>porsi_per_beli</code>) tersimpan khusus untuk Nasi
-        dan kedua sambal, masing-masing 10. 16 menu lain memakai bawaan 5. Nilai ini belum
-        dipakai bagian game lain.</li>
-        <li>Peluang dipesan (seberapa sering pembeli memilih menu itu) tersimpan untuk 11 menu.
+        dan kedua sambal, masing-masing 10. 27 menu lain memakai bawaan 5.</li>
+        <li>Peluang dipesan (seberapa sering pembeli memilih menu itu) tersimpan untuk 22 menu.
         Nasi paling besar (0,9), disusul Telur (0,4). 8 menu memakai bawaan 0,3.</li>
         <li>Bahan dan stok dibeli dari Bu Lala atau Kang Cecep. Rinciannya ada di
         <a href="belanja-inventory.html">Belanja &amp; Inventory</a>.</li>
       </ul>
+
+      <h2>Panggangan dari Mei</h2>
+      <p><code>Panggangan</code>, <code>id_alat=panggangan</code>. Kalau perabot ini dimiliki,
+      <code>PengaturanWarung</code> bisa memilih <code>Goreng + Panggang</code>,
+      <code>Goreng saja</code>, atau <code>Panggang saja</code>. <code>Panggangan</code>
+      <code>maks=2</code>, harga Rp150.000, tanpa minyak.</p>
+      <p>Menu panggang <code>Ayam Panggang</code>, <code>Ikan Panggang</code>, dan
+      <code>Daging Steak</code>. <code>Daging Steak</code> memakai bahan <code>empal_goreng</code>.</p>
 
       <h2>Bentuk lauk di piring</h2>
       <p>Tampilan lauk yang dipakai game saat plating. Berguna kalau kamu lupa nama lauk dan
@@ -124,7 +142,7 @@
 
       <h2>Resep lauk</h2>
       <p>Delapan lauk belum bisa dijual sejak awal. Resepnya harus dibuka dulu lewat aplikasi di
-      HP, dan biayanya dipotong dari saldo bank, bukan dari uang tunai di laci. 0.2E menambah
+      HP, dan biayanya dipotong dari saldo bank, bukan dari uang tunai di laci. 0.2F menambah
       delapan resep lagi. Harga keenam belas resep ada di tabel di bawah, semuanya dipotong
       dari saldo bank.</p>
       <table class="price-table">
@@ -186,7 +204,7 @@
       <h2>Jumlah lauk minimal</h2>
       <p>Wiki mencatat syarat <strong>4 lauk</strong> untuk warteg 200 bintang dan
       <strong>5 lauk</strong> untuk 300 bintang. Wiki bawaan game tidak lagi menyebut
-      syarat itu. Hasil recovery 0.2E juga tidak menemukan logika yang memakainya, jadi
+      syarat itu. Hasil recovery 0.2F juga tidak menemukan logika yang memakainya, jadi
       wiki ini tidak menampilkannya sebagai aturan aktif.</p>
 
       <h2>Harga pasar mingguan</h2>
@@ -232,8 +250,8 @@
 
 <footer class="footer wrap">
   <span><b>Unofficial Wiki</b></span>
-  <span>Fan-made · by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
+  <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=26"></script>
+<script src="../assets/js/app.js?v=27"></script>
 </body>
 </html>

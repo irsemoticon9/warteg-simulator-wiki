@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Buka Warung · Warteg Simulator Wiki</title>
-<meta name="description" content="Panduan menjalankan warung Warteg Simulator v0.2E: etalase 8 atau 16 slot, perabot Toko Perabotan Rumah Indah, Warteg Level 2 Rp 2.500.000, antrean, kesabaran pelanggan, dan QRIS.">
+<meta name="description" content="Panduan menjalankan warung Warteg Simulator v0.2F: etalase 8 atau 16 slot, perabot Toko Perabotan Rumah Indah, Warteg Level 2 Rp 2.500.000, antrean, kesabaran pelanggan, dan QRIS.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Buka Warung · Warteg Simulator Wiki">
-<meta property="og:description" content="Panduan menjalankan warung Warteg Simulator v0.2E: etalase 8 atau 16 slot, perabot Toko Perabotan Rumah Indah, Warteg Level 2 Rp 2.500.000, antrean, kesabaran pelanggan, dan QRIS.">
+<meta property="og:description" content="Panduan menjalankan warung Warteg Simulator v0.2F: etalase 8 atau 16 slot, perabot Toko Perabotan Rumah Indah, Warteg Level 2 Rp 2.500.000, antrean, kesabaran pelanggan, dan QRIS.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/warteg-shop.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=26">
+<link rel="stylesheet" href="../assets/css/style.css?v=27">
 </head>
 <body data-page="warteg-shop">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -40,7 +40,7 @@
       <h1>Buka Warung</h1>
       <p class="lede">Satu shift di warteg berjalan begini: menyiapkan etalase, memasak, melayani
       pembeli, lalu menutup buku. Urutannya, perabot yang bisa dibeli,
-      peningkatan warung (upgrade), dan angka antrean yang dipakai 0.2E dijelaskan di bawah.</p>
+      peningkatan warung (upgrade), dan angka antrean yang dipakai 0.2F dijelaskan di bawah.</p>
 
       <div class="callout"><b>Sebelum bisa buka:</b> etalase wajib berisi nasi dan minimal
       satu lauk. Tanpa itu, tombol buka warung tidak aktif.</div>
@@ -62,11 +62,45 @@
 
       <h2>Etalase dan nampan</h2>
       <ul>
-        <li>Etalase menampung <strong>8 slot nampan</strong>. Tanpa Etalase Tambahan, hanya
-        8 pertama yang bisa dipakai; dengan Etalase Tambahan, batasnya jadi <strong>16</strong>.</li>
-        <li>Di awal permainan baru 3 nampan yang terbuka. Nampan maksimal 16 buah.</li>
+        <li>Etalase menampung <strong>8 slot nampan</strong>. Satu Etalase Tambahan membuat
+        batasnya <strong>16</strong>, dua membuat batasnya <strong>24</strong>.</li>
+        <li>Di awal permainan baru 3 nampan yang terbuka. Nampan maksimal 24 buah.</li>
         <li>Slot dan nampan sisanya dibeli di <strong>Toko Perabotan Rumah Indah</strong> milik Mei.</li>
         <li>Isi antar nampan bisa ditukar dengan menarik dan melepas.</li>
+      </ul>
+
+      <h2>Pengaturan Warung</h2>
+      <p><code>PengaturanWarungPanel</code>, tombol <strong>Pengaturan</strong>. Panel ini memuat
+      empat pilihan:</p>
+      <ul>
+        <li><strong>Sticker QRIS.</strong> NYALA/MATI. Kalau Sticker QRIS terpasang, peluang
+        pembayaran QRIS naik dari 35% jadi 70%.</li>
+        <li><strong>Masak.</strong> Kalau <code>Panggangan</code> dimiliki, pilih
+        <strong>Goreng + Panggang</strong>, <strong>Goreng saja</strong>, atau
+        <strong>Panggang saja</strong>.</li>
+        <li><strong>Minuman.</strong> NYALA/MATI. Kalau MATI, pelanggan tidak membeli minuman.
+        Perlu Warteg Level 2 dan <code>BahanMinuman.punya_stall</code>.</li>
+        <li><strong>Dispenser Takar Otomatis.</strong> NYALA/MATI. Kalau NYALA, bahan cair
+        tertuang pas tanpa menakar sendiri. Es batu tetap dijatuhkan. Bawaan MATI.</li>
+      </ul>
+
+      <h2>Pegawai</h2>
+      <p>Kalau Warteg Level 2 selesai dibangun, phone app <strong>Pegawai</strong> bisa membuka
+      sistem kerja. <code>PegawaiAturan.tampil_di_game=true</code>. Rekrut pelamar di tab
+      Lowongan, atur <code>masak</code>, <code>minum</code>, <code>potong</code>, dan jadwal
+      <code>warteg</code>, <code>gerobak</code>, <code>ikan</code> di tab Penempatan. Lihat
+      laporan kerja di tab Laporan.</p>
+      <ul>
+        <li>Tempat kerja: <strong>Warteg</strong>, <strong>Gerobak Kopi</strong>,
+        <strong>Gerobak Ikan</strong>. Gerobak Kopi dan Gerobak Ikan menambah slot pegawai kalau
+        perabotnya dimiliki.</li>
+        <li>Skill <code>masak</code>, <code>minum</code>, <code>potong</code>. Upah per waktu kerja
+        Rp20.000 sampai Rp40.000 dari saldo bank. Slot pegawai <code>maks_pegawai=3</code>,
+        <code>maks_tanpa_gerobak=1</code>, +1 per gerobak.</li>
+        <li>Latihan <code>latihan_hari=3</code>, skill naik <code>latihan_naik=10</code>. Biaya pertama Rp100.000,
+        naik Rp50.000 per latihan sebelumnya.</li>
+        <li>VIP <strong>Kirana</strong> / <strong>Pegawai VIP</strong>, skill <code>masak</code>,
+        <code>minum</code>, <code>potong</code> 75%. Perlu VIP.</li>
       </ul>
 
       <h2>Toko Perabotan Rumah Indah</h2>
@@ -77,10 +111,11 @@
       <table class="price-table scroll-x">
         <thead><tr><th>Perabot</th><th class="num">Awal</th><th class="num">Maks</th><th>Harga normal</th><th>Harga hari 1-10</th></tr></thead>
         <tbody>
-          <tr><td>Nampan Stainless</td><td class="num">3</td><td class="num">16</td><td>30.000, 35.000, 40.000, 50.000, 60.000, 65.000, 70.000, 75.000, 80.000, 85.000, 90.000, 95.000, 100.000</td><td>25.500, 29.800, 34.000, 42.500, 51.000, 55.300, 59.500, 63.800, 68.000, 72.300, 76.500, 80.800, 85.000</td></tr>
-          <tr><td>Etalase Tambahan</td><td class="num">0</td><td class="num">1</td><td class="rp">300.000</td><td class="rp">255.000</td></tr>
+          <tr><td>Nampan Stainless</td><td class="num">3</td><td class="num">24</td><td>30.000, 35.000, 40.000, 50.000, 60.000, 65.000, 70.000, 75.000, 80.000, 85.000, 90.000, 95.000, 100.000, 105.000, 110.000, 115.000, 120.000, 125.000, 130.000, 135.000, 140.000</td><td>25.500, 29.800, 34.000, 42.500, 51.000, 55.200, 59.500, 63.800, 68.000, 72.200, 76.500, 80.800, 85.000, 89.200, 93.500, 97.800, 102.000, 106.200, 110.500, 114.800, 119.000</td></tr>
+          <tr><td>Etalase Tambahan</td><td class="num">0</td><td class="num">2</td><td>300.000, 450.000</td><td>255.000, 382.500</td></tr>
           <tr><td>Lemari Penyimpanan</td><td class="num">0</td><td class="num">1</td><td class="rp">200.000</td><td class="rp">170.000</td></tr>
           <tr><td>Penggorengan</td><td class="num">1</td><td class="num">2</td><td class="rp">180.000</td><td class="rp">153.000</td></tr>
+          <tr><td>Panggangan</td><td class="num">0</td><td class="num">2</td><td class="rp">150.000</td><td class="rp">127.500</td></tr>
           <tr><td>Sambal Merah</td><td class="num">0</td><td class="num">1</td><td class="rp">25.000</td><td class="rp">21.300</td></tr>
           <tr><td>Sambal Ijo</td><td class="num">0</td><td class="num">1</td><td class="rp">25.000</td><td class="rp">21.300</td></tr>
           <tr><td>Wadah Lalapan</td><td class="num">0</td><td class="num">1</td><td class="rp">30.000</td><td class="rp">25.500</td></tr>
@@ -93,7 +128,8 @@
         </tbody>
       </table>
       <ul>
-        <li>Nampan ke-9 sampai ke-16 baru bisa dibeli kalau Etalase Tambahan sudah ada.</li>
+        <li>Nampan ke-9 sampai ke-16 bisa dibeli kalau satu Etalase Tambahan sudah ada.
+        Nampan ke-17 sampai ke-24 memerlukan dua Etalase Tambahan.</li>
         <li>Sticker QRIS menaikkan peluang pembayaran QRIS dari 35% jadi 70%.</li>
         <li>Gelas Takar dan Dispenser Takar Otomatis hanya muncul kalau Warteg Level 2 sudah
         selesai. Dispenser awalnya dalam keadaan MATI.</li>
@@ -196,8 +232,8 @@
 
 <footer class="footer wrap">
   <span><b>Unofficial Wiki</b></span>
-  <span>Fan-made · by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
+  <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=26"></script>
+<script src="../assets/js/app.js?v=27"></script>
 </body>
 </html>
