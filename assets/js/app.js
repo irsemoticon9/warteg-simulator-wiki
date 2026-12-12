@@ -17,18 +17,18 @@
     { id: "quest", label: "Quest & Cerita", items: [
       { id: "cerita-utama", href: "pages/cerita-utama.html", title: "Cerita & Cutscene", desc: "Adegan khusus dan pemicunya", kw: "cutscene cerita alur adegan cerita utama cerita serangga cara menyelesaikan syarat hp bintang relasi" },
       { id: "quest-harian", href: "pages/quest-harian.html", title: "Quest Harian", desc: "Papan quest, hadiah, denda", kw: "quest papan batas waktu batal pesanan sms bungkus ikan serangga denda reputasi cara menyelesaikan langkah antar penerima" },
-      { id: "event-kampung", href: "pages/event-kampung.html", title: "Event Kampung", desc: "Agustusan, lomba, hadiah", kw: "agustusan 17an lomba kampung kerupuk balap karung cerdas cermat hadiah" }
+      { id: "event-kampung", href: "pages/event-kampung.html", title: "Event Kampung", desc: "6 acara, lomba, hadiah", kw: "agustusan 17an lomba kampung kerupuk balap karung cerdas cermat hadiah" }
     ]},
     { id: "karakter", label: "Karakter", items: [
-      { id: "npc", href: "pages/npc.html", title: "NPC & Pelanggan", desc: "14 warga, jadwal, peran", kw: "npc warga profil jadwal lokasi peta pelanggan kontak hp" },
+      { id: "npc", href: "pages/npc.html", title: "NPC & Pelanggan", desc: "15 warga, jadwal, peran", kw: "npc warga profil jadwal lokasi peta pelanggan kontak hp" },
       { id: "relasi-hadiah", href: "pages/relasi-hadiah.html", title: "Relasi & Kado", desc: "Poin, preferensi, ulang tahun", kw: "relasi poin kado hadiah toko pelangi selera suka tidak suka ulang tahun teman" },
-      { id: "romansa", href: "pages/romansa.html", title: "Romansa", desc: "5 jalur, tier dialog", kw: "romansa cinta rani dani tier dialog pacar" },
+      { id: "romansa", href: "pages/romansa.html", title: "Romansa", desc: "6 jalur, tier dialog", kw: "romansa cinta rani dani tier dialog pacar" },
       { id: "pacaran", href: "pages/pacaran.html", title: "Pacaran", desc: "Poin, Mawar, jalur romantis", kw: "pacaran pacar jadian ditolak putus hati pink mawar cokelat pahit romantis gender" },
-      { id: "sms", href: "pages/sms.html", title: "SMS & Balasan", desc: "14 pengirim, balasan chat", kw: "sms balasan pesan chat pengirim romantis sms romantis inbox" }
+      { id: "sms", href: "pages/sms.html", title: "SMS & Balasan", desc: "15 pengirim, balasan chat", kw: "sms balasan pesan chat pengirim romantis sms romantis inbox" }
     ]},
     { id: "ekonomi", label: "Data & Ekonomi", items: [
       { id: "warteg-shop", href: "pages/warteg-shop.html", title: "Buka Warung", desc: "Loop inti: etalase, masak, layani", tag: "INTI", kw: "warung buka etalase masak goreng wajan layani pelanggan tutup shift nasi bungkus" },
-      { id: "menu-harga", href: "pages/menu-harga.html", title: "Menu & Harga", desc: "19 menu, resep & pasar mingguan", kw: "menu harga jual modal untung nasi ayam ikan telur sayur minuman resep" },
+      { id: "menu-harga", href: "pages/menu-harga.html", title: "Menu & Harga", desc: "30 menu, resep & pasar mingguan", kw: "menu harga jual modal untung nasi ayam ikan telur sayur minuman resep" },
       { id: "uang-bank", href: "pages/uang-bank.html", title: "Uang, Kas & Bank", desc: "Pecahan, QRIS, tagihan", kw: "uang kas bank tabungan qris tunai tagihan ojek online ongkir" },
       { id: "belanja-inventory", href: "pages/belanja-inventory.html", title: "Belanja & Inventory", desc: "Bahan, perabot, pakaian", kw: "belanja toko pasar jam buka tutup bahan perabot mei butik outfit hadiah pelangi vitamin puskesmas inventory tas" },
       { id: "buff-kafe", href: "pages/buff-kafe.html", title: "Efek Makanan Kafe", desc: "9 item & efeknya", kw: "kafe kopi minuman buff efek makanan teh jus jeruk mie goreng" }
@@ -84,7 +84,7 @@
       if (g.id === "utama") return;
       var target = isIndex ? "#" + g.id : px + "index.html#" + g.id;
       var active = group && group.id === g.id ? " active" : "";
-      html += '<a class="cat-chip' + active + '" href="' + target + '">' + g.label + "</a>";
+      html += '<a class="cat-chip' + active + '" href="' + target + '"' + (active ? ' aria-current="page"' : "") + '>' + g.label + "</a>";
     });
     html += "</div></nav>";
 
@@ -93,12 +93,19 @@
     var themeBtn = document.getElementById("theme-btn");
     themeBtn.addEventListener("click", function () {
       var el = document.documentElement;
-      var toDark = el.dataset.theme !== "dark";
-      el.dataset.theme = toDark ? "dark" : "light";
-      try { localStorage.setItem("wt-theme", el.dataset.theme); } catch (e) {}
+      var h = el.dataset.theme;
+      var toDark = h !== "dark";
+      var next = toDark ? "dark" : "light";
+      el.dataset.theme = next;
+      try { localStorage.setItem("wt-theme", next); } catch (e) {}
       themeBtn.innerHTML = toDark ? ICONS.moon : ICONS.sun;
+      themeBtn.setAttribute("aria-pressed", toDark ? "true" : "false");
+      themeBtn.setAttribute("aria-label", toDark ? "Ganti tema terang" : "Ganti tema gelap");
     });
     themeBtn.innerHTML = document.documentElement.dataset.theme === "dark" ? ICONS.moon : ICONS.sun;
+    var isDark = document.documentElement.dataset.theme === "dark";
+    themeBtn.setAttribute("aria-pressed", isDark ? "true" : "false");
+    themeBtn.setAttribute("aria-label", isDark ? "Ganti tema terang" : "Ganti tema gelap");
 
     var input = document.getElementById("search-input");
     var out = document.getElementById("search-out");

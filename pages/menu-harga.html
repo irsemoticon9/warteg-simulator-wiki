@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=27">
+<link rel="stylesheet" href="../assets/css/style.css?v=28">
 </head>
 <body data-page="menu-harga">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -207,6 +207,22 @@
       syarat itu. Hasil recovery 0.2F juga tidak menemukan logika yang memakainya, jadi
       wiki ini tidak menampilkannya sebagai aturan aktif.</p>
 
+      <h2>Menu yang lagi tren</h2>
+      <p><code>TrenMakanan</code> tiap minggu memilih satu atau dua menu yang jadi buruan warga.
+      Kabarnya ditayangkan di TV dalam game. Saat menu itu sedang tren, pembeli lebih sering
+      memesannya dan lebih toleran kalau harga naik.</p>
+      <table class="price-table">
+        <thead><tr><th>Hal</th><th>Nilai</th><th>Keterangan</th></tr></thead>
+        <tbody>
+          <tr><td>Periode</td><td class="num">7 hari</td><td><code>PERIODE=7</code></td></tr>
+          <tr><td>Mulai aktif</td><td class="num">hari ke-4</td><td><code>HARI_PERTAMA=4</code></td></tr>
+          <tr><td>Jumlah menu tren</td><td class="num">1 atau 2 per minggu</td><td>Dipilih acak dari menu lauk yang sudah terbuka</td></tr>
+          <tr><td>Kenaikan pesanan</td><td class="num">x2</td><td><code>KALI_PESANAN=2</code>, peluang dipesan menu itu dikalikan dua</td></tr>
+          <tr><td>Toleransi harga</td><td class="num">x1,4</td><td><code>FAKTOR_HARGA=1,4</code>. Harga jual yang lebih tinggi tetap dianggap wajar saat mengevaluasi pesanan</td></tr>
+          <tr><td>Cara baca</td><td colspan="2">Tren menaikkan peluang pesanan, bukan otomatis menaikkan harga. Harga tetap kamu atur sendiri.</td></tr>
+        </tbody>
+      </table>
+
       <h2>Harga pasar mingguan</h2>
       <p>Harga modal bahan berubah setiap minggu game. Harga jual ikan dan serangga juga berubah,
       dengan aturan sendiri.</p>
@@ -252,6 +268,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=27"></script>
+<script src="../assets/js/app.js?v=28"></script>
 </body>
 </html>

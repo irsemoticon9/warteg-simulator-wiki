@@ -35,7 +35,7 @@ Lalu buka http://localhost:8471.
 
 ## Catatan versi aset
 
-File `index.html` dan semua halaman di `pages/` memuat `app.js?v=27` dan
-`style.css?v=27`. Naikkan angka versi setiap kali mengubah file JS/CSS supaya
+File `index.html` dan semua halaman di `pages/` memuat `app.js?v=28` dan
+`style.css?v=28`. Naikkan angka versi setiap kali mengubah file JS/CSS supaya
 browser tidak memakai salinan lama dari cache.
-Versi 27 dipakai karena pembaruan isi + cache 0.2F.
+Versi 28 dipakai karena pembaruan isi + cache 0.2F.
