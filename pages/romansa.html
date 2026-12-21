@@ -26,19 +26,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=28">
+<link rel="stylesheet" href="../assets/css/style.css?v=30">
 </head>
 <body data-page="romansa">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
 <div id="shell-root"></div>
-<div id="search-out"></div>
 
 <main class="wrap with-toc" id="konten">
   <article class="article">
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>Romansa</h1>
-      <p class="lede">v0.2F punya <strong>enam jalur romansa</strong>: Rani, Laras, dan Putri untuk
+      <p class="lede">v0.3A punya <strong>enam jalur romansa</strong>: Rani, Laras, dan Putri untuk
       pemain cowok; Tirto, Bima, dan Dani untuk pemain cewek. Pemain adalah MC (tokoh yang kamu mainkan).
       Di bawah ada tingkat obrolan, adegan cerita (cutscene), SMS, kado, dan
       kenang-kenangannya.</p>
@@ -100,7 +99,7 @@
         <thead><tr><th>Adegan</th><th>Pemicu</th><th>Isi singkat</th></tr></thead>
         <tbody>
           <tr><td>Adegan Rani pertama</td><td>Sekolah, Pagi (Senin sampai Jumat), setelah kamu saling kenal</td><td>Rani menegur Jamal soal bolos</td></tr>
-          <tr><td>Adegan Rani kedua</td><td>Taman, Malam, Rabu/Jumat, relasi minimal 10, jeda 1 hari</td><td>Obrolan melepas penat, diiringi musik sendu</td></tr>
+          <tr><td>Adegan Rani kedua</td><td>Taman, Malam, Rabu/Jumat, relasi minimal 10, setelah adegan pertama, jeda 1 hari</td><td>Obrolan melepas penat, diiringi musik sendu</td></tr>
           <tr><td>Adegan Rani ketiga</td><td>Jalan Serba Ada, Siang, Sabtu, relasi minimal 20</td><td>Rani dan buku yang dibacanya</td></tr>
           <tr><td>Adegan Rani keempat</td><td>Kafe (Jalan 1), Siang, Sabtu, relasi minimal 30</td><td>Bertemu di kafe</td></tr>
           <tr><td>Adegan Rani kelima</td><td>Pasar, Pagi, Minggu, relasi minimal 40</td><td>Bertemu di pasar</td></tr>
@@ -111,29 +110,35 @@
           <tr><td>Adegan Dani kelima</td><td>Gunung 1, Pagi+Siang, hari Kamis, relasi minimal 40, setelah adegan sebelumnya</td><td>Jalan ke Gunung 2, insiden monyet, foto kenangan</td></tr>
         </tbody>
       </table>
-      <p>v0.2F juga punya adegan untuk jalur lain, antara lain <code>bima_cs1</code> sampai
-      <code>bima_cs5</code>, <code>laras_cs0</code> sampai <code>laras_cs4</code>,
-      <code>tirto_cs1</code> sampai <code>tirto_cs5</code>, <code>dani_cs6_polisi</code>, dan
-      sepuluh adegan Putri mulai <code>putri_cs1_kado_pertama</code> sampai
-      <code>putri_cs10_bintang_di_puncak</code> (cs adalah singkatan cutscene). Berkas adegan untuk
-      jalur ini sudah berhasil dipulihkan, sehingga syarat dan langkahnya bisa dibaca. Misalnya
-      <code>bima_cs2_kopi_gagal</code> memakai Kafe, Siang, relasi minimal 20, dan jeda satu hari.
+      <p>Jalur lain juga punya rangkaian adegan panjang di 0.3A. Rani, Bima, Tirto, dan Dani
+      masing-masing punya adegan <code>cs</code> sampai nomor 10, Laras dari
+      <code>laras_cs0_butik_baru</code> sampai <code>laras_cs10_jaket_satu_kalimat</code>, dan
+      Putri dari <code>putri_cs1_kado_pertama</code> sampai <code>putri_cs10_bintang_di_puncak</code>
+      (cs adalah singkatan cutscene). Tiap jalur juga punya beberapa adegan <code>pcs</code>
+      setelah jadian. Misalnya <code>rani_cs6_kopi_tanpa_filter</code> sampai
+      <code>rani_cs10_senja_di_dermaga</code> dan <code>dani_cs6_polisi</code> sampai
+      <code>dani_cs10_janji_puncak</code>. Syarat dan langkah tiap adegan dibaca dari berkas
+      <code>.tres</code> di folder <code>assets/scenes_spesial/</code>. Contohnya
+      <code>bima_cs2_kopi_gagal</code> memakai Kafe, Kamis sampai Minggu Siang, relasi minimal 20,
+      jeda satu hari, dan baru muncul setelah <code>bima_cs1_pesanan_tanpa_nama</code>.
       Rincian lengkap ada di <a href="cerita-utama.html">Cerita &amp; Cutscene</a>.</p>
 
       <h2>SMS romantis</h2>
       <p>SMS acak masuk dengan peluang 10% per hari, jeda minimal 2 hari, dan hanya mulai hari
       ke-3. Isinya dibagi tiga kumpulan menurut poin minimal: <strong>biasa</strong> mulai 10,
       <strong>dekat</strong> mulai 25, dan <strong>romantis</strong> mulai 40. Kumpulan romantis
-      hanya dipakai untuk jalur yang sedang aktif. Tidak ada bobot tiga kali lipat seperti yang
-      tercantum di wiki lama.</p>
+      hanya dipakai untuk jalur yang sedang aktif, dan tiap SMS romantis dimasukkan tiga kali ke
+      daftar calon. Karena itu peluangnya lebih besar daripada SMS biasa atau dekat.</p>
       <ul>
         <li>Rani, versi romantis: <em>"Makasih ya udah selalu ada. Dekat kamu rasanya tenang banget."</em></li>
         <li>Dani, versi romantis: <em>"Besok kita ketemu gak? Ada tempat bagus yang pengen aku tunjukin ke kamu."</em></li>
       </ul>
-      <p>Selain SMS acak ada <strong>SmsRomantis</strong> untuk enam penerima: Rani, Dani,
-      Tirto, Laras, Bima, dan Putri. Tiap SMS memberi tiga pilihan balasan. SMS tingkat sedang: 20 poin.
-      Balasan: 40 poin. Paling banyak <strong>2 kali per minggu</strong>. Pilihan
-      balasan baru terbuka saat poin mencapai 40.</p>
+      <p>Selain SMS acak ada <strong>SmsRomantis</strong> untuk NPC jalur romansa yang sudah
+      dikenal dan cocok dengan gender pemain (Rani, Putri, dan Laras untuk cowok; Tirto, Bima, dan
+      Dani untuk cewek). Tiap SMS memberi tiga pilihan balasan. SMS tingkat sedang mulai 20 poin,
+      balasan mulai 40 poin. Untuk yang belum jadian, paling banyak <strong>2 kali per minggu</strong>;
+      kalau sudah jadian, jadwalnya tetap tiap dua hari. Pilihan balasan baru terbuka saat poin
+      mencapai 40.</p>
       <p>Sistem balasan umum yang lebih luas didokumentasikan di halaman
       <a href="sms.html">SMS &amp; Balasan</a>.</p>
 
@@ -175,6 +180,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=28"></script>
+<script src="../assets/js/app.js?v=30"></script>
 </body>
 </html>

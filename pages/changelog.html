@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Catatan Versi · Warteg Simulator Wiki</title>
-<meta name="description" content="Catatan versi Warteg Simulator: apa yang berubah di 0.2F, 0.2E, 0.2D, 0.2C, 0.2B, 0.1c, dan 0.1b, dari pacaran dan hadiah, item spesial, cerita dan mini-game, SMS, sampai Warteg Level 2 dan profil warga di HP.">
+<meta name="description" content="Catatan versi Warteg Simulator: apa yang berubah di 0.3A, 0.2F, 0.2E, 0.2D, 0.2C, 0.2B, 0.1c, dan 0.1b, dari peternakan, ladang, dan 61 furnitur sampai pacaran, hadiah, item spesial, cerita dan mini-game, SMS, serta Warteg Level 2.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Catatan Versi Warteg Simulator Wiki">
-<meta property="og:description" content="Catatan versi Warteg Simulator: apa yang berubah di 0.2F, 0.2E, 0.2D, 0.2C, 0.2B, 0.1c, dan 0.1b, dari pacaran dan hadiah, item spesial, cerita dan mini-game, SMS, sampai Warteg Level 2 dan profil warga di HP.">
+<meta property="og:description" content="Catatan versi Warteg Simulator: apa yang berubah di 0.3A, 0.2F, 0.2E, 0.2D, 0.2C, 0.2B, 0.1c, dan 0.1b, dari peternakan, ladang, dan 61 furnitur sampai pacaran, hadiah, item spesial, cerita dan mini-game, SMS, serta Warteg Level 2.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/changelog.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,12 +26,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=28">
+<link rel="stylesheet" href="../assets/css/style.css?v=30">
 </head>
 <body data-page="changelog">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
 <div id="shell-root"></div>
-<div id="search-out"></div>
 
 <main class="wrap with-toc" id="konten">
   <article class="article">
@@ -41,9 +40,105 @@
       <p class="lede">Daftar perubahan antar versi Warteg Simulator, dibaca langsung dari kode
       game. Cocokkan halaman panduan lain dengan versi yang tercantum di sini.</p>
 
+      <h2>Versi 0.3A</h2>
+      <p>Versi aktif: <strong>versionCode 50</strong>, paket <code>com.wartegsim.perlium</code>,
+      diperbarui 15 Desember 2026. Halaman lain mengikuti <strong>0.3A</strong>. Versi 0.2F di
+      bawah tetap disimpan sebagai catatan historis.</p>
+
+      <h3>Versi dan sumber</h3>
+      <ul>
+        <li>Recovery APK 0.3A. <code>project.godot</code>. <code>application/config/version="0.3A"</code>.
+        Godot 4.7. <code>application/config/version_ios="1.5"</code>.</li>
+        <li>Perbandingan <code>scripts/</code>. <code>scripts</code> 415 menjadi 471. +56 baru.</li>
+      </ul>
+
+      <h3>Peternakan dan breeding</h3>
+      <ul>
+        <li><strong>Peternakan</strong> Rp 10.000.000, dibangun 3 hari lewat Pak Joko. Kandang sapi
+        dan kandang ayam harus diperbaiki dulu: Rp 5.000.000 untuk sapi, Rp 3.000.000 untuk ayam.
+        Kapasitas awal 5 slot.</li>
+        <li><strong>Hewan</strong> dibeli di Toko Ternak Berkah dari Mas Agus: ayam Rp 100.000,
+        kambing Rp 1.000.000, domba Rp 1.500.000, sapi Rp 3.000.000. Waktu dewasa: ayam 5 hari,
+        kambing 7, domba 10, sapi 12. Hewan bisa dijual kembali dihitung dari 0,5 sampai 1,2 kali
+        harga beli, dan hewan yang sedang breeding tidak bisa dijual.</li>
+        <li><strong>Pakan dan obat</strong>: Pakan Ternak Rp 1.500, Obat Ternak Rp 15.000, Ramuan
+        Kawin Ternak Rp 500.000. Hati maksimal 100; telat makan mengurangi 8 hati per hari dan bisa
+        membuat hewan sakit (4 sampai 6 hari, hati turun 25).</li>
+        <li><strong>Alat kandang</strong>: Kotak Penyimpanan Rp 500.000, Auto Feeder Rp 25.000.000,
+        Auto Collect Rp 15.000.000. Auto Feeder dan Auto Collect wajib punya Kotak Penyimpanan dulu.</li>
+        <li><strong>Hasil ternak</strong>: telur Rp 8.000, susu sapi Rp 60.000, susu kambing
+        Rp 40.000, wol Rp 135.000, susu cokelat Rp 90.000, susu strawberry Rp 120.000. Varian besar
+        (hati minimal 90) bernilai 1,5 kali lipat.</li>
+        <li><strong>Breeding</strong>: 14 hari, lalu jeda 7 hari, butuh 1 slot kosong, dua hewan
+        sejenis, dan Ramuan Kawin. Kedua induk harus makan tiap hari dan tidak sakit. Dua sapi
+        dengan hati minimal 90 menambah 5% peluang corak langka (stroberi atau cokelat).</li>
+      </ul>
+
+      <h3>Ladang dan kebun</h3>
+      <ul>
+        <li><strong>Ladang</strong> di belakang rumah dengan 6 petak dan 24 tanaman, 8 per musim
+        (Panas, Cerah, Hujan). Pertama kali dibuka mendapat 6 × 4 bibit tiap musim.</li>
+        <li><strong>Alat ladang</strong> (cangkul, tanam, siram, panen) punya 4 level dengan harga
+        Rp 500.000, Rp 1.500.000, dan Rp 3.000.000. Sprinkler Rp 6.000.000, maksimal 6 petak; hujan
+        menyiram otomatis. Tanaman layu setelah 5 hari tidak dirawat.</li>
+        <li><strong>Hasil panen</strong> bisa dijual atau diolah jadi lauk dan minuman, misalnya
+        cabai rawit jadi sambal, timun jadi lalapan, dan kentang jadi perkedel.</li>
+        <li><strong>Toko Bibit Subur</strong> dari Bu Yuli menjual bibit musim berjalan dan alat
+        ladang. Setelah cerita ke-5 Bu Yuli, tokonya menjual bibit semua musim.</li>
+      </ul>
+
+      <h3>Toko baru dan NPC</h3>
+      <ul>
+        <li><strong>Toko Ternak Berkah</strong> (Mas Agus, tutup Rabu) dan <strong>Toko Bibit
+        Subur</strong> (Bu Yuli, tutup Jumat) ada di jalur Pasar ke Peternakan. Mas Agus juga
+        membeli hasil ternak, Bu Yuli membeli hasil panen.</li>
+        <li><strong>Tiga NPC baru</strong>: Bang Jaka (nelayan), Mas Agus (penjaga Toko Ternak),
+        dan Bu Yuli (penjaga Toko Bibit). Total NPC menjadi 18.</li>
+        <li><strong>Pak Joko</strong> sekarang juga mengerjakan kandang sapi dan ayam, perbaikan
+        kandang, upgrade kandang khusus VIP (sapi Rp 10.000.000, ayam Rp 5.000.000, jadi 10 slot),
+        serta perahu Bang Jaka Rp 3.000.000.</li>
+      </ul>
+
+      <h3>Rumah dan furnitur</h3>
+      <ul>
+        <li><strong>Furnitur</strong> bertambah dari 51 menjadi <strong>61</strong>: kamar 7, tamu 16,
+        dapur 9, dekorasi 9, dinding 20. Item baru antara lain sekat, cermin berdiri, keranjang
+        cucian, laci cermin, dan meja rias. Furnitur bisa dijual kembali dari rata-rata harga beli.</li>
+        <li><strong>Delapan tema ruang</strong>: Peach Hangat (bawaan), Gading &amp; Kayu, Hijau
+        Sage, Biru Langit, Rose &amp; Marmer, Scandinavian, Terakota, dan Putih Tulang. Ganti tema
+        Rp 1.000.000. Rumah juga bisa diperluas dua tingkat dengan Rp 15.000.000 dan Rp 30.000.000.</li>
+      </ul>
+
+      <h3>Cloud, login, nama, dan outfit</h3>
+      <ul>
+        <li><strong>Cloud save</strong> memakai 5 slot dengan pilihan unggah, muat, atau putuskan
+        konflik. Backup otomatis berjalan tiap 7 hari setelah tidur, dan unduhan menyisakan cadangan
+        <code>.bak</code>.</li>
+        <li><strong>Login harian</strong> tetap 5 hari. Hari ke-2 khusus VIP memberi baju VIP cowok
+        atau cewek sekali saja; hadiah VIP yang terlewat bisa diambil sampai siklus berganti.</li>
+        <li><strong>Ganti nama</strong>: pemain biasa dapat 1 kali gratis, VIP bebas mengganti nama.
+        Nama maksimal 12 karakter.</li>
+        <li><strong>Outfit</strong>: pakaian premium dan jadwal outfit per hari Senin sampai Minggu
+        untuk VIP lewat panel Jadwal Outfit di Lemari.</li>
+      </ul>
+
+      <h3>Order Online dan cerita</h3>
+      <ul>
+        <li><strong>Order Online</strong> sekarang langsung menambah stok atau perabot pada hari
+        yang sama. Ongkir Rp 8.000 dan gratis untuk pembelian berikutnya ke toko yang sama di hari
+        yang sama. Online ke Kang Cecep, Bu Lala, dan Mei hanya bisa QRIS; online ke Mas Agus
+        (tab pakan) dan Bu Yuli (tab bibit) bisa tunai atau QRIS. Konstanta
+        <code>HARI_KIRIM = 1</code> dan antrean <code>pending</code> ada di skrip, tetapi alur
+        pembelian tidak memakainya.</li>
+        <li><strong>17 cutscene baru</strong> untuk Mas Agus, Bu Yuli, dan Bang Jaka, masing-masing
+        5 adegan. Ada 4 minigame baru: Tangkap Anak Ayam, Bakar Ikan, Giring Anak Ayam, dan Tata Rak
+        Bibit.</li>
+        <li><strong>Bantuan Mei</strong> bertambah dari 41 menjadi <strong>56 varian</strong>.</li>
+      </ul>
+
       <h2>Versi 0.2F</h2>
-      <p>Versi aktif: <strong>versionCode 39</strong>, paket <code>com.wartegsim.perlium</code>.
-      Halaman lain mengikuti <strong>0.2F</strong>. Versi 0.2E di bawah tetap disimpan sebagai
+      <p>Versi sebelumnya: <strong>versionCode 39</strong>, paket <code>com.wartegsim.perlium</code>.
+      Versi 0.3A di atas yang berlaku sekarang. Versi 0.2E di bawah tetap disimpan sebagai
       catatan historis.</p>
 
       <h3>Versi dan sumber</h3>
@@ -443,6 +538,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=28"></script>
+<script src="../assets/js/app.js?v=30"></script>
 </body>
 </html>

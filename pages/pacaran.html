@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pacaran · Warteg Simulator Wiki</title>
-<meta name="description" content="Sistem pacaran di Warteg Simulator 0.2F: batas poin 200 sesudah jadian, hati pink, Mawar untuk menembak ulang, dan aturan putus.">
+<meta name="description" content="Sistem pacaran di Warteg Simulator 0.3A: batas poin 200 sesudah jadian, hati pink, Mawar untuk menembak ulang, kunjungan pacar, kencan, dan aturan putus.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Pacaran · Warteg Simulator Wiki">
-<meta property="og:description" content="Sistem pacaran di Warteg Simulator 0.2F: batas poin 200 sesudah jadian, hati pink, Mawar untuk menembak ulang, dan aturan putus.">
+<meta property="og:description" content="Sistem pacaran di Warteg Simulator 0.3A: batas poin 200 sesudah jadian, hati pink, Mawar untuk menembak ulang, kunjungan pacar, kencan, dan aturan putus.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/pacaran.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,19 +26,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=28">
+<link rel="stylesheet" href="../assets/css/style.css?v=30">
 </head>
 <body data-page="pacaran">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
 <div id="shell-root"></div>
-<div id="search-out"></div>
 
 <main class="wrap with-toc" id="konten">
   <article class="article">
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>Pacaran</h1>
-      <p class="lede">Di Warteg Simulator 0.2F, punya pacar mengubah batas poin relasi (angka
+      <p class="lede">Di Warteg Simulator 0.3A, punya pacar mengubah batas poin relasi (angka
       kedekatan dengan warga), menambah tanda hati pink, dan menutup jalur romantis lain selama
       hubungan berjalan. Angka, alur jadian dan putus, serta enam warga yang
       bisa dipacari ada di bawah.</p>
@@ -78,7 +77,7 @@
 
       <h2>Peringatan saat berpacaran</h2>
       <div class="callout"><b>Kutipan kode:</b> teks di bawah diambil dari berkas
-      <code>pacaran.gd</code> baris 109 sampai 113. Tanda <code>%s</code> diganti dengan nama
+      <code>pacaran.gd</code> baris 169 sampai 173. Tanda <code>%s</code> diganti dengan nama
       warga yang kamu dekati saat pesan tampil di game.</div>
       <blockquote>
         <p>Sebelum lanjut, perhatikan:</p>
@@ -104,20 +103,36 @@
         </tbody>
       </table>
       <h3>Kunjungan pacar</h3>
-      <p>0.2F menambah <code>KunjunganPacar</code>. Dengan pacar aktif, kamu mendapat kunjungan <code>kunjungan_pacar</code>
-      <code>2 per pacar per minggu</code>. <code>KunjunganPacar.KUNJUNGAN_PER_MINGGU</code>. <code>KunjunganPacar.hari_jadwal</code>.
-      <code>KunjunganPacar.waktu_hari</code>. <code>pagi</code>. <code>malam</code>. Kunjungan hanya di <code>Warteg Level 2</code>
-      <code>WartegLevel2.MAP_WARTEG</code>. <code>Pagi</code>. <code>Malam</code>. <code>w=pagi</code>. <code>malam</code>. <code>semua</code>. <code>lv2</code>.
-      <code>BahanMinuman.punya_stall</code>. </p>
-      <p>Adegan <code>KunjunganData</code>. <code>Ke Gunung</code>. <code>Nonton Bioskop</code>. <code>Main di Taman</code>. <code>Liat Sunset</code>.
-      <code>Ke Akuarium</code>. <code>DatePantomim</code>. <code>DateBioskop</code>. <code>DateTaman</code>. <code>DateSenja</code>. <code>DateAkuarium</code>. </p>
+      <p><code>KunjunganPacar</code> menjadwalkan <strong>2 kunjungan per minggu</strong> untuk pacar
+      yang sedang aktif. Harinya diacak tetap tiap minggu oleh
+      <code>KunjunganPacar.hari_jadwal</code>, dan pagi atau malamnya ditentukan
+      <code>KunjunganPacar.waktu_hari</code> (<code>pagi</code> atau <code>malam</code>).
+      Kunjungan hanya muncul saat kamu berada di peta Warteg
+      (<code>warteg.tscn</code>). Kunjungan pagi berlangsung saat fase Pagi;
+      kunjungan malam hanya saat fase Malam ketika warung sudah tutup
+      (<code>WartegState.fase_tutup == WartegState.kunci_fase()</code>). Sebagian dialog
+      <code>KunjunganData</code> bertanda <code>lv2</code> baru muncul kalau kamu sudah punya
+      stall minuman
+      (<code>BahanMinuman.punya_stall</code>). Adegannya berjalan singkat: pacar datang,
+      mengobrol, lalu pergi.</p>
 
-      <h3>Kencan mancing</h3>
-      <p>0.2F punya ajakan mancing bareng pacar. Syaratnya kamu sedang berpacaran, salah satu
-      jalur romansa aktif, tidak ada acara kampung, dan tidak wajib tidur. <code>JEDA_HARI=2</code>. <code>ACTION=2</code>.
-      Umpan yang harus disiapkan dua kali muatan Tas Ikan. <code>MancingAlat.tas()*2</code>. Kalau umpannya
-      kurang, pancing belum ada, atau action kurang, ajakan ditolak. <code>poin_acak</code>. <code>DatePantomim.POIN_MIN=5</code>.
-      <code>DatePantomim.POIN_MAKS=10</code>. </p>
+      <h3>Kencan dengan pacar</h3>
+      <p>Saat mengobrol dengan pacar aktif, muncul pilihan <strong>Date</strong> kalau tidak ada
+      acara kampung dan kamu tidak sedang wajib tidur. Isinya ajakan <strong>Temenin aku
+      mancing</strong> dan lima jenis kencan: <strong>Ke Gunung</strong>, <strong>Nonton
+      Bioskop</strong>, <strong>Main di Taman</strong>, <strong>Liat Sunset</strong>, dan
+      <strong>Ke Akuarium</strong>. Tiap pilihan muncul kalau pacarmu punya adegan untuk jenis
+      itu dan adegan <code>pcs</code> dengan nomor yang sama sudah selesai
+      (<code>Pacaran.date_terbuka</code>): Ke Gunung butuh <code>pcs1</code>, Nonton Bioskop
+      <code>pcs2</code>, Main di Taman <code>pcs3</code>, Liat Sunset <code>pcs4</code>, dan Ke
+      Akuarium <code>pcs5</code>. Liat Sunset dan Ke Akuarium juga punya syarat ketersediaan
+      masing-masing.</p>
+      <p>Semua kencan punya jeda <strong>2 hari</strong> (<code>JEDA_HARI=2</code>) dan memakai
+      <strong>2 action</strong> (<code>ACTION=2</code>). Ajakan mancing juga butuh pancing dan
+      umpan minimal dua kali muatan Tas Ikan (<code>MancingAlat.tas()*2</code>); kalau umpannya
+      kurang, pancing belum ada, atau action kurang, ajakan ditolak. Kencan yang benar-benar
+      dijalani menambah poin relasi acak <strong>5 sampai 10 poin</strong>
+      (<code>DatePantomim.POIN_MIN=5</code>, <code>POIN_MAKS=10</code>).</p>
       <p>Teks ajakan dan balasannya berbeda untuk masing-masing pacar, termasuk Putri. Dani
       misalnya mau duduk di belakangmu dan menjaga dari ikan galak, sementara yang lain punya
       gaya bicara sendiri.</p>
@@ -134,6 +149,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=28"></script>
+<script src="../assets/js/app.js?v=30"></script>
 </body>
 </html>

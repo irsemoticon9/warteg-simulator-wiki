@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Semua Mini-Game · Warteg Simulator Wiki</title>
-<meta name="description" content="Daftar mini-game Warteg Simulator v0.2F: 15 konteks yang menjeda x2, warung, mancing, serangga, kerja RT, kuli, 41 varian bantuan Mei, Iqro, Hiragana, dan event kampung.">
+<meta name="description" content="Daftar mini-game Warteg Simulator 0.3A: 18 konteks yang menjeda x2, warung, mancing, serangga, kerja RT, kuli, 56 varian bantuan Mei, Iqro, Hiragana, dan event kampung.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Semua Mini-Game · Warteg Simulator Wiki">
-<meta property="og:description" content="Daftar mini-game Warteg Simulator v0.2F: 15 konteks yang menjeda x2, warung, mancing, serangga, kerja RT, kuli, 41 varian bantuan Mei, Iqro, Hiragana, dan event kampung.">
+<meta property="og:description" content="Daftar mini-game Warteg Simulator 0.3A: 18 konteks yang menjeda x2, warung, mancing, serangga, kerja RT, kuli, 56 varian bantuan Mei, Iqro, Hiragana, dan event kampung.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/minigame.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,21 +26,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=28">
+<link rel="stylesheet" href="../assets/css/style.css?v=30">
 </head>
 <body data-page="minigame">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
 <div id="shell-root"></div>
-<div id="search-out"></div>
 
 <main class="wrap with-toc" id="konten">
   <article class="article">
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>Semua Mini-Game</h1>
-      <p class="lede">0.2F punya 15 situasi yang membuat kecepatan x2 berhenti sementara,
-      dari berjualan di warung dan memancing sampai naik ojek. Aturan tiap
-      sesi, upah pekerjaan, 41 variasi mini-game bantuan dari Mei, dan sembilan mini-game yang
+      <p class="lede">0.3A punya 18 situasi yang membuat kecepatan x2 berhenti sementara,
+      dari berjualan di warung, memancing naik perahu, dan berkebun di ladang sampai naik ojek.
+      Aturan tiap sesi, upah pekerjaan, 56 variasi mini-game bantuan dari Mei, dan mini-game yang
       hanya muncul di adegan cerita pendek (cutscene).</p>
 
       <div class="callout warn"><b>Cara kerja x2:</b> tombolnya bertuliskan x2, tetapi pengali
@@ -48,11 +47,13 @@
       berhenti sementara begitu panel mini-game terbuka. Untuk pemain non-VIP, sisa lima menit
       juga tidak berkurang selama jeda itu.</div>
 
-      <h2>15 situasi yang menghentikan kecepatan x2</h2>
+      <h2>18 situasi yang menghentikan kecepatan x2</h2>
       <ol>
         <li>Warung (WartegShop), termasuk panel minuman Es Teh saat melayani pesanan.</li>
-        <li>Memancing (FishingPanel).</li>
+        <li>Lomba mancing acara kampung (FishingPanel): lima lemparan, ikan terberat menang.</li>
+        <li>Memancing naik perahu (KailGame): berlayar cari titik ikan lalu tarik kail.</li>
         <li>Tangkap serangga (BugCatchMinigame).</li>
+        <li>Berkebun di ladang (LadangMinigame): mencangkul, menanam, menyiram, dan memanen.</li>
         <li>Kerja bakti RT (KerjaRTMinigame): memotong rumput dan menyapu lapangan.</li>
         <li>Kerja kuli (KuliMinigame): memindahkan pasir, mengangkat karung semen, dan menangkap
         bata.</li>
@@ -63,17 +64,19 @@
         <li>Lomba makan kerupuk (KerupukMinigame).</li>
         <li>Balap karung (BalapKarungMinigame).</li>
         <li>Adu layangan saat event (LayanganMinigame).</li>
+        <li>Menonton kembang api saat Malam Kembang Api (KembangApiAcara).</li>
         <li>Mencampur minuman di warung dan tutorial (EsTehMinigame).</li>
-        <li>Mini-game bantuan warga dari Mei, 41 varian (MeiMinigame).</li>
+        <li>Mini-game bantuan warga dari Mei, 56 varian (MeiMinigame).</li>
         <li>Perjalanan ojek (OjekPerjalanan): hanya urutan adegan perjalanan, bukan mini-game yang
         bisa dimainkan.</li>
         <li>Cerdas cermat (CerdasCermatMinigame).</li>
       </ol>
 
       <h2>Mini-game dalam cutscene</h2>
-      <p>Sembilan sesi berikut dipicu oleh adegan cerita baru (cutscene). Sesi ini
-      tidak termasuk 15 situasi yang menghentikan x2 di atas, dan bukan pula varian bantuan dari
-      Mei. Cara mainnya dibaca dari skrip mini-game di paket 0.2F.</p>
+      <p>Tiga belas sesi berikut dipicu oleh adegan cerita (cutscene) lewat langkah MINIGAME.
+      Mesinnya sama dengan varian bantuan Mei: semua id-nya ada di daftar MeiMinigame, jadi
+      panelnya juga menjeda kecepatan x2 seperti situasi Mei di atas. Cara mainnya dibaca dari
+      skrip mini-game di paket 0.3A.</p>
       <h3>Amplas &amp; Poles</h3>
       <p>Pemain menekan dan menggeser jari ke samping, mengikuti arah serat kayu. Tahap 1 adalah
       AMPLAS sampai permukaan halus, lalu tahap 2 adalah POLES sampai mengilap. Gerakan melawan
@@ -113,8 +116,34 @@
       menunggu. Soal yang terbaca mencakup camar yang menukik menandakan kawanan ikan, bintang
       yang hampir tidak bergeser menunjuk utara, garis basah tinggi di tiang dermaga sebagai
       pertanda menaikkan perahu ke pasir, dan lampu di atas air yang dipasang nelayan.</p>
+      <h3>Tata Rak Bibit</h3>
+      <p>Bagian dari adegan Bu Yuli cs5. Ada <strong>9 bungkus bibit</strong> acak dari 12 bibit
+      baru. Geser tiap bungkus ke rak musim yang cocok sesuai stikernya: matahari untuk Musim
+      Panas, daun untuk Musim Cerah, tetes air untuk Musim Hujan. Bungkus yang salah rak memantul
+      balik dan dihitung salah. Salah paling banyak 1 dapat 3 bintang, 2 sampai 3 salah dapat 2,
+      sisanya 1. 3 bintang menambah 1 poin relasi.</p>
+      <h3>Tangkap Anak Ayam</h3>
+      <p>Bagian dari adegan Mas Agus cs2. Ada <strong>3 anak ayam</strong>: Si Poni, Si Bulat, dan
+      Si Pita. Tiap anak ayam berlari ke titik acak lalu berhenti mematuk. Ketuk anak ayam saat ia
+      <strong>mematuk</strong> (lingkaran kuning), jangan saat ia berlari. Salah ketuk membuat ayam
+      kabur lagi dan kecepatannya naik 12%, maksimal 330. Kecepatan dasar tiap ronde juga naik 25,
+      mulai dari 170. Salah paling banyak 1 dapat 3 bintang, 2 sampai 3 salah dapat 2, sisanya 1.
+      3 bintang menambah 1 poin relasi.</p>
+      <h3>Bakar Ikan</h3>
+      <p>Bagian dari adegan Mas Agus cs4. Ada <strong>3 ikan</strong>: Kakap Merah, Kerapu, dan
+      Tenggiri. Tiap ikan dibakar dua sisi. Ketuk <strong>BALIK</strong> saat jarum di zona hijau,
+      lalu ketuk <strong>ANGKAT</strong> saat jarum di zona hijau lagi. Zona hijaunya 0,55 sampai
+      0,85; di bawah itu masih mentah, di atas 0,85 mulai gosong, dan di 1,15 hangus. Jarum makin
+      cepat tiap ikan: 0,3, 0,36, lalu 0,42 per detik. Ketukan di luar zona hijau atau ikan yang
+      hangus dihitung salah. Salah paling banyak 1 dapat 3 bintang, 2 sampai 3 salah dapat 2,
+      sisanya 1. 3 bintang menambah 1 poin relasi.</p>
+      <h3>Giring Anak Ayam</h3>
+      <p>Bagian dari adegan Mas Agus cs5. Ada <strong>8 anak ayam</strong> dan waktu
+      <strong>45 detik</strong>. Tahan dan geser jari di halaman; anak ayam menjauhi jarimu.
+      Giring semuanya masuk ke kandang di kanan sebelum waktu habis. Semua masuk dapat 3 bintang,
+      6 sampai 7 masuk dapat 2, sisanya 1. 3 bintang menambah 1 poin relasi.</p>
 
-      <h2>Mini-game baru di 0.2F</h2>
+      <h2>Mini-game cerita dan acara kampung</h2>
       <h3>Bungkus Kado</h3>
       <p>Bagian dari adegan Putri. Ada <strong>4 kado</strong>, masing-masing dengan catatan
       warna kertas dan warna pita. Pemain ketuk kertas yang diminta, lalu pita yang diminta, lalu
@@ -138,8 +167,8 @@
       dipotong <strong>1 action lagi</strong>. Paginya hanya untuk persiapan, dan syarat buka
       adalah nasi plus minimal satu lauk.</p>
       <ul>
-        <li>Wajan berurutan dari KOSONG, MINYAK, GORENG, MATANG, lalu GOSONG. Goreng 6 detik,
-      gosong setelah 8 detik.</li>
+        <li>Wajan berurutan dari KOSONG, MINYAK, GORENG, MATANG, lalu GOSONG. Goreng 4,8 detik,
+      lalu gosong 8 detik setelah matang.</li>
         <li>Harga dianggap wajar kalau 0,85 sampai 1,25 kali. Di atas 1,25 kena −1 bintang, di
       atas 1,6 kena −2 bintang dan pelanggan bisa membatalkan. Di bawah 0,85 dapat +1 bintang.</li>
         <li>Kesabaran pelanggan dihitung dari 40 ditambah 6 kali jumlah item, dikali buff kesabaran
@@ -163,26 +192,64 @@
       hanya untuk mencoba tampilan, bukan upah nyata.</p>
 
       <h2>Mancing</h2>
-      <p>Satu action untuk satu sesi, dengan batas <strong>5 lemparan</strong> untuk pemain biasa
-      dan <strong>7 lemparan</strong> untuk VIP. Tiap lemparan memakai satu umpan. Detail ikan,
-      joran, dan rumusnya ada di <a href="ikan-mancing.html">Ikan &amp; Mancing</a>.</p>
+      <p>Mancing harian di 0.3A memakai <strong>KailGame</strong>. Tekan Mancing di Dermaga atau
+      Pantai, kemudikan perahu mencari titik ikan, lalu ulur kail. Satu sesi memakai
+      <strong>1 action</strong>. Indikator LOW, MEDIUM, atau HIGH memberi tahu ramainya ikan;
+      peluang titik HIGH muncul 12% saat siang, 55% saat malam, dan 85% saat hujan. Detail
+      indikator, kail, Tas Ikan, dan 25 ikan ada di <a href="ikan-mancing.html">Ikan &amp;
+      Mancing</a>.</p>
+      <ul>
+        <li>Umpan diambil di awal sesi, satu per ikan yang bisa ditampung Tas Ikan. Saat date
+        mancing, umpannya dua kali lipat dan sesinya memakai 2 action.</li>
+        <li>Kopi Susu menambah muatan tas 1 ikan di luar date. Es Teh Manis menambah jangkauan
+        sambar kail 60%, dan Jus Jeruk membuat ikan yang melawan lebih gampang ditundukkan.</li>
+        <li>Setelah kail di atas tingkat 1, tarikan bisa diatur banyak sekaligus atau satu per
+        satu. Ikan bisa dibuang 1 kali per sesi, atau 2 kali untuk VIP.</li>
+      </ul>
+      <h3>Lomba mancing acara kampung</h3>
+      <p>Mini-game <strong>FishingPanel</strong> dipakai di acara Lomba Mancing Dermaga.
+      Bedanya dengan mancing harian: batasnya <strong>5 lemparan</strong> untuk semua peserta,
+      termasuk VIP, dan yang dihitung adalah berat ikan terberat. Selama lomba, buff makanan
+      dimatikan dan umpan tidak berkurang.</p>
       <ul>
         <li>Penggaris daya bergerak 1,2 per detik, memantul antara 0 dan 1.</li>
-        <li>Masa tunggu ikan diundi 2 sampai 5 detik, lalu dikali umpan, joran, daya, dan buff Es
-        Teh Manis.</li>
-        <li>Jendela gigitan 0,9 detik. Kotak hijau makin kecil saat ikan makin sulit.</li>
+        <li>Masa tunggu ikan diundi 2 sampai 5 detik, lalu dikali faktor umpan dan daya lempar.</li>
+        <li>Jendela gigitan 0,9 detik. Kotak hijau makin kecil saat ikan makin sulit, dan makin
+        lebar dengan bonus area joran.</li>
         <li>Di luar kotak, daya turun 0,128 sampai 0,224 per detik setelah penyesuaian versi 0.1b.</li>
-        <li>Membeli joran ada mini-game simpul: 6 simpul, 1,5 detik per simpul, toleransi 11.
-        Lima simpul kuat atau lebih dapat 3 bintang, tiga simpul atau lebih dapat 2, sisanya 1.</li>
+        <li>Joran dan umpan dibeli langsung di toko Pak Yanto, dibayar lewat Cash atau QRIS.</li>
+      </ul>
+
+      <h2>Berkebun di ladang</h2>
+      <p>Ladang 6 petak dikelola lewat <strong>LadangMinigame</strong>. Pilih alat di bagian
+      bawah layar, lalu tahan jari pada petak yang dituju. Lama tahan tergantung alat dan
+      levelnya. Aturan tumbuh, layu, musim, dan harga 24 tanaman ada di
+      <a href="ladang.html">Ladang &amp; Kebun</a>.</p>
+      <table class="price-table">
+        <thead><tr><th>Aksi</th><th class="num">Lama tahan Lv1</th><th class="num">Lv2</th><th class="num">Lv3</th><th class="num">Lv4</th></tr></thead>
+        <tbody>
+          <tr><td>Cangkul</td><td class="num">1,6 detik</td><td class="num">1,04 detik</td><td class="num">0,56 detik</td><td>Instan</td></tr>
+          <tr><td>Tanam</td><td class="num">1,4 detik</td><td class="num">0,91 detik</td><td class="num">0,49 detik</td><td>Instan</td></tr>
+          <tr><td>Siram</td><td class="num">1,6 detik</td><td class="num">1,04 detik</td><td class="num">0,56 detik</td><td>Instan</td></tr>
+          <tr><td>Panen</td><td class="num">1,5 detik</td><td class="num">0,98 detik</td><td class="num">0,53 detik</td><td>Instan</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li>Tombol <strong>Ganti Bibit</strong> membuka pilihan bibit musim yang sedang berjalan,
+        lengkap dengan lama tumbuh dan sisa bibit di tas.</li>
+        <li>Sebelum memilih alat, ketukan pada petak diabaikan dengan pesan <em>Pilih alat di
+        bawah dulu.</em></li>
+        <li>Petak yang sudah gembur tidak bisa dicangkul lagi. Petak yang sudah ditanami tidak bisa
+        ditanami ulang.</li>
       </ul>
 
       <h2>Tangkap Serangga</h2>
       <p>Sesi 30 detik di Puncak Gunung, dengan batas <strong>5 tangkapan</strong> atau
       <strong>7 untuk VIP</strong>. Biasanya ada 4 serangga di layar dan maksimal 5 yang aktif,
-      dengan maksimal 2 dari jenis yang sama. Radius jaring 58 ditambah 14 kali ukuran,
-      diperbesar 1,35 kali oleh Kopi Susu. Serangan yang meleset membuat serangga dalam radius
-      190 px panik 0,9 detik dan bergerak dua kali lebih cepat. Detail 25 jenis ada di
-      <a href="serangga.html">Serangga</a>.</p>
+      dengan maksimal 2 dari jenis yang sama. Radius jaring 58 ditambah 14 kali ukuran.
+      Minum Es Campur sebelum berangkat menambah waktu 10 detik. Serangan yang meleset membuat
+      serangga dalam radius 190 px panik 0,9 detik dan bergerak dua kali lebih cepat. Detail 25
+      jenis ada di <a href="serangga.html">Serangga</a>.</p>
 
       <h2>Kerja Bakti Pak RT</h2>
       <p>Dua mode, keduanya <strong>40 detik</strong>, diadakan dua kali seminggu pada hari acak,
@@ -244,7 +311,7 @@
         <li>Mengetuk sisi yang sama dua kali membuatmu tersandung <strong>0,45 detik</strong>.</li>
         <li>Ada hitung mundur 3 detik sebelum start.</li>
         <li>Lawannya Jamal, jeda 0,17 sampai 0,27 detik per lompatan, dan Dani, 0,18 sampai 0,30 detik.</li>
-        <li>Peringkat ditentukan urutan finis dan dipakai di event Kampung Meriah.</li>
+        <li>Peringkat ditentukan urutan finis dan dipakai di event Lomba Warga Meriah.</li>
       </ul>
 
       <h2>Penalti Bola</h2>
@@ -316,17 +383,19 @@
       juara 5, kalah di final 3, gugur di semifinal 2, gugur di kualifikasi 1. Detail di
       <a href="event-kampung.html">Event Kampung</a>.</div>
 
-      <h2>41 varian bantuan dari Mei</h2>
+      <h2>56 varian bantuan dari Mei</h2>
       <p>Quest BANTUAN (permintaan bantuan dari Mei) memakai mini-game MeiMinigame, tidak memakan
-      action, dan upahnya bergantung bintang 1 sampai 3. Judul variannya: Pasang Baut, Tanda
-      Tangan untuk Mei, Paku Kayu, Rapikan
-      Berkas, Umpan Jagung, Duet Dangdut, Awas Pak RT!, Sambung Kabel, Hitung Stok Vitamin,
+      action, dan upahnya bergantung bintang 1 sampai 3. Daftar <code>MeiMinigame.DAFTAR</code> di
+      0.3A memuat 56 entri. Judul variannya: Pasang Baut, Tanda Tangan untuk Mei, Paku Kayu,
+      Rapikan Berkas, Umpan Jagung, Duet Dangdut, Awas Pak RT!, Sambung Kabel, Hitung Stok Vitamin,
       Rapikan Sajadah, Timbang &amp; Bungkus, Tebak Kesegaran, Kembalian Cepat, Cari Belang,
       Tawar-Menawar, Sortir Sayur, Kemas Paket, Selamatkan Handuk, Angkat Jemuran, Sambung Senar,
-      Angkat Jemuran Bu Yani, Racik Sambal, Pasang Sandal, Tabuh Beduk, Tangkap Jamal, Pandu
-      Truk, Kemas Pesanan, Rekam Konten, Padu Padan, Tangkap Topi, Jahit Cepat, Cari Meteran,
-      Campur Cat, Susun Karung, Tarik Senar, Tata Lapak, Ukur Badan, Antar Pesanan, Seduh Kopi,
-      Susun Puzzle, dan Latte Art Sparring.</p>
+      Angkat Jemuran Bu Yani, Racik Sambal, Pasang Sandal, Tabuh Beduk, Tangkap Jamal, Pandu Truk,
+      Kemas Pesanan, Tata Rak Bibit, Tangkap Anak Ayam, Bakar Ikan, Giring Anak Ayam, Rekam Konten,
+      Padu Padan, Tangkap Topi, Jahit Cepat, Cari Meteran, Campur Cat, Susun Karung, Tarik Senar,
+      Tata Lapak, Ukur Badan, Antar Pesanan, Seduh Kopi, Susun Puzzle, Latte Art Sparring, Sajikan
+      Arisan, Juri Ikan Dermaga, Susun Album, Belok Sofa, Amplas &amp; Poles, Adu Sabar, Baca Tanda
+      Alam, Redam Pedas, Pelanggaran!, Bungkus Kado, dan Susun Kata.</p>
       <p>Untuk putaran RT dan Kuli, persen penyelesaian diubah ke bintang: 80% menjadi 3 bintang,
       45% menjadi 2, sisanya 1. Varian Mei memakai aturan bintangnya sendiri. Putaran dengan
       0 bintang tidak dibayar dan tidak menyelesaikan quest, tetapi quest tetap aktif sampai
@@ -387,6 +456,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=28"></script>
+<script src="../assets/js/app.js?v=30"></script>
 </body>
 </html>

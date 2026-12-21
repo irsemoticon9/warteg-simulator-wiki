@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ternak &amp; Breeding · Warteg Simulator Wiki</title>
+<meta name="description" content="Panduan peternakan Warteg Simulator 0.3A: kandang sapi dan ayam, harga hewan, pakan dan hati, hasil telur, susu, wol, alat otomatis, jual hewan, dan breeding 14 hari.">
+<link rel="icon" href="../assets/img/icon.png">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Warteg Wiki">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Warteg Simulator Wiki">
+<meta property="og:title" content="Ternak &amp; Breeding · Warteg Simulator Wiki">
+<meta property="og:description" content="Panduan peternakan Warteg Simulator 0.3A: kandang sapi dan ayam, harga hewan, pakan dan hati, hasil telur, susu, wol, alat otomatis, jual hewan, dan breeding 14 hari.">
+<meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/ternak.html">
+<meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Warteg Simulator Wiki">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f7f3e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f140f" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=30">
+</head>
+<body data-page="ternak">
+<a class="skip-link" href="#konten">Langsung ke konten</a>
+<div id="shell-root"></div>
+
+<main class="wrap with-toc" id="konten">
+  <article class="article">
+    <div id="crumb-root"></div>
+    <div class="article-card">
+      <h1>Ternak &amp; Breeding</h1>
+      <p class="lede">Peternakan di 0.3A punya dua kandang: sapi (untuk sapi, domba, kambing)
+      dan ayam. Hewan bisa diternak untuk hasil harian, dijual lagi, atau dikembangbiakkan
+      lewat breeding. Semua angka di bawah diambil dari skrip game 0.3A.</p>
+
+      <h2>Membuka peternakan</h2>
+      <table class="price-table">
+        <thead><tr><th>Hal</th><th class="rp">Biaya</th><th>Keterangan</th></tr></thead>
+        <tbody>
+          <tr><td>Beli peternakan</td><td class="rp">10.000.000</td><td>Dibayar dari saldo bank lewat tombol <strong>Beli Peternakan</strong> di gerbang. Isi paket: rumah, Kandang Sapi (rusak), Kandang Ayam (rusak), ladang 6 petak.</td></tr>
+          <tr><td>Perbaiki Kandang Sapi</td><td class="rp">5.000.000</td><td>Dipesan ke Pak Joko, selesai 3 hari</td></tr>
+          <tr><td>Perbaiki Kandang Ayam</td><td class="rp">3.000.000</td><td>Dipesan ke Pak Joko, selesai 3 hari</td></tr>
+          <tr><td>Upgrade Kandang Sapi</td><td class="rp">10.000.000</td><td>Khusus VIP. Kapasitas 5 menjadi 10, selesai 3 hari</td></tr>
+          <tr><td>Upgrade Kandang Ayam</td><td class="rp">5.000.000</td><td>Khusus VIP. Kapasitas 5 menjadi 10, selesai 3 hari</td></tr>
+        </tbody>
+      </table>
+      <p>Pak Joko hanya mengerjakan satu proyek dalam satu waktu, jadi perbaikan kandang
+      sapi dan ayam dikerjakan bergantian. Upgrade baru muncul setelah kandang tersebut
+      diperbaiki. Setelah selesai, satu kandang menampung 5 hewan; level 2 menampung 10.
+      Detail pesanan ada di <a href="toko-ternak-bibit.html">Toko Ternak &amp; Bibit</a>.</p>
+
+      <h2>Hewan</h2>
+      <table class="price-table">
+        <thead><tr><th>Hewan</th><th class="rp">Harga</th><th>Kandang</th><th class="num">Dewasa</th><th>Hasil</th></tr></thead>
+        <tbody>
+          <tr><td>Ayam</td><td class="rp">100.000</td><td>Ayam</td><td class="num">5 hari</td><td>Telur, 1 butir sehari per ayam sehat</td></tr>
+          <tr><td>Kambing</td><td class="rp">1.000.000</td><td>Sapi</td><td class="num">7 hari</td><td>Susu kambing, sekali sehari</td></tr>
+          <tr><td>Domba</td><td class="rp">1.500.000</td><td>Sapi</td><td class="num">10 hari</td><td>Wol, lalu bulu tumbuh lagi 3 hari</td></tr>
+          <tr><td>Sapi</td><td class="rp">3.000.000</td><td>Sapi</td><td class="num">12 hari</td><td>Susu sapi, sekali sehari; bisa breeding</td></tr>
+        </tbody>
+      </table>
+      <p>Saat membeli hewan, kamu diminta memberi nama. Game punya 48 nama cadangan kalau
+      bingung. Hewan yang baru dibeli mulai sebagai anak dengan hati 0 dan ukuran 0,6.
+      Ia baru dewasa setelah melewati jumlah hari di tabel. Hewan yang masih anak belum
+      bisa diperas, dicukur, atau dikawinkan.</p>
+
+      <h2>Pakan, hati, dan sakit</h2>
+      <table class="price-table">
+        <thead><tr><th>Barang</th><th class="rp">Harga</th><th>Kegunaan</th></tr></thead>
+        <tbody>
+          <tr><td>Pakan Ternak</td><td class="rp">1.500</td><td>Untuk sapi, domba, kambing, dan ayam. Dibeli satuan 1 sampai 999; tombol cepat +5, +10, +50.</td></tr>
+          <tr><td>Obat Ternak</td><td class="rp">15.000</td><td>Langsung menyembuhkan hewan yang sakit</td></tr>
+          <tr><td>Ramuan Kawin Ternak</td><td class="rp">500.000</td><td>Modal breeding, dipakai satu per percobaan</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><strong>Hati</strong> maksimal 100. Sapi, domba, dan kambing diberi makan sekali sehari: besoknya hati naik 5 asal tidak sakit. Ayam juga dapat 5 hati selama mangkuknya masih berisi.</li>
+        <li><strong>Telat makan</strong> mengurangi 8 hati per hari. Ayam diberi pakan sekali bertahan 2 hari; sapi, domba, dan kambing harus diberi makan tiap hari.</li>
+        <li><strong>Sakit</strong>. Sapi/domba/kambing sakit setelah lapar 4 sampai 6 hari berturut-turut (ambangnya diacak per hewan); ayam sakit setelah 5 hari tanpa pakan. Saat mulai sakit, hati langsung turun 25.</li>
+        <li><strong>Menyembuhkan</strong>: pakai Obat Ternak (langsung sembuh) atau beri makan setiap hari sampai 5 hari untuk sapi, domba, dan kambing. Kalau hewan sakit telat makan lagi, hitungan pemulihan diulang dari nol.</li>
+        <li>Hewan yang sakit tidak memberi hasil: ayam tidak bertelur, sapi dan kambing tidak bisa diperas, domba tidak bisa dicukur.</li>
+      </ul>
+      <div class="callout warn"><b>Hati 90 ke atas bikin hasil jadi varian besar.</b> Telur, susu,
+      dan wol berubah menjadi <code>_besar</code> dengan harga jual 1,5 kali lipat. Ini juga
+      syarat bonus breeding sapi.</div>
+
+      <h2>Hasil ternak</h2>
+      <table class="price-table">
+        <thead><tr><th>Hasil</th><th class="rp">Harga dasar</th><th class="rp">Varian besar</th><th>Dari</th></tr></thead>
+        <tbody>
+          <tr><td>Telur Ayam</td><td class="rp">8.000</td><td class="rp">12.000</td><td>Ayam dewasa sehat, 1 butir sehari; maksimal 15 telur menumpuk di lantai</td></tr>
+          <tr><td>Susu Kambing</td><td class="rp">40.000</td><td class="rp">60.000</td><td>Kambing dewasa sehat, diperas sekali sehari</td></tr>
+          <tr><td>Susu Sapi</td><td class="rp">60.000</td><td class="rp">90.000</td><td>Sapi dewasa sehat, diperas sekali sehari</td></tr>
+          <tr><td>Susu Cokelat</td><td class="rp">90.000</td><td class="rp">135.000</td><td>Sapi dengan corak cokelat hasil breeding</td></tr>
+          <tr><td>Susu Strawberry</td><td class="rp">120.000</td><td class="rp">180.000</td><td>Sapi dengan corak stroberi hasil breeding</td></tr>
+          <tr><td>Wol Domba</td><td class="rp">135.000</td><td class="rp">202.500</td><td>Domba dewasa sehat, dicukur lalu tumbuh lagi dalam 3 hari</td></tr>
+        </tbody>
+      </table>
+      <p>Susu dan telur juga bisa diolah jadi bahan warung. Misalnya 1 Susu Sapi menjadi
+      4.000 ml susu minuman (versi besar 6.000 ml), Susu Kambing 2.500 ml (besar 3.750 ml),
+      dan 1 Telur Ayam menjadi 3 porsi telur atau telur balado (versi besar 5 porsi).
+      Susu cokelat dan stroberi belum masuk daftar olahan itu, jadi paling aman dijual
+      langsung. Penampung hasil ternak ada di Mas Agus, Toko Ternak Berkah.</p>
+
+      <h2>Jual hewan</h2>
+      <p>Hewan bisa dijual kembali dari panel kandang. Harganya mengikuti hati: 50% harga
+      beli saat hati 0, naik lurus sampai 120% saat hati 100, lalu dibulatkan ke ribuan
+      terdekat. Uang hasil penjualan masuk ke saldo bank. Hewan yang sedang breeding tidak
+      bisa dijual (tombolnya bertuliskan <strong>Sedang breeding</strong>).</p>
+      <table class="price-table">
+        <thead><tr><th>Hewan</th><th class="rp">Hati 0</th><th class="rp">Hati 50</th><th class="rp">Hati 100</th></tr></thead>
+        <tbody>
+          <tr><td>Ayam</td><td class="rp">50.000</td><td class="rp">85.000</td><td class="rp">120.000</td></tr>
+          <tr><td>Kambing</td><td class="rp">500.000</td><td class="rp">850.000</td><td class="rp">1.200.000</td></tr>
+          <tr><td>Domba</td><td class="rp">750.000</td><td class="rp">1.275.000</td><td class="rp">1.800.000</td></tr>
+          <tr><td>Sapi</td><td class="rp">1.500.000</td><td class="rp">2.550.000</td><td class="rp">3.600.000</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Alat otomatis kandang</h2>
+      <p>Dibeli di tab <strong>Alat</strong> Toko Ternak Berkah. Harganya sama untuk kandang
+      sapi dan ayam, dan tiap kandang punya alatnya sendiri.</p>
+      <table class="price-table">
+        <thead><tr><th>Alat</th><th class="rp">Harga</th><th>Fungsi</th></tr></thead>
+        <tbody>
+          <tr><td>Kotak Penyimpanan</td><td class="rp">500.000</td><td>Tempat menaruh pakan dan menampung hasil</td></tr>
+          <tr><td>Auto Feeder</td><td class="rp">25.000.000</td><td>Memberi makan hewan otomatis dari pakan di Kotak Penyimpanan</td></tr>
+          <tr><td>Auto Collect</td><td class="rp">15.000.000</td><td>Mengumpulkan hasil otomatis tiap hari ke Kotak Penyimpanan</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li>Syarat: peternakan sudah dimiliki dan kandang sudah diperbaiki. Auto Feeder dan Auto Collect wajib punya Kotak Penyimpanan dulu.</li>
+        <li>Auto Feeder mengambil 1 pakan dari kotak untuk tiap hewan yang belum makan. Kalau pakan di kotak habis, kamu dapat SMS dari <strong>Mesin Auto Feeder</strong>.</li>
+        <li>Auto Collect memindahkan telur ke kotak, memerah susu sapi/kambing dewasa, dan mencukur domba dewasa tiap 3 hari. Hewan sakit, masih anak, atau sedang breeding dilewati.</li>
+      </ul>
+
+      <h2>Breeding</h2>
+      <p>Breeding hanya bisa di Kandang Sapi, untuk sapi, domba, atau kambing. Ayam tidak
+      punya breeding.</p>
+      <table class="price-table">
+        <thead><tr><th>Hal</th><th class="num">Nilai</th><th>Keterangan</th></tr></thead>
+        <tbody>
+          <tr><td>Lama proses</td><td class="num">14 hari</td><td>Hitung maju hanya pada hari kedua induk diberi makan dan tidak sakit</td></tr>
+          <tr><td>Jeda setelah lahir</td><td class="num">7 hari</td><td>Kedua induk istirahat 7 hari sebelum bisa breeding lagi</td></tr>
+          <tr><td>Biaya</td><td class="rp">500.000</td><td>1 Ramuan Kawin Ternak per percobaan</td></tr>
+          <tr><td>Peluang corak spesial</td><td class="num">15%</td><td>7,5% stroberi + 7,5% cokelat untuk sapi</td></tr>
+          <tr><td>Bonus induk sehat</td><td class="num">+5%</td><td>Kalau dua-duanya sapi dengan hati 90 atau lebih: peluang spesial jadi 20% (stroberi 10%, cokelat 10%)</td></tr>
+        </tbody>
+      </table>
+      <p>Syarat memulai breeding:</p>
+      <ul>
+        <li>Dua hewan <strong>sejenis</strong>, sudah dewasa, sehat, tidak sedang breeding, dan tidak sedang jeda 7 hari.</li>
+        <li>Masih ada <strong>1 slot kosong</strong> di kandang untuk bayi.</li>
+        <li>Punya 1 Ramuan Kawin Ternak. Pakai ramuan dari tas, pilih dua induk, lalu mulai.</li>
+        <li>Selama 14 hari, beri makan kedua induk setiap hari. Kalau satu saja tidak makan atau sakit, hitungan hari breeding tidak bertambah.</li>
+      </ul>
+      <p>Anak yang lahir selalu sejenis dengan induknya. Kambing selalu lahir dengan corak
+      kambing (corak 12) dan domba selalu corak domba (corak 11). Hanya sapi yang bisa
+      mewarisi corak stroberi atau cokelat. Saat lahir kamu dapat SMS dari
+      <strong>Kandang Sapi</strong>, dan anak masuk ke slot kosong yang tadi disiapkan.
+      Induk yang sedang breeding terkunci: tidak bisa diperas, dicukur, atau dijual.</p>
+
+      <h2>Kandang ayam</h2>
+      <ul>
+        <li>Satu ayam dewasa sehat bertelur 1 butir sehari. Telur bisa ditampung sampai 15 butir; kalau penuh, ayam berhenti bertelur sampai telur diambil atau dikumpulkan Auto Collect.</li>
+        <li>Beri pakan sekali mengisi mangkuk untuk 2 hari. Tombol <strong>Beri Pakan Semua</strong> memberi makan semua ayam yang mangkuknya belum penuh.</li>
+        <li>Ayam yang telat makan 5 hari baru sakit, dengan penalti hati -25. Beri Obat Ternak untuk sembuh seketika.</li>
+        <li>Ayam tidak bisa breeding; stok ayam dewasa hanya bertambah dengan membeli di Toko Ternak Berkah.</li>
+      </ul>
+      <p>Lihat juga <a href="toko-ternak-bibit.html">Toko Ternak &amp; Bibit</a>,
+      <a href="buff-kafe.html">Efek Makanan Kafe</a>, dan <a href="sms.html">SMS</a> untuk
+      notifikasi mesin kandang.</p>
+    </div>
+  </article>
+
+  <aside><div class="toc-note" id="toc-root"></div></aside>
+</main>
+
+<footer class="footer wrap">
+  <span><b>Unofficial Wiki</b></span>
+  <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
+</footer>
+<script src="../assets/js/app.js?v=30"></script>
+</body>
+</html>

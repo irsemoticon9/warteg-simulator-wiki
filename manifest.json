@@ -1,7 +1,7 @@
 {
   "name": "Warteg Simulator Wiki",
   "short_name": "Warteg Wiki",
-  "description": "Wiki fanmade Warteg Simulator v0.2B.",
+  "description": "Wiki fanmade Warteg Simulator v0.3A.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ladang &amp; Kebun · Warteg Simulator Wiki</title>
+<meta name="description" content="Panduan ladang Warteg Simulator 0.3A: 6 petak, 24 tanaman di 3 musim, harga bibit, lama tumbuh, hasil panen, alat level 4, sprinkler Rp 6.000.000, layu, dan olahan warung.">
+<link rel="icon" href="../assets/img/icon.png">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Warteg Wiki">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Warteg Simulator Wiki">
+<meta property="og:title" content="Ladang &amp; Kebun · Warteg Simulator Wiki">
+<meta property="og:description" content="Panduan ladang Warteg Simulator 0.3A: 6 petak, 24 tanaman di 3 musim, harga bibit, lama tumbuh, hasil panen, alat level 4, sprinkler Rp 6.000.000, layu, dan olahan warung.">
+<meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/ladang.html">
+<meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Warteg Simulator Wiki">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f7f3e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f140f" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=30">
+</head>
+<body data-page="ladang">
+<a class="skip-link" href="#konten">Langsung ke konten</a>
+<div id="shell-root"></div>
+
+<main class="wrap with-toc" id="konten">
+  <article class="article">
+    <div id="crumb-root"></div>
+    <div class="article-card">
+      <h1>Ladang &amp; Kebun</h1>
+      <p class="lede">Di halaman peternakan ada ladang 6 petak. Kamu mencangkul,
+      menanam bibit sesuai musim, menyiram, lalu memanen. Hasilnya bisa dijual
+      atau diolah jadi lauk warung. Berikut aturan lengkap dan tabel 24 tanaman
+      dari data 0.3A.</p>
+
+      <h2>Cara mulai berkebun</h2>
+      <ul>
+        <li>Ladang ada di kompleks peternakan, jadi rumah/peternakan harus sudah dibeli. Lihat <a href="rumah-furnitur.html">Rumah &amp; Furnitur</a>.</li>
+        <li>Dekati petak, lalu tekan tombol <strong>Berkebun</strong>. Layar ladang menampilkan 6 petak dalam susunan 3 kolom x 2 baris.</li>
+        <li>Urutan kerja tiap petak: <strong>cangkul</strong> tanah keras menjadi gembur, <strong>tanam</strong> satu bibit, <strong>siram</strong>, tunggu sampai matang, lalu <strong>panen</strong>.</li>
+        <li>Bibit yang ditanam harus sesuai musim saat itu. Bibit musim lain tidak bisa ditanam dan tidak dijual di toko.</li>
+        <li>Petak yang sudah dicangkul tapi tidak ditanami hari itu akan kembali keras besok. Begitu juga setelah panen: petak jadi gembur, dan kalau mau tanam lagi harus langsung dilakukan atau besok dicangkul ulang.</li>
+      </ul>
+      <div class="callout"><b>Simpan air dan jangan bolos.</b> Tanaman hanya bertambah umur
+      pada hari ia disiram atau hari hujan. Tanaman yang tidak disiram 5 hari berturut-turut
+      menjadi layu, dan semua tanaman yang masih hidup saat ganti musim langsung layu.
+      Tanaman layu tidak bisa disiram atau dipanen, hanya bisa dibuang, lalu petak kembali
+      gembur.</div>
+
+      <h2>Pertumbuhan dan panen</h2>
+      <table class="price-table">
+        <thead><tr><th>Kondisi</th><th>Efek</th></tr></thead>
+        <tbody>
+          <tr><td>Disiram hari ini</td><td>Umur tanaman naik 1 hari saat ganti hari, hitungan hari tanpa air direset ke 0</td></tr>
+          <tr><td>Hari hujan</td><td>Semua petak yang sudah ditanami otomatis tersiram, termasuk yang baru ditanam hari itu</td></tr>
+          <tr><td>Ada sprinkler</td><td>Petaknya otomatis tersiram setiap hari, tidak perlu disiram manual</td></tr>
+          <tr><td>Tidak disiram 5 hari</td><td>Tanaman layu</td></tr>
+          <tr><td>Ganti musim</td><td>Tanaman musim lama yang belum dipanen layu</td></tr>
+          <tr><td>Matang</td><td>Umur mencapai lama hari tanaman. Panen memberi jumlah acak antara panen minimum dan maksimum</td></tr>
+          <tr><td>Offline lama</td><td>Hari yang terlewat dihitung maksimal 60 hari sejak terakhir main</td></tr>
+        </tbody>
+      </table>
+      <p>Tampilan tanaman berubah dua tahap sebelum matang: masih kecil kalau umurnya
+      belum mencapai 40% lama tumbuh, lalu membesar sampai siap panen. Jumlah panen
+      ditentukan acak dalam rentang di tabel, lalu hasilnya masuk tas sebagai
+      <code>panen_&lt;nama&gt;</code>.</p>
+
+      <h2>Alat ladang</h2>
+      <p>Ada empat alat, masing-masing punya 4 level. Naik dari Lv1 ke Lv2, Lv3, dan Lv4
+      dengan biaya yang sama untuk semua alat: <strong>Rp 500.000</strong>,
+      <strong>Rp 1.500.000</strong>, dan <strong>Rp 3.000.000</strong>. Dibeli di tab
+      <strong>Alat</strong> Toko Bibit Subur.</p>
+      <table class="price-table scroll-x">
+        <thead><tr><th>Alat</th><th>Lv1</th><th>Lv2</th><th>Lv3</th><th>Lv4</th></tr></thead>
+        <tbody>
+          <tr><td>Cangkul</td><td class="num">1,6 detik</td><td class="num">1,04 detik</td><td class="num">0,56 detik</td><td>Instan</td></tr>
+          <tr><td>Sekop Tanam</td><td class="num">1,4 detik</td><td class="num">0,91 detik</td><td class="num">0,49 detik</td><td>Instan</td></tr>
+          <tr><td>Penyiram</td><td class="num">1,6 detik</td><td class="num">1,04 detik</td><td class="num">0,56 detik</td><td>Instan</td></tr>
+          <tr><td>Keranjang</td><td class="num">1,5 detik</td><td class="num">0,98 detik</td><td class="num">0,53 detik</td><td>Instan</td></tr>
+        </tbody>
+      </table>
+      <p>Waktu di atas adalah lama satu ketukan kerja di mini-game ladang. Level 4
+      membuat alat itu tidak butuh waktu tunggu sama sekali.</p>
+
+      <h2>Sprinkler</h2>
+      <table class="price-table">
+        <thead><tr><th>Hal</th><th class="num">Nilai</th><th>Keterangan</th></tr></thead>
+        <tbody>
+          <tr><td>Harga</td><td class="rp">6.000.000</td><td>Per unit, dibeli di tab Alat Toko Bibit Subur</td></tr>
+          <tr><td>Maksimal</td><td class="num">6</td><td>Satu sprinkler untuk satu petak</td></tr>
+          <tr><td>Efek</td><td colspan="2">Petak yang dipasangi sprinkler otomatis tersiram tiap hari dan tanamannya tidak pernah layu karena kekeringan. Saat dipasang, petak yang sedang ditanami langsung tersiram.</td></tr>
+        </tbody>
+      </table>
+      <p>Sprinkler tidak melindungi tanaman dari ganti musim. Tanaman tetap harus
+      dipanen sebelum musimnya berakhir.</p>
+
+      <h2>Bibit dan harga jual</h2>
+      <p>Bibit dijual di Toko Bibit Subur, mengikuti musim yang sedang berjalan. Sebelum
+      cutscene ke-5 Bu Yuli, tokonya hanya menjual 4 bibit dasar tiap musim. Setelah
+      cutscene itu, keempat tanaman musim lainnya ikut dijual. Toko tidak menjual bibit
+      lintas musim.</p>
+      <div class="callout warn"><b>Bibit awal belum tentu ada.</b> Di skrip 0.3A ada fungsi
+      hadiah bibit awal (6 buah untuk tiap 4 jenis bibit musim, total 24 bibit per musim),
+      tetapi fungsi itu tidak dipanggil dari skrip mana pun. Jangan andalkan stok gratis;
+      siapkan sekitar Rp 100.000 sampai Rp 1.700.000 untuk bibit pertama di Bu Yuli.</div>
+      <p>Hasil panen bisa dijual ke Bu Lala atau di Toko Bibit. Harga di tabel adalah harga
+      jual per satuan. Kolom terakhir adalah perkiraan hasil kotor sekali panen
+      (jumlah minimum sampai maksimum dikali harga satuan), belum dipotong modal bibit.</p>
+      <table class="price-table scroll-x">
+        <thead><tr><th>Tanaman</th><th>Musim</th><th class="num">Hari</th><th class="rp">Harga bibit</th><th class="num">Hasil panen</th><th class="rp">Harga jual</th><th class="rp">Hasil kotor</th></tr></thead>
+        <tbody>
+          <tr><td>Cabai Rawit</td><td>Panas</td><td class="num">4</td><td class="rp">200.000</td><td class="num">85-110</td><td class="rp">3.200</td><td class="rp">272.000 - 352.000</td></tr>
+          <tr><td>Timun</td><td>Panas</td><td class="num">5</td><td class="rp">260.000</td><td class="num">95-125</td><td class="rp">4.000</td><td class="rp">380.000 - 500.000</td></tr>
+          <tr><td>Jagung</td><td>Panas</td><td class="num">6</td><td class="rp">340.000</td><td class="num">45-60</td><td class="rp">11.200</td><td class="rp">504.000 - 672.000</td></tr>
+          <tr><td>Bawang Merah</td><td>Panas</td><td class="num">7</td><td class="rp">450.000</td><td class="num">35-45</td><td class="rp">19.500</td><td class="rp">682.500 - 877.500</td></tr>
+          <tr><td>Singkong</td><td>Panas</td><td class="num">8</td><td class="rp">600.000</td><td class="num">40-50</td><td class="rp">24.000</td><td class="rp">960.000 - 1.200.000</td></tr>
+          <tr><td>Nanas</td><td>Panas</td><td class="num">10</td><td class="rp">900.000</td><td class="num">30-40</td><td class="rp">49.000</td><td class="rp">1.470.000 - 1.960.000</td></tr>
+          <tr><td>Semangka</td><td>Panas</td><td class="num">11</td><td class="rp">1.200.000</td><td class="num">20-30</td><td class="rp">93.500</td><td class="rp">1.870.000 - 2.805.000</td></tr>
+          <tr><td>Melon</td><td>Panas</td><td class="num">12</td><td class="rp">1.700.000</td><td class="num">20-30</td><td class="rp">136.000</td><td class="rp">2.720.000 - 4.080.000</td></tr>
+          <tr><td>Bayam</td><td>Cerah</td><td class="num">3</td><td class="rp">120.000</td><td class="num">35-45</td><td class="rp">4.500</td><td class="rp">157.500 - 202.500</td></tr>
+          <tr><td>Wortel</td><td>Cerah</td><td class="num">4</td><td class="rp">160.000</td><td class="num">45-55</td><td class="rp">5.000</td><td class="rp">225.000 - 275.000</td></tr>
+          <tr><td>Kubis</td><td>Cerah</td><td class="num">5</td><td class="rp">240.000</td><td class="num">40-50</td><td class="rp">8.500</td><td class="rp">340.000 - 425.000</td></tr>
+          <tr><td>Tomat</td><td>Cerah</td><td class="num">6</td><td class="rp">320.000</td><td class="num">55-65</td><td class="rp">8.500</td><td class="rp">467.500 - 552.500</td></tr>
+          <tr><td>Kentang</td><td>Cerah</td><td class="num">8</td><td class="rp">480.000</td><td class="num">145-190</td><td class="rp">4.800</td><td class="rp">696.000 - 912.000</td></tr>
+          <tr><td>Brokoli</td><td>Cerah</td><td class="num">9</td><td class="rp">700.000</td><td class="num">55-65</td><td class="rp">20.500</td><td class="rp">1.127.500 - 1.332.500</td></tr>
+          <tr><td>Stroberi</td><td>Cerah</td><td class="num">10</td><td class="rp">1.000.000</td><td class="num">65-75</td><td class="rp">25.500</td><td class="rp">1.657.500 - 1.912.500</td></tr>
+          <tr><td>Labu Kuning</td><td>Cerah</td><td class="num">12</td><td class="rp">1.500.000</td><td class="num">70-90</td><td class="rp">35.500</td><td class="rp">2.485.000 - 3.195.000</td></tr>
+          <tr><td>Kangkung</td><td>Hujan</td><td class="num">3</td><td class="rp">100.000</td><td class="num">100-130</td><td class="rp">1.200</td><td class="rp">120.000 - 156.000</td></tr>
+          <tr><td>Sawi</td><td>Hujan</td><td class="num">3</td><td class="rp">130.000</td><td class="num">60-80</td><td class="rp">2.400</td><td class="rp">144.000 - 192.000</td></tr>
+          <tr><td>Kacang Panjang</td><td>Hujan</td><td class="num">4</td><td class="rp">170.000</td><td class="num">95-125</td><td class="rp">2.400</td><td class="rp">228.000 - 300.000</td></tr>
+          <tr><td>Terong</td><td>Hujan</td><td class="num">5</td><td class="rp">230.000</td><td class="num">100-125</td><td class="rp">3.200</td><td class="rp">320.000 - 400.000</td></tr>
+          <tr><td>Jamur Tiram</td><td>Hujan</td><td class="num">6</td><td class="rp">300.000</td><td class="num">110-145</td><td class="rp">3.700</td><td class="rp">407.000 - 536.500</td></tr>
+          <tr><td>Jahe</td><td>Hujan</td><td class="num">7</td><td class="rp">420.000</td><td class="num">50-70</td><td class="rp">11.000</td><td class="rp">550.000 - 770.000</td></tr>
+          <tr><td>Kacang Tanah</td><td>Hujan</td><td class="num">9</td><td class="rp">700.000</td><td class="num">45-65</td><td class="rp">21.500</td><td class="rp">967.500 - 1.397.500</td></tr>
+          <tr><td>Kembang Kol</td><td>Hujan</td><td class="num">10</td><td class="rp">950.000</td><td class="num">80-105</td><td class="rp">17.900</td><td class="rp">1.432.000 - 1.879.500</td></tr>
+        </tbody>
+      </table>
+      <p>Totalnya <strong>24 tanaman</strong>, 8 per musim. Kalau modal masih mepet,
+      kangkung, sawi, bayam, dan cabai rawit paling cepat balik modal. Kalau punya
+      modal besar dan lahan kosong, melon, labu kuning, dan semangka paling untung.</p>
+
+      <h2>Olahan dari hasil kebun</h2>
+      <p>Hasil panen tertentu bisa diubah menjadi stok lauk di warung. Satu item panen
+      menghasilkan porsi sesuai tabel. Syaratnya: resep lauknya sudah terbuka dan alat
+      penyajiannya (wadah) sudah dimiliki. Kalau belum, pesannya <em>Butuh resep</em>
+      atau <em>Butuh wadah</em>.</p>
+      <table class="price-table">
+        <thead><tr><th>Hasil panen</th><th>Menjadi</th><th class="num">Porsi</th></tr></thead>
+        <tbody>
+          <tr><td>Cabai Rawit</td><td>Sambal Merah atau Sambal Ijo</td><td class="num">8</td></tr>
+          <tr><td>Timun</td><td>Lalapan</td><td class="num">5</td></tr>
+          <tr><td>Jagung</td><td>Capcay Goreng</td><td class="num">5</td></tr>
+          <tr><td>Kentang</td><td>Balado Kentang atau Perkedel</td><td class="num">4 / 3</td></tr>
+          <tr><td>Kangkung</td><td>Tumis Kangkung</td><td class="num">1</td></tr>
+          <tr><td>Sawi</td><td>Capcay Goreng</td><td class="num">1</td></tr>
+          <tr><td>Kacang Panjang</td><td>Lalapan</td><td class="num">3</td></tr>
+          <tr><td>Terong</td><td>Terong Balado</td><td class="num">2</td></tr>
+          <tr><td>Jamur Tiram</td><td>Jamur Crispy</td><td class="num">2</td></tr>
+          <tr><td>Kembang Kol</td><td>Capcay Goreng</td><td class="num">8</td></tr>
+        </tbody>
+      </table>
+      <p>Hasil peternakan juga bisa diolah: 1 Telur Ayam menjadi 3 porsi Telur atau Telur
+      Balado (telur besar 5 porsi), 1 Susu Sapi menjadi 4.000 ml susu minuman (besar
+      6.000 ml), dan 1 Susu Kambing menjadi 2.500 ml (besar 3.750 ml). Olahan minuman
+      butuh Warteg Level 2. Tanaman seperti bawang merah, singkong, nanas, semangka,
+      melon, wortel, kubis, tomat, brokoli, stroberi, labu kuning, jahe, kacang tanah,
+      dan kembang kol di luar daftar di atas belum punya resep olahan, jadi jual saja.</p>
+      <p>Lihat juga <a href="toko-ternak-bibit.html">Toko Ternak &amp; Bibit</a>,
+      <a href="ternak.html">Ternak &amp; Breeding</a>, dan
+      <a href="warteg-shop.html">Warung &amp; Jualan</a>.</p>
+    </div>
+  </article>
+
+  <aside><div class="toc-note" id="toc-root"></div></aside>
+</main>
+
+<footer class="footer wrap">
+  <span><b>Unofficial Wiki</b></span>
+  <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
+</footer>
+<script src="../assets/js/app.js?v=30"></script>
+</body>
+</html>

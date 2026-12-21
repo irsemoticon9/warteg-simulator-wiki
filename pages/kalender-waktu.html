@@ -26,12 +26,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=28">
+<link rel="stylesheet" href="../assets/css/style.css?v=30">
 </head>
 <body data-page="kalender-waktu">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
 <div id="shell-root"></div>
-<div id="search-out"></div>
 
 <main class="wrap with-toc" id="konten">
   <article class="article">
@@ -78,13 +77,13 @@
         <li>Hanya <strong>Musim Hujan</strong> yang bisa hujan. Musim Panas dan Cerah selalu Cerah.</li>
         <li>Di Musim Hujan, tiap minggu (7 hari) tepat <strong>2 hari hujan</strong>, dan polanya sama setiap kali kamu memulai permainan baru pada minggu yang sama.</li>
         <li>Hari lainnya di Musim Hujan Mendung.</li>
-        <li>Hari event kampung dipaksa selalu Cerah.</li>
+        <li>Hari event kampung selalu Cerah di Musim Panas dan Musim Cerah. Di Musim Hujan, hari event kampung dipaksa Mendung, bukan Hujan (contohnya Kerja Bakti Dermaga tanggal 7 dan Malam Kembang Api tanggal 28).</li>
       </ul>
       <h3>Efek cuaca</h3>
       <table class="price-table">
         <thead><tr><th>Efek</th><th>Keterangan</th></tr></thead>
         <tbody>
-          <tr><td>NPC masuk rumah</td><td>Saat hujan, NPC (warga yang bisa diajak bicara) tidak tampil di luar ruangan. Pengecualiannya <strong>Pak Yanto, Bu Lala, Kang Cecep, Dani, dan Pak Joko</strong></td></tr>
+          <tr><td>NPC masuk rumah</td><td>Hanya berlaku saat hujan, untuk warga di luar daftar <strong>Pak Yanto, Bu Lala, Kang Cecep, Dani, dan Pak Joko</strong>. Di 0.3A pengecekan ini juga memakai sakelar payung (<code>Payung.nyala</code>) yang selalu aktif di kode dan tidak punya tombol di game, jadi saat hujan warga justru tetap tampil di luar sambil memakai payung. Kalau sakelar itu dimatikan, baru warga di luar daftar tersebut yang pulang. Bang Jaka, Mas Agus, dan Bu Yuli tidak termasuk daftar pengecualian.</td></tr>
           <tr><td>Langit gelap</td><td>Mendung dan Hujan menggelapkan pencahayaan peta (lihat tabel di bawah)</td></tr>
           <tr><td>Ikan yang muncul</td><td>Syarat cuaca pada tabel ikan berlaku di sini; banyak ikan hanya muncul saat Mendung atau Hujan. Lihat <a href="ikan-mancing.html">Ikan &amp; Mancing</a></td></tr>
           <tr><td>Hari libur</td><td>NPC juga tidak tampil di hari libur, terpisah dari aturan cuaca</td></tr>
@@ -125,15 +124,22 @@
       <table class="price-table">
         <thead><tr><th>NPC</th><th>Musim</th><th class="num">Tanggal (hari dalam musim)</th></tr></thead>
         <tbody>
-          <tr><td>Bu Yani</td><td>Panas</td><td class="num">23</td></tr>
           <tr><td>Ustad Saipul</td><td>Panas</td><td class="num">6</td></tr>
+          <tr><td>Laras</td><td>Panas</td><td class="num">10</td></tr>
           <tr><td>Jamal</td><td>Panas</td><td class="num">15</td></tr>
+          <tr><td>Putri</td><td>Panas</td><td class="num">18</td></tr>
+          <tr><td>Bu Yani</td><td>Panas</td><td class="num">23</td></tr>
+          <tr><td>Pak Joko</td><td>Panas</td><td class="num">24</td></tr>
           <tr><td>Kang Cecep</td><td>Cerah</td><td class="num">3</td></tr>
+          <tr><td>Bima</td><td>Cerah</td><td class="num">5</td></tr>
           <tr><td>Rani</td><td>Cerah</td><td class="num">11</td></tr>
+          <tr><td>Bu Yuli</td><td>Cerah</td><td class="num">15</td></tr>
           <tr><td>Pak Damar</td><td>Cerah</td><td class="num">19</td></tr>
+          <tr><td>Bang Jaka</td><td>Cerah</td><td class="num">22</td></tr>
           <tr><td>Mei</td><td>Cerah</td><td class="num">26</td></tr>
-          <tr><td>Pak Yanto</td><td>Hujan</td><td class="num">17</td></tr>
+          <tr><td>Mas Agus</td><td>Hujan</td><td class="num">5</td></tr>
           <tr><td>Dani</td><td>Hujan</td><td class="num">8</td></tr>
+          <tr><td>Pak Yanto</td><td>Hujan</td><td class="num">17</td></tr>
           <tr><td>Tirto</td><td>Hujan</td><td class="num">21</td></tr>
           <tr><td>Bu Lala</td><td>Hujan</td><td class="num">24</td></tr>
         </tbody>
@@ -148,6 +154,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=28"></script>
+<script src="../assets/js/app.js?v=30"></script>
 </body>
 </html>
