@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gerobak Sayur · Warteg Simulator Wiki</title>
+<meta name="description" content="Gerobak Sayur di Warteg Simulator 0.3B: harga Rp 2.000.000, syarat pasang, 16 slot dagangan, harga wajar mingguan, pesanan sampai 5 item, denda salah ambil, dan pegawai.">
+<link rel="icon" href="../assets/img/icon.png">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Warteg Wiki">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Warteg Simulator Wiki">
+<meta property="og:title" content="Gerobak Sayur · Warteg Simulator Wiki">
+<meta property="og:description" content="Gerobak Sayur di Warteg Simulator 0.3B: harga Rp 2.000.000, syarat pasang, 16 slot dagangan, harga wajar mingguan, pesanan sampai 5 item, denda salah ambil, dan pegawai.">
+<meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/gerobak-sayur.html">
+<meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Warteg Simulator Wiki">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f7f3e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f140f" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=31">
+</head>
+<body data-page="gerobak-sayur">
+<a class="skip-link" href="#konten">Langsung ke konten</a>
+<div id="shell-root"></div>
+
+<main class="wrap with-toc" id="konten">
+  <article class="article">
+    <div id="crumb-root"></div>
+    <div class="article-card">
+      <h1>Gerobak Sayur</h1>
+      <p class="lede">Gerobak Sayur adalah gerobak jualan untuk hasil ladang dan peternakan:
+      sayur, buah, telur, susu, dan wol. Harganya Rp 2.000.000, punya 16 slot dagangan, dan
+      pembelinya memesan sampai tiga jenis barang. Semua aturan di halaman ini diambil dari
+      kode game versi 0.3B.</p>
+
+      <h2>Membeli dan memasang gerobak</h2>
+      <p>Gerobak Sayur dijual Pak Joko seharga <strong>Rp 2.000.000</strong> lewat daftar
+      bangunan di Toko Bangunan. Gerobak baru dijual kalau pegawai sudah terbuka (Warteg
+      Level 2) dan kamu sudah punya ternak, artinya sudah punya rumah. Selama syarat itu belum
+      terpenuhi, gerobak belum dijual.</p>
+      <p>Setelah dibeli, gerobak masuk tas. Buka Tas, pilih Gerobak Sayur, tekan
+      <strong>Tempatkan</strong>, lalu pasang di peta yang diizinkan. Gerobak tidak bisa
+      dipasang di depan Warteg, peternakan, kandang sapi, kandang ayam, dan rumah barumu.
+      Khusus Gerobak Sayur, Lapangan juga dilarang. Peta lain seperti pasar, jalan, taman,
+      pantai, atau dermaga boleh. Satu gerobak hanya bisa terpasang di satu peta; angkat dulu
+      kalau mau memindahkannya.</p>
+
+      <h2>Mengisi 16 slot dagangan</h2>
+      <p>Isi gerobak diatur lewat tombol <strong>Kelola Gerobak</strong> yang membuka panel
+      berjudul "Kelola Gerobak Sayur". Slotnya <strong>16</strong> dan ditampilkan
+      <strong>8 per halaman</strong>. Pindah halaman dengan tombol panah atau geser layar
+      (minimal 60 piksel). Barang yang bisa masuk slot hanya dua golongan:</p>
+      <ul>
+        <li>Hasil kebun: sayur dan buah dari ladang.</li>
+        <li>Hasil ternak: telur, susu, susu kambing, dan wol.</li>
+      </ul>
+      <p>Stok diambil dari tasmu. Satu jenis barang hanya boleh menempati satu slot. Di
+      kepala panel ada saklar <strong>isi otomatis</strong> dengan tooltip "Isi slot otomatis
+      dari tasmu, juga saat barang habis." Selama aktif, slot yang kosong atau barangnya sudah
+      habis di tas diisi ulang dari tas, diurutkan dari stok terbanyak. Kalau semua slot habis
+      stoknya, gerobak ditutup dengan pesan "Dagangan habis!".</p>
+      <p>Panel pengembang menyediakan isian contoh untuk uji coba: 12 sayur ditambah telur,
+      susu, susu kambing, dan wol, masing-masing 20 buah, lalu langsung dimasukkan ke slot.</p>
+
+      <h2>Harga: wajar, batas, dan potongan</h2>
+      <p>Harga dasar diambil dari harga jual hasil kebun atau hasil ternak. Harga wajar
+      gerobak adalah harga dasar dikali pengali mingguan 1,00 sampai <strong>1,20</strong>.
+      Pengali diacak dari nama barang dan nomor minggu, jadi tiap barang punya tren mingguan
+      sendiri. Di minggu ke-0 pengalinya selalu 1,00.</p>
+      <div class="table-wrap">
+<table class="price-table">
+        <thead><tr><th>Istilah</th><th>Aturan</th></tr></thead>
+        <tbody>
+          <tr><td>Harga wajar</td><td>Harga dasar x 1,00 sampai 1,20, lalu dibulatkan sesuai langkah harga.</td></tr>
+          <tr><td>Langkah harga</td><td>Rp 100 untuk barang di bawah Rp 10.000; Rp 500 untuk di bawah Rp 100.000; Rp 1.000 untuk sisanya.</td></tr>
+          <tr><td>Batas bawah</td><td>Harga wajar x 0,85.</td></tr>
+          <tr><td>Batas atas</td><td>Harga normal dan harga wajar dikali 1,25 dan faktor harga Beruang Bima, diambil yang lebih kecil, lalu tidak boleh di bawah harga wajar.</td></tr>
+          <tr><td>Status harga</td><td>Di bawah 0,85 x wajar dianggap murah; di atas 1,25 x wajar x faktor Beruang Bima dianggap mahal.</td></tr>
+          <tr><td>Jual langsung</td><td>Harga dasar dipotong <strong>10%</strong>, minimal Rp 100, dibulatkan ke Rp 100.</td></tr>
+        </tbody>
+      </table>
+</div>
+      <p>Harga setelanmu disimpan terpisah dan dijepit di antara batas bawah dan batas atas.
+      Di panel Kelola Gerobak ada tiga tombol harga: <strong>Pakai harga wajar</strong>
+      (mengisi harga wajar minggu ini), <strong>Ikuti harga wajar tiap minggu</strong>
+      (menghapus setelan dan mengikuti harga wajar), serta <strong>Ganti barang</strong> untuk
+      menukar isi slot. Panelnya juga menampilkan "Rentang wajar" dari batas bawah sampai
+      batas atas.</p>
+
+      <h2>Pesanan pembeli</h2>
+      <p>Saat shift jualan dibuka, gerobak hanya menjual barang yang ada di slot dan masih
+      ada stoknya di tas. Pesanan disusun seperti ini:</p>
+      <ul>
+        <li>Jumlah item diundi dengan bobot [30, 30, 20, 12, 8]: 1, 2, 3, 4, atau 5 item,
+        lalu dibatasi oleh total stok yang tersedia.</li>
+        <li>Jenis barang paling banyak <strong>3</strong> dan tidak pernah lebih banyak dari
+        jumlah item atau jumlah jenis yang tersedia.</li>
+        <li>Tiap jenis yang dipilih dapat satu item lebih dulu; sisanya dibagi acak ke jenis
+        yang stoknya masih ada.</li>
+        <li>Daftar belanja tampil di panel kanan, maksimal 5 baris. Selesai shift, muncul
+        "Laporan Gerobak Sayur".</li>
+      </ul>
+      <p>Pembeli menyebut pesanannya lalu memilih barang dari slot. Salah ambil ditandai
+      dengan ucapan "Eh, bukan itu. Saya minta ..." dan langsung mengurangi kesabaran sebesar
+      <strong>10%</strong>. Kesabaran awal tiap pesanan dihitung dengan rumus
+      (kesabaran dasar + kesabaran per item x 1,5 x min(jumlah item, 4)) x pengali kesabaran.
+      Kesabaran dasar dan per item diambil dari setelan scene toko; nilai bawaannya 40 dan 6,
+      sehingga bagian dasar untuk 1 item 49 dan untuk 4 item atau lebih 76, sebelum pengali
+      kesabaran.</p>
+      <p>Kalau rasio harga di atas batas kemahalan (1,6 x faktor Beruang Bima, kecuali
+      pelanggan sedang kena goda), pembeli bisa langsung batal dengan peluang
+      0,35 + (rasio - batas kemahalan) / 0,6, dijepit antara 0 dan 0,95. Untuk pembayaran,
+      Gerobak Sayur memakai alur QRIS yang sama dengan warung. Peluang saran QRIS 0,35 (0,7
+      kalau stiker QRIS terpasang); pelanggan yang komplain karena disarankan QRIS (peluang
+      0,3) mengurangi bintang 2, sedangkan yang tidak komplain mengurangi 1.</p>
+
+      <h2>Pegawai dan shift</h2>
+      <p>Gerobak Sayur termasuk gerobak yang bisa dijalankan pegawai. Pegawai memakai peta
+      toko yang sama, mengisi otomatis slot gerobak, dan melayani pesanan dengan rumus yang
+      sama. Kalau slot tidak berisi dagangan yang ada stoknya, shift pegawai gagal dengan
+      alasan "Tidak ada dagangan di slot gerobak." Keramaiannya dihitung dari peta gerobak,
+      hari, fase, dan cuaca hujan; saat dijalankan pegawai, jeda normal memakai jeda pegawai.</p>
+      <p>Panduan pegawai, gerobak lain, dan Warteg Level 2 ada di
+      <a href="toko-ternak-bibit.html">Toko Ternak &amp; Bibit</a> dan
+      <a href="warteg-shop.html">Buka Warung</a>. Bahan dagangannya dibahas di
+      <a href="ladang.html">Ladang &amp; Kebun</a> dan
+      <a href="ternak.html">Ternak &amp; Breeding</a>.</p>
+    </div>
+  </article>
+
+  <aside><div class="toc-note" id="toc-root"></div></aside>
+</main>
+
+<footer class="footer wrap">
+  <span><b>Unofficial Wiki</b></span>
+  <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
+</footer>
+<script src="../assets/js/app.js?v=31"></script>
+</body>
+</html>

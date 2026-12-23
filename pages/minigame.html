@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Semua Mini-Game · Warteg Simulator Wiki</title>
-<meta name="description" content="Daftar mini-game Warteg Simulator 0.3A: 18 konteks yang menjeda x2, warung, mancing, serangga, kerja RT, kuli, 56 varian bantuan Mei, Iqro, Hiragana, dan event kampung.">
+<meta name="description" content="Daftar mini-game Warteg Simulator 0.3B: 18 konteks yang menjeda x2, warung, mancing, serangga, kerja RT, kuli, 57 varian bantuan Mei, Iqro, Hiragana, dan event kampung.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Semua Mini-Game · Warteg Simulator Wiki">
-<meta property="og:description" content="Daftar mini-game Warteg Simulator 0.3A: 18 konteks yang menjeda x2, warung, mancing, serangga, kerja RT, kuli, 56 varian bantuan Mei, Iqro, Hiragana, dan event kampung.">
+<meta property="og:description" content="Daftar mini-game Warteg Simulator 0.3B: 18 konteks yang menjeda x2, warung, mancing, serangga, kerja RT, kuli, 57 varian bantuan Mei, Iqro, Hiragana, dan event kampung.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/minigame.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=30">
+<link rel="stylesheet" href="../assets/css/style.css?v=31">
 </head>
 <body data-page="minigame">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -37,9 +37,9 @@
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>Semua Mini-Game</h1>
-      <p class="lede">0.3A punya 18 situasi yang membuat kecepatan x2 berhenti sementara,
+      <p class="lede">0.3B punya 18 situasi yang membuat kecepatan x2 berhenti sementara,
       dari berjualan di warung, memancing naik perahu, dan berkebun di ladang sampai naik ojek.
-      Aturan tiap sesi, upah pekerjaan, 56 variasi mini-game bantuan dari Mei, dan mini-game yang
+      Aturan tiap sesi, upah pekerjaan, 57 variasi mini-game bantuan dari Mei, dan mini-game yang
       hanya muncul di adegan cerita pendek (cutscene).</p>
 
       <div class="callout warn"><b>Cara kerja x2:</b> tombolnya bertuliskan x2, tetapi pengali
@@ -66,7 +66,7 @@
         <li>Adu layangan saat event (LayanganMinigame).</li>
         <li>Menonton kembang api saat Malam Kembang Api (KembangApiAcara).</li>
         <li>Mencampur minuman di warung dan tutorial (EsTehMinigame).</li>
-        <li>Mini-game bantuan warga dari Mei, 56 varian (MeiMinigame).</li>
+        <li>Mini-game bantuan warga dari Mei, 57 varian (MeiMinigame), termasuk <code>campur_warna</code> bersama Dimas.</li>
         <li>Perjalanan ojek (OjekPerjalanan): hanya urutan adegan perjalanan, bukan mini-game yang
         bisa dimainkan.</li>
         <li>Cerdas cermat (CerdasCermatMinigame).</li>
@@ -76,7 +76,7 @@
       <p>Tiga belas sesi berikut dipicu oleh adegan cerita (cutscene) lewat langkah MINIGAME.
       Mesinnya sama dengan varian bantuan Mei: semua id-nya ada di daftar MeiMinigame, jadi
       panelnya juga menjeda kecepatan x2 seperti situasi Mei di atas. Cara mainnya dibaca dari
-      skrip mini-game di paket 0.3A.</p>
+      skrip mini-game di paket 0.3B.</p>
       <h3>Amplas &amp; Poles</h3>
       <p>Pemain menekan dan menggeser jari ke samping, mengikuti arah serat kayu. Tahap 1 adalah
       AMPLAS sampai permukaan halus, lalu tahap 2 adalah POLES sampai mengilap. Gerakan melawan
@@ -192,7 +192,7 @@
       hanya untuk mencoba tampilan, bukan upah nyata.</p>
 
       <h2>Mancing</h2>
-      <p>Mancing harian di 0.3A memakai <strong>KailGame</strong>. Tekan Mancing di Dermaga atau
+      <p>Mancing harian di 0.3B memakai <strong>KailGame</strong>. Tekan Mancing di Dermaga atau
       Pantai, kemudikan perahu mencari titik ikan, lalu ulur kail. Satu sesi memakai
       <strong>1 action</strong>. Indikator LOW, MEDIUM, atau HIGH memberi tahu ramainya ikan;
       peluang titik HIGH muncul 12% saat siang, 55% saat malam, dan 85% saat hujan. Detail
@@ -225,7 +225,8 @@
       bawah layar, lalu tahan jari pada petak yang dituju. Lama tahan tergantung alat dan
       levelnya. Aturan tumbuh, layu, musim, dan harga 24 tanaman ada di
       <a href="ladang.html">Ladang &amp; Kebun</a>.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Aksi</th><th class="num">Lama tahan Lv1</th><th class="num">Lv2</th><th class="num">Lv3</th><th class="num">Lv4</th></tr></thead>
         <tbody>
           <tr><td>Cangkul</td><td class="num">1,6 detik</td><td class="num">1,04 detik</td><td class="num">0,56 detik</td><td>Instan</td></tr>
@@ -234,6 +235,7 @@
           <tr><td>Panen</td><td class="num">1,5 detik</td><td class="num">0,98 detik</td><td class="num">0,53 detik</td><td>Instan</td></tr>
         </tbody>
       </table>
+</div>
       <ul>
         <li>Tombol <strong>Ganti Bibit</strong> membuka pilihan bibit musim yang sedang berjalan,
         lengkap dengan lama tumbuh dan sisa bibit di tas.</li>
@@ -255,13 +257,15 @@
       <p>Dua mode, keduanya <strong>40 detik</strong>, diadakan dua kali seminggu pada hari acak,
       dan bisa dikerjakan di fase apa pun. Upahnya dibayar Pak Damar ke kas dan dibulatkan ke
       kelipatan 500.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Mode</th><th class="num">Upah</th><th>Cara main</th></tr></thead>
         <tbody>
           <tr><td>Potong Rumput di Taman</td><td class="rp">7.500 sampai 22.500</td><td>Tahan-geser mesin pemotong radius 32 di ladang 22×12 kotak. Ada 6 batu, tabrakan membuat mesin mogok 0,9 detik. Hujan tidak membatalkan pekerjaan ini.</td></tr>
           <tr><td>Sapu Lapangan</td><td class="rp">6.000 sampai 16.500</td><td>Dorong daun radius 56 ke tempat sampah, target 30 daun dan maksimal 46 daun turun. Angin bertiup tiap 7 sampai 11 detik selama 1,4 detik. Hujan membatalkan pekerjaan ini.</td></tr>
         </tbody>
       </table>
+</div>
       <ul>
         <li>Roti Bakar menaikkan upah rumput <strong>×1,3</strong>.</li>
         <li>Pisang Goreng menambah waktu sapu <strong>10 detik</strong>.</li>
@@ -272,7 +276,8 @@
       <p>Tiga mode di Jalan Serba Ada, tersedia Pagi dan Siang, sekali per fase, masing-masing
       <strong>30 detik</strong>. Upah <span class="rp">6.000 sampai 30.000</span> sesuai skor,
       dibulatkan ke kelipatan 500.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Mode</th><th class="num">Target</th><th>Cara main</th></tr></thead>
         <tbody>
           <tr><td>Pindahin Pasir dari Mobil</td><td class="num">12 sekop</td><td>Tap saat penunjuk di zona hijau. Tengah zona bernilai 1,0, tepi 0,7, meleset 0,2. Penunjuk makin cepat, sampai 2,4.</td></tr>
@@ -280,9 +285,11 @@
           <tr><td>Tangkap Bata</td><td class="num">16 bata</td><td>Mandor melempar bata tiap 0,6 sampai 1,1 detik. Gerobak digeser dengan jangkauan ±58 px.</td></tr>
         </tbody>
       </table>
+</div>
 
       <h2>Pekerjaan sampingan lain</h2>
-      <table class="price-table scroll-x">
+      <div class="table-wrap">
+<table class="price-table scroll-x">
         <thead><tr><th>Pekerjaan</th><th>Jadwal</th><th>Durasi dan target</th><th>Upah</th></tr></thead>
         <tbody>
           <tr><td>Jaga Parkir, Pasar</td><td>2 kali seminggu, Siang</td><td>50 detik, target 14</td><td class="rp">6.000 sampai 24.000</td></tr>
@@ -292,6 +299,7 @@
           <tr><td>Bantu Dokter Tirto</td><td>Senin, Selasa, Kamis, Jumat. Satu Pagi dan satu Siang setelah cutscene pertama</td><td>Varian rapikan berkas, upah menurut bintang</td><td class="rp">6.000, 9.000, 12.000</td></tr>
         </tbody>
       </table>
+</div>
       <p>Bersihkan Dermaga punya peluang 0,2 untuk salah menangkap ikan. Semua pekerjaan di atas
       memakan 1 action, kecuali quest bantuan dari Mei yang tidak memakan action.</p>
 
@@ -340,7 +348,8 @@
       diberi waktu <strong>12 detik</strong>; menjawab benar lebih cepat dari lawan bernilai +1.</p>
       <h3>Lawan</h3>
       <p>Kualifikasi dan Semifinal diundi dari 7 warga. FINAL selalu melawan Rani.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Lawan</th><th class="num">Akurasi</th><th class="num">Waktu Jawab (detik)</th><th>Catatan</th></tr></thead>
         <tbody>
           <tr><td>Jamal</td><td class="num">0,50</td><td class="num">3,0 sampai 8,0</td><td>Paling lemah dari tujuh lawan</td></tr>
@@ -353,8 +362,10 @@
           <tr><td>Rani</td><td class="num">0,88</td><td class="num">2,2 sampai 5,5</td><td>Lawan FINAL selalu</td></tr>
         </tbody>
       </table>
+</div>
       <h3>Komposisi soal</h3>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Kategori</th><th class="num">Bobot</th><th>Sumber</th></tr></thead>
         <tbody>
           <tr><td>Umum</td><td class="num">0,40</td><td>28 soal tetap</td></tr>
@@ -362,6 +373,7 @@
           <tr><td>Kampung</td><td class="num">0,35</td><td>Dari data warga</td></tr>
         </tbody>
       </table>
+</div>
       <ul>
         <li>Soal hitung memakai angka acak 3 sampai 12 berupa perkalian, penjumlahan, dan pengurangan. Jawaban salah sengaja dekat, selisihnya 1, 2, 5, atau 10.</li>
         <li>Soal kampung ada tiga jenis: warga yang menjadi suatu peran, warga yang ulang tahunnya di musim dan tanggal tertentu, serta lauk kesukaan seorang NPC.</li>
@@ -386,7 +398,7 @@
       <h2>56 varian bantuan dari Mei</h2>
       <p>Quest BANTUAN (permintaan bantuan dari Mei) memakai mini-game MeiMinigame, tidak memakan
       action, dan upahnya bergantung bintang 1 sampai 3. Daftar <code>MeiMinigame.DAFTAR</code> di
-      0.3A memuat 56 entri. Judul variannya: Pasang Baut, Tanda Tangan untuk Mei, Paku Kayu,
+      0.3B memuat 57 entri. Judul variannya: Pasang Baut, Tanda Tangan untuk Mei, Paku Kayu,
       Rapikan Berkas, Umpan Jagung, Duet Dangdut, Awas Pak RT!, Sambung Kabel, Hitung Stok Vitamin,
       Rapikan Sajadah, Timbang &amp; Bungkus, Tebak Kesegaran, Kembalian Cepat, Cari Belang,
       Tawar-Menawar, Sortir Sayur, Kemas Paket, Selamatkan Handuk, Angkat Jemuran, Sambung Senar,
@@ -419,7 +431,8 @@
         masih dimaafkan). Toleransi normal 0, dengan Susu Jahe jadi 1.</li>
         <li>Lulus berarti naik tingkat. Gagal berarti pelajaran yang sama diulang pekan depan.</li>
       </ol>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Jilid</th><th>Isi Pelajaran</th></tr></thead>
         <tbody>
           <tr><td class="num">1</td><td>Huruf berfathah, 6 pelajaran</td></tr>
@@ -430,6 +443,7 @@
           <tr><td class="num">6</td><td>Bacaan kalimat, tamat</td></tr>
         </tbody>
       </table>
+</div>
 
       <h2>Kelas Hiragana</h2>
       <p>Di sekolah bersama Rani, setiap Kamis Pagi atau Siang. Kurikulumnya <strong>15
@@ -456,6 +470,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=30"></script>
+<script src="../assets/js/app.js?v=31"></script>
 </body>
 </html>

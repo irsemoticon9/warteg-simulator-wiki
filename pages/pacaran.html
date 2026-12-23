@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pacaran · Warteg Simulator Wiki</title>
-<meta name="description" content="Sistem pacaran di Warteg Simulator 0.3A: batas poin 200 sesudah jadian, hati pink, Mawar untuk menembak ulang, kunjungan pacar, kencan, dan aturan putus.">
+<meta name="description" content="Sistem pacaran di Warteg Simulator 0.3B: batas poin 200 sesudah jadian, 350 sesudah menikah, hati pink, Mawar untuk menembak ulang, kunjungan pacar, kencan, dan aturan putus.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Pacaran · Warteg Simulator Wiki">
-<meta property="og:description" content="Sistem pacaran di Warteg Simulator 0.3A: batas poin 200 sesudah jadian, hati pink, Mawar untuk menembak ulang, kunjungan pacar, kencan, dan aturan putus.">
+<meta property="og:description" content="Sistem pacaran di Warteg Simulator 0.3B: batas poin 200 sesudah jadian, 350 sesudah menikah, hati pink, Mawar untuk menembak ulang, kunjungan pacar, kencan, dan aturan putus.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/pacaran.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=30">
+<link rel="stylesheet" href="../assets/css/style.css?v=31">
 </head>
 <body data-page="pacaran">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -37,16 +37,17 @@
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>Pacaran</h1>
-      <p class="lede">Di Warteg Simulator 0.3A, punya pacar mengubah batas poin relasi (angka
+      <p class="lede">Di Warteg Simulator 0.3B, punya pacar mengubah batas poin relasi (angka
       kedekatan dengan warga), menambah tanda hati pink, dan menutup jalur romantis lain selama
-      hubungan berjalan. Angka, alur jadian dan putus, serta enam warga yang
+      hubungan berjalan. Angka, alur jadian dan putus, serta delapan warga yang
       bisa dipacari ada di bawah.</p>
 
       <h2>Batas poin dan hati pink</h2>
       <p>Sebelum jadian, poin relasi berhenti di <strong>100</strong>. Setelah resmi berpacaran,
       batasnya naik jadi <strong>200</strong> poin. Saat jadian, poin langsung diangkat ke
       <strong>101</strong> kalau nilainya masih di bawah itu.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Yang diatur</th><th>Nilai dan artinya</th></tr></thead>
         <tbody>
           <tr><td>Batas relasi biasa</td><td><strong>100</strong> poin sebelum punya pacar.</td></tr>
@@ -56,65 +57,63 @@
           <tr><td>Jumlah hati pink</td><td>Paling banyak <strong>5</strong>.</td></tr>
         </tbody>
       </table>
+</div>
       <p>Jadi tiap 20 poin di atas batas 100 menambah satu hati pink, sampai 5 hati.
       Rincian cara menambah poin harian, kado, dan ulang tahun ada di
       <a href="relasi-hadiah.html">Relasi &amp; Kado</a>.</p>
 
       <h2>Jadian, ditolak, dan putus</h2>
       <ul>
-        <li><strong>Jadian:</strong> permainan memasang penanda <code>_pacar</code> (catatan
-        bahwa kamu sedang punya pacar) dan menaikkan poin ke 101 kalau belum sampai situ.</li>
+        <li><strong>Jadian:</strong> kamu resmi punya pacar, dan poin relasi dinaikkan ke 101
+        kalau belum sampai situ.</li>
         <li><strong>Ditolak:</strong> poin relasi turun <strong>30</strong>, dan permainan
-        memasang penanda <code>_ditolak</code>.</li>
+        mencatat penolakan itu.</li>
         <li><strong>Tembak ulang dengan Mawar:</strong> warga yang sama masih bisa diajak jadian
         lagi setelah adegan ke-10 selesai, relasi
         minimal <strong>95</strong> poin, dan kamu belum punya pacar. Mawar dijual di
         Toko Hadiah.</li>
-        <li><strong>Putus:</strong> penanda <code>_pacar</code> dihapus, penanda
-        <code>_putus</code> dipasang, dan poin relasi turun ke <strong>40</strong>. Batas poin
+        <li><strong>Putus:</strong> status pacaran dicabut, permainan mencatat bahwa kalian
+        sudah putus, dan poin relasi turun ke <strong>40</strong>. Batas poin
         kembali ke 100 sampai jadian lagi.</li>
       </ul>
 
       <h2>Peringatan saat berpacaran</h2>
-      <div class="callout"><b>Kutipan kode:</b> teks di bawah diambil dari berkas
-      <code>pacaran.gd</code> baris 169 sampai 173. Tanda <code>%s</code> diganti dengan nama
-      warga yang kamu dekati saat pesan tampil di game.</div>
+      <div class="callout"><b>Pesan di dalam game:</b> teks di bawah muncul sebagai peringatan
+      saat kamu akan jadian. Tanda <code>%s</code> diganti dengan nama warga yang kamu dekati
+      saat pesan tampil di game.</div>
       <blockquote>
         <p>Sebelum lanjut, perhatikan:</p>
         <p>Jika kamu berpacaran dengan %s, cutscene ke-9 dan ke-10 warga romantis lainnya akan TERKUNCI (selama kalian masih berpacaran).</p>
         <p>Kalau kamu menolak, kamu masih bisa menembak %s lagi nanti dengan item "Mawar" yang dijual di Toko Hadiah.</p>
       </blockquote>
-      <p>Jadi selama kamu berpacaran dengan satu orang, adegan ke-9 dan ke-10 lima warga
-      romantis lain terkunci. Pemeriksaannya memakai <code>Pacaran.adegan_terkunci</code>.</p>
+      <p>Jadi selama kamu berpacaran dengan satu orang, adegan ke-9 dan ke-10 tujuh warga
+      romantis lain terkunci.</p>
 
-      <h2>Enam warga yang bisa dipacari</h2>
-      <p>Keenam warga ini hanya bisa didekati kalau gender pemain cocok. Syarat gender itu
-      disimpan di data warga (<code>npc_data.gd</code>, kolom <code>romantis_untuk</code>).
-      Kolom terakhir berisi nama adegan ke-10 yang harus selesai sebelum Mawar bisa dipakai.</p>
-      <table class="price-table">
+      <h2>Delapan warga yang bisa dipacari</h2>
+      <p>Kedelapan warga ini hanya bisa didekati kalau gender pemain cocok. Kolom terakhir
+      berisi adegan ke-10 yang harus selesai sebelum Mawar bisa dipakai.</p>
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Warga</th><th>Gender pemain</th><th>Adegan ke-10</th></tr></thead>
         <tbody>
-          <tr><td><code>dani</code></td><td>CEWEK</td><td><code>dani_cs10_janji_puncak</code></td></tr>
-          <tr><td><code>tirto</code></td><td>CEWEK</td><td><code>tirto_cs10_pertanyaan</code></td></tr>
-          <tr><td><code>bima</code></td><td>CEWEK</td><td><code>bima_cs10_latte_belum_selesai</code></td></tr>
-          <tr><td><code>laras</code></td><td>COWOK</td><td><code>laras_cs10_jaket_satu_kalimat</code></td></tr>
-          <tr><td><code>rani</code></td><td>COWOK</td><td><code>rani_cs10_senja_di_dermaga</code></td></tr>
-          <tr><td><code>putri</code></td><td>COWOK</td><td><code>putri_cs10_bintang_di_puncak</code></td></tr>
+          <tr><td>Dani</td><td>CEWEK</td><td>Janji di puncak</td></tr>
+          <tr><td>Tirto</td><td>CEWEK</td><td>Pertanyaan</td></tr>
+          <tr><td>Bima</td><td>CEWEK</td><td>Latte belum selesai</td></tr>
+          <tr><td>Laras</td><td>COWOK</td><td>Jaket satu kalimat</td></tr>
+          <tr><td>Rani</td><td>COWOK</td><td>Senja di dermaga</td></tr>
+          <tr><td>Putri</td><td>COWOK</td><td>Bintang di puncak</td></tr>
+          <tr><td>Dimas</td><td>CEWEK</td><td>Judul lukisan</td></tr>
+          <tr><td>Wulan</td><td>COWOK</td><td>Tempat yang nyaman</td></tr>
         </tbody>
       </table>
+</div>
       <h3>Kunjungan pacar</h3>
-      <p><code>KunjunganPacar</code> menjadwalkan <strong>2 kunjungan per minggu</strong> untuk pacar
-      yang sedang aktif. Harinya diacak tetap tiap minggu oleh
-      <code>KunjunganPacar.hari_jadwal</code>, dan pagi atau malamnya ditentukan
-      <code>KunjunganPacar.waktu_hari</code> (<code>pagi</code> atau <code>malam</code>).
-      Kunjungan hanya muncul saat kamu berada di peta Warteg
-      (<code>warteg.tscn</code>). Kunjungan pagi berlangsung saat fase Pagi;
-      kunjungan malam hanya saat fase Malam ketika warung sudah tutup
-      (<code>WartegState.fase_tutup == WartegState.kunci_fase()</code>). Sebagian dialog
-      <code>KunjunganData</code> bertanda <code>lv2</code> baru muncul kalau kamu sudah punya
-      stall minuman
-      (<code>BahanMinuman.punya_stall</code>). Adegannya berjalan singkat: pacar datang,
-      mengobrol, lalu pergi.</p>
+      <p>Pacar yang sedang aktif dijadwalkan berkunjung <strong>2 kali per minggu</strong>.
+      Harinya diacak tetap tiap minggu, dan pagi atau malamnya ditentukan acak. Kunjungan hanya
+      muncul saat kamu berada di peta Warteg. Kunjungan pagi berlangsung pada fase Pagi;
+      kunjungan malam hanya saat fase Malam ketika warung sudah tutup. Sebagian dialog
+      kunjungan tingkat 2 baru muncul kalau kamu sudah punya stall minuman. Adegannya berjalan
+      singkat: pacar datang, mengobrol, lalu pergi.</p>
 
       <h3>Kencan dengan pacar</h3>
       <p>Saat mengobrol dengan pacar aktif, muncul pilihan <strong>Date</strong> kalau tidak ada
@@ -122,17 +121,13 @@
       mancing</strong> dan lima jenis kencan: <strong>Ke Gunung</strong>, <strong>Nonton
       Bioskop</strong>, <strong>Main di Taman</strong>, <strong>Liat Sunset</strong>, dan
       <strong>Ke Akuarium</strong>. Tiap pilihan muncul kalau pacarmu punya adegan untuk jenis
-      itu dan adegan <code>pcs</code> dengan nomor yang sama sudah selesai
-      (<code>Pacaran.date_terbuka</code>): Ke Gunung butuh <code>pcs1</code>, Nonton Bioskop
-      <code>pcs2</code>, Main di Taman <code>pcs3</code>, Liat Sunset <code>pcs4</code>, dan Ke
-      Akuarium <code>pcs5</code>. Liat Sunset dan Ke Akuarium juga punya syarat ketersediaan
-      masing-masing.</p>
-      <p>Semua kencan punya jeda <strong>2 hari</strong> (<code>JEDA_HARI=2</code>) dan memakai
-      <strong>2 action</strong> (<code>ACTION=2</code>). Ajakan mancing juga butuh pancing dan
-      umpan minimal dua kali muatan Tas Ikan (<code>MancingAlat.tas()*2</code>); kalau umpannya
-      kurang, pancing belum ada, atau action kurang, ajakan ditolak. Kencan yang benar-benar
-      dijalani menambah poin relasi acak <strong>5 sampai 10 poin</strong>
-      (<code>DatePantomim.POIN_MIN=5</code>, <code>POIN_MAKS=10</code>).</p>
+      itu dan adegan pcs dengan nomor yang sama sudah selesai: Ke Gunung butuh pcs1, Nonton
+      Bioskop pcs2, Main di Taman pcs3, Liat Sunset pcs4, dan Ke Akuarium pcs5. Liat Sunset dan
+      Ke Akuarium juga punya syarat ketersediaan masing-masing.</p>
+      <p>Semua kencan punya jeda <strong>2 hari</strong> dan memakai <strong>2 action</strong>.
+      Ajakan mancing juga butuh pancing dan umpan minimal dua kali muatan Tas Ikan; kalau
+      umpannya kurang, pancing belum ada, atau action kurang, ajakan ditolak. Kencan yang
+      benar-benar dijalani menambah poin relasi acak <strong>5 sampai 10 poin</strong>.</p>
       <p>Teks ajakan dan balasannya berbeda untuk masing-masing pacar, termasuk Putri. Dani
       misalnya mau duduk di belakangmu dan menjaga dari ikan galak, sementara yang lain punya
       gaya bicara sendiri.</p>
@@ -149,6 +144,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=30"></script>
+<script src="../assets/js/app.js?v=31"></script>
 </body>
 </html>

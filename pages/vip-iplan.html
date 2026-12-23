@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VIP, IAP &amp; Iklan · Warteg Simulator Wiki</title>
-<meta name="description" content="Manfaat lengkap VIP Warteg Simulator v0.3A: 3 action, bebas iklan, 7 tangkapan, 3 tawaran quest, Order Online, upgrade kandang 10 slot, ganti nama bebas, jadwal outfit, hadiah login VIP, harga Rp 25.000 (iOS Rp 29.000), Special Launch Kit, dan Kotak Tips.">
+<meta name="description" content="Manfaat lengkap VIP Warteg Simulator v0.3B: 3 action, bebas iklan, 7 tangkapan, 3 tawaran quest, Order Online, upgrade kandang 10 slot, ganti nama bebas, jadwal outfit, hadiah login VIP, harga Rp 25.000 (iOS Rp 29.000), Special Launch Kit, dan Kotak Tips.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="VIP, IAP &amp; Iklan · Warteg Simulator Wiki">
-<meta property="og:description" content="Manfaat lengkap VIP Warteg Simulator v0.3A: 3 action, bebas iklan, 7 tangkapan, 3 tawaran quest, Order Online, upgrade kandang 10 slot, ganti nama bebas, jadwal outfit, hadiah login VIP, harga Rp 25.000 (iOS Rp 29.000), Special Launch Kit, dan Kotak Tips.">
+<meta property="og:description" content="Manfaat lengkap VIP Warteg Simulator v0.3B: 3 action, bebas iklan, 7 tangkapan, 3 tawaran quest, Order Online, upgrade kandang 10 slot, ganti nama bebas, jadwal outfit, hadiah login VIP, harga Rp 25.000 (iOS Rp 29.000), Special Launch Kit, dan Kotak Tips.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/vip-iplan.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=30">
+<link rel="stylesheet" href="../assets/css/style.css?v=31">
 </head>
 <body data-page="vip-iplan">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -39,7 +39,7 @@
       <h1>VIP, IAP &amp; Iklan</h1>
       <p class="lede">Status VIP, pembelian di dalam aplikasi,
       Special Launch Kit, dan iklan dijelaskan di bawah. Semua manfaat dan angkanya diambil dari data game
-      0.3A.</p>
+      0.3B.</p>
 
       <h2>VIP</h2>
       <p>Status VIP tersimpan di perangkat dalam berkas catatan <code>user://vip.cfg</code>
@@ -68,6 +68,7 @@
         ayam, dikerjakan 3 hari, dan menambah kapasitas dari 5 menjadi 10 slot.</li>
         <li><strong>Ganti nama bebas.</strong> Pemain biasa hanya dapat 1 kali ganti nama gratis;
         VIP bisa mengganti nama berkali-kali. Panjang nama maksimal 12 karakter.</li>
+        <li><strong>Vitamin Puskesmas 3 kali sehari</strong>, sedangkan pemain biasa maksimal 2 kali per hari (<code>Vitamin.MAKS_VIP</code>).</li>
         <li><strong>Hadiah login VIP.</strong> Hari ke-2 memberi baju VIP cowok atau cewek sekali
         saja (kalau sudah punya, diganti 5× orek tempe). Hadiah VIP yang terlewat bisa diambil
         sampai siklus 5 hari berganti lewat tombol "Ambil Hadiah VIP Terlewat".</li>
@@ -84,14 +85,16 @@
       JADWAL tetap bisa dibuka semua orang.</p>
 
       <h2>IAP (pembelian dalam aplikasi)</h2>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Produk</th><th>Harga</th><th>Isi</th><th>Keterangan</th></tr></thead>
         <tbody>
           <tr><td>VIP</td><td class="rp">25.000 (iOS 29.000)</td><td>Status VIP permanen</td><td>Ada fitur untuk memulihkan pembelian. Pengecekan berkala mencabut VIP kalau pembeliannya tidak ditemukan di Google Play, misalnya karena uangnya dikembalikan (refund)</td></tr>
-          <tr><td>Pakaian premium</td><td class="rp">5.000 (iOS 9.000)</td><td>Satu set pakaian</td><td>Cowok: Jaket Petualang, Setelan Butler, Kemeja Putih Santai. Cewek: Gaun Pelayan Klasik, Cardigan Lavender, Overall Bunga</td></tr>
+          <tr><td>Pakaian premium</td><td class="rp">5.000 (iOS 9.000)</td><td>Satu set pakaian</td><td>20 set: 8 cowok (Jaket Petualang, Setelan Butler, Kemeja Putih Santai, Flanel Anak Band, Gaya Liburan, Blazer Camel, Jaket Varsity, Kemeja Daun Santai) dan 12 cewek (Gaun Pelayan Klasik, Cardigan Lavender, Overall Bunga, Baret Beruang, Hoodie Kuping Kucing, Hijab Mawar Pita, Kebaya Sakura, Pelaut Mint, Dress Bunga Coral, Tweed Korea, Gaun Satin Marun, Jaket Kulit Street)</td></tr>
           <tr><td>Special Launch Kit</td><td class="rp">5.000 (iOS 9.000)</td><td>Bonus modal Rp 150.000 dan pakaian spesial</td><td>Sekali beli dan juga ikut dicek. Kalau uangnya dikembalikan (refund), pakaian spesial dikunci lagi</td></tr>
         </tbody>
       </table>
+</div>
       <ul>
         <li>Pembelian hanya lewat Google Play di Android. Di versi uji, proses bayar hanya
         disimulasikan selama 1,5 detik.</li>
@@ -107,7 +110,8 @@
       spesial lainnya ada di <a href="relasi-hadiah.html">Relasi &amp; Kado</a>.</p>
 
       <h2>Special Launch Kit</h2>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Hal</th><th>Keterangan</th></tr></thead>
         <tbody>
           <tr><td>Harga</td><td>Rp 5.000 di Android/default, Rp 9.000 di iOS, sekali beli</td></tr>
@@ -118,6 +122,7 @@
           <tr><td>Penyimpanan</td><td>Tersimpan di perangkat dan tetap ada setelah game ditutup</td></tr>
         </tbody>
       </table>
+</div>
       <div class="callout"><b>Hitungan modal:</b> pecahan bonus di atas totalnya tepat
       Rp 150.000 (40.000 + 30.000 + 40.000 + 20.000 + 10.000 + 5.000 + 5.000).</div>
 
@@ -127,7 +132,8 @@
       <h3>Kotak Tips</h3>
       <p>Isi Kotak Tips berupa uang acak antara Rp 5.000 dan Rp 100.000, dipilih memakai tabel
       bobot (peluang tiap nilai). Persen di bawah dihitung dari total bobot 99,06.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th class="num">Hadiah</th><th class="num">Bobot</th><th class="num">Peluang</th></tr></thead>
         <tbody>
           <tr><td class="rp">5.000</td><td class="num">36,0</td><td class="num">36,34%</td></tr>
@@ -145,6 +151,7 @@
           <tr><td class="rp">100.000</td><td class="num">0,005</td><td class="num">0,01%</td></tr>
         </tbody>
       </table>
+</div>
       <h3>Kecepatan x2</h3>
       <ul>
         <li>Setelah menonton iklan, tombol kecepatan menawarkan x2 selama 5 menit
@@ -170,7 +177,7 @@
       </ul>
 
       <div class="callout"><b>Catatan netral:</b> halaman ini wiki fan-made dan datanya diambil
-      dari file game 0.3A. Membeli VIP atau Special Launch Kit adalah cara langsung
+      dari file game 0.3B. Membeli VIP atau Special Launch Kit adalah cara langsung
       mendukung pembuat gamenya.</div>
     </div>
   </article>
@@ -182,6 +189,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=30"></script>
+<script src="../assets/js/app.js?v=31"></script>
 </body>
 </html>

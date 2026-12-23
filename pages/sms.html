@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SMS &amp; Balasan · Warteg Simulator Wiki</title>
-<meta name="description" content="Sistem balasan SMS di Warteg Simulator 0.3A: 18 pengirim, 508 pesan, aturan balasan, pengirim sistem, serta perbedaan dengan SmsRomantis untuk enam penerima.">
+<meta name="description" content="Sistem balasan SMS di Warteg Simulator 0.3B: 20 pengirim, 663 pesan, aturan balasan, pengirim sistem, serta perbedaan dengan SmsRomantis untuk delapan penerima.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="SMS &amp; Balasan · Warteg Simulator Wiki">
-<meta property="og:description" content="Sistem balasan SMS di Warteg Simulator 0.3A: 18 pengirim, 508 pesan, aturan balasan, pengirim sistem, serta perbedaan dengan SmsRomantis untuk enam penerima.">
+<meta property="og:description" content="Sistem balasan SMS di Warteg Simulator 0.3B: 20 pengirim, 663 pesan, aturan balasan, pengirim sistem, serta perbedaan dengan SmsRomantis untuk delapan penerima.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/sms.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=30">
+<link rel="stylesheet" href="../assets/css/style.css?v=31">
 </head>
 <body data-page="sms">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -37,73 +37,78 @@
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>SMS &amp; Balasan</h1>
-      <p class="lede">Di Warteg Simulator 0.3A ada <code>SmsRomantis</code>, <code>SmsBalasPesan</code>,
-      <code>SmsTambahan</code>, <code>SmsCemburu</code>, dan <code>ChatPacar</code>. SmsRomantis
-      menangani enam penerima; rincian ada di <a href="romansa.html">Romansa</a>. SmsBalasPesan
-      menangani 18 pengirim dan 508 pesan, ditambah konten ekstra dan balasan. Contoh + aturan
-      yang terbaca ada di bawah.</p>
+      <p class="lede">Di Warteg Simulator 0.3B, SMS ditangani beberapa sistem sekaligus. SMS
+      romantis untuk delapan warga dibahas di <a href="romansa.html">Romansa</a>. Balasan umum
+      menangani 20 pengirim dan 663 pesan, ditambah pesan tambahan, pesan cemburu, dan obrolan
+      dengan pacar. Contoh dan aturannya ada di bawah.</p>
 
       <h2>SMS yang jalan bersama</h2>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Sistem</th><th>Jangkauan</th><th>Catatan</th></tr></thead>
         <tbody>
-          <tr><td><code>SmsRomantis</code></td><td>Enam penerima romantis</td><td>Rani, Dani, Tirto, Laras, Bima, dan Putri. SMS tingkat sedang: 20 poin. Balasan: 40 poin. Tiga pilihan, maksimal 2 kali per minggu. Rinciannya ada di <a href="romansa.html">Romansa</a>.</td></tr>
-          <tr><td><code>SmsBalasPesan</code></td><td><strong>18 pengirim</strong> dan <strong>508 pesan</strong></td><td>Teks pesan disimpan per pengirim di berkas <code>sms_balas_pesan.gd</code>. Balasan diambil dari daftar khusus untuk teks itu, atau dari kategori umum, romantis, dan pacar.</td></tr>
+          <tr><td>SMS romantis</td><td>Delapan penerima romantis</td><td>Rani, Dani, Tirto, Laras, Bima, Putri, Dimas, dan Wulan. SMS tingkat sedang: 20 poin. Balasan: 40 poin. Tiga pilihan, maksimal 2 kali per minggu. Rinciannya ada di <a href="romansa.html">Romansa</a>.</td></tr>
+          <tr><td>Balasan pesan</td><td><strong>20 pengirim</strong> dan <strong>663 pesan</strong></td><td>Teks pesan disimpan per pengirim. Balasan diambil dari daftar khusus untuk teks itu, atau dari kategori umum, romantis, dan pacar.</td></tr>
         </tbody>
       </table>
-      <p><strong>Keterangan tambahan.</strong></p>
+</div>
+      <p>Ada juga beberapa jenis pesan lain:</p>
       <ul>
-        <li><code>SmsTambahan</code> menyisipkan pesan tambahan + balasan + <code>WAKTU</code>.
-        <code>SmsRomantis</code> memakai <code>SmsTambahan.ambil</code>, <code>SmsTambahan.BALAS</code>, <code>SmsRomantisData</code>.
-        <code>SmsBalasPesan</code> memakai <code>SmsBalasPesan.DATA</code> + <code>SmsTambahan</code>. </li>
-        <li><code>SmsCemburu</code>. <code>SmsTambahan.CEMBURU</code>. <code>CEMBURU_HADIAH</code>. <code>_cs6</code>. <code>_cs7</code>. <code>_cs8</code>.
-        <code>SmsCemburu.NOMOR_MIN=6</code>. <code>NOMOR_MAKS=8</code>. <code>SmsCemburu.catat_adegan</code>. <code>catat_hadiah</code>. <code>harian</code>.
-        <code>Pacaran</code>. <code>rival</code>. </li>
-        <li><code>ChatPacar</code>. <code>ChatPacar.EMOSI</code>. <code>ngambek</code>. <code>kangen</code>. <code>menyapa</code>. <code>ChatPacarData</code>.
-        Satu per pacar per hari. <code>JEDA_JAWAB</code>. <code>ChatPacarData.BALAS</code>. </li>
+        <li><strong>Pesan tambahan.</strong> Menyisipkan pesan, balasan, dan waktu pengiriman.
+        SMS romantis dan balasan pesan sama-sama memakai kumpulan pesan tambahan ini.</li>
+        <li><strong>SMS cemburu.</strong> Muncul kalau kamu sedang berpacaran dan belum menikah,
+        lalu pacarmu tahu kamu berdekatan dengan warga romantis lain. Pemicunya adegan ke-6
+        sampai ke-8 rival atau hadiah ke warga romantis lain, dan pemeriksaannya dilakukan tiap
+        hari.</li>
+        <li><strong>Chat pacar.</strong> Punya pilihan emosi ngambek, kangen, dan menyapa.
+        Bisa dipakai satu kali per pacar per hari, dengan jeda sebelum pacar membalas.</li>
       </ul>
-      <p><code>SmsRomantis</code> untuk jalur enam warga memakai aturan di <code>sms_romantis.gd</code>,
-      sedangkan balasan umum memakai <code>sms_balas.gd</code>. <code>SmsCemburu</code>. <code>ChatPacar</code>. Status pacar dan aturan lainnya ada di <a href="pacaran.html">Pacaran</a>.</p>
+      <p>Pada 0.3B, SMS dari pasangan dijadwalkan minimal Siang, antrean toast dijeda saat
+      adegan pernikahan berjalan, dan pesan acak memakai daftar khusus untuk mencegah topik
+      sensitif antar warga. Status pacar dan aturan lainnya ada di
+      <a href="pacaran.html">Pacaran</a>.</p>
 
-      <h2>18 pengirim dan contoh balasannya</h2>
-      <p>Jumlah di bawah dihitung dari entri pesan di <code>sms_balas_pesan.gd</code>. Kolom
-      terakhir hanya satu contoh pilihan balasan untuk pemain, bukan cuplikan percakapan
-      lengkap.</p>
-      <table class="price-table">
+      <h2>20 pengirim dan contoh balasannya</h2>
+      <p>Kolom terakhir hanya satu contoh pilihan balasan untuk pemain, bukan cuplikan
+      percakapan lengkap.</p>
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Pengirim</th><th>Jumlah pesan</th><th>Contoh balasan singkat</th></tr></thead>
         <tbody>
-          <tr><td><code>kang_cecep</code></td><td>7</td><td>Waalaikumsalam, Kang. Ikannya sudah saya terima, makasih!</td></tr>
-          <tr><td><code>bu_lala</code></td><td>13</td><td>Asyik, orek tempe warteg bakal ada nih.</td></tr>
-          <tr><td><code>bu_yani</code></td><td>5</td><td>Aduh Bu, dikompres hangat dulu.</td></tr>
-          <tr><td><code>bima</code></td><td>65</td><td>Kopi susu gula aren? Kedengarannya enak.</td></tr>
-          <tr><td><code>joko</code></td><td>5</td><td>Siap, Pak. Salam kenal dari warteg.</td></tr>
-          <tr><td><code>pak_yanto</code></td><td>7</td><td>Wah, rezeki. Umpannya saya siapkan, Pak.</td></tr>
-          <tr><td><code>jamal</code></td><td>5</td><td>Wkwk, genteng siapa tuh?</td></tr>
-          <tr><td><code>ustad_saipul</code></td><td>5</td><td>Waalaikumsalam, Ustad. Aamiin, semoga Ustad juga.</td></tr>
-          <tr><td><code>pak_damar</code></td><td>21</td><td>Siap, Pak RT. Depan warteg saya sapu.</td></tr>
-          <tr><td><code>mei</code></td><td>6</td><td>Nampan barunya model apa, Mei?</td></tr>
-          <tr><td><code>laras</code></td><td>65</td><td>Pagi, Laras. Kain barunya warna apa?</td></tr>
-          <tr><td><code>tirto</code></td><td>70</td><td>Siap, Dok. Air putih dan tidur cukup.</td></tr>
-          <tr><td><code>rani</code></td><td>73</td><td>Halo, Rani. Kamu juga ya.</td></tr>
-          <tr><td><code>dani</code></td><td>73</td><td>Selamat pagi! Semangat patrolinya.</td></tr>
-          <tr><td><code>putri</code></td><td>73</td><td>Toko sudah buka. Hari ini aku mulai dengan menata kartu ucapan.</td></tr>
-          <tr><td><code>bang_jaka</code></td><td>5</td><td>Waduh, ganti baju dulu, Bang.</td></tr>
-          <tr><td><code>mas_agus</code></td><td>5</td><td>Siap, Mas. Saya sapu sekarang.</td></tr>
-          <tr><td><code>bu_yuli</code></td><td>5</td><td>Siap, Bu. Saya cek tanahnya.</td></tr>
+          <tr><td>Kang Cecep</td><td>7</td><td>Waalaikumsalam, Kang. Ikannya sudah saya terima, makasih!</td></tr>
+          <tr><td>Bu Lala</td><td>13</td><td>Asyik, orek tempe warteg bakal ada nih.</td></tr>
+          <tr><td>Bu Yani</td><td>10</td><td>Aduh Bu, dikompres hangat dulu.</td></tr>
+          <tr><td>Bima</td><td>65</td><td>Kopi susu gula aren? Kedengarannya enak.</td></tr>
+          <tr><td>Pak Joko</td><td>5</td><td>Siap, Pak. Salam kenal dari warteg.</td></tr>
+          <tr><td>Pak Yanto</td><td>7</td><td>Wah, rezeki. Umpannya saya siapkan, Pak.</td></tr>
+          <tr><td>Jamal</td><td>6</td><td>Wkwk, genteng siapa tuh?</td></tr>
+          <tr><td>Ustad Saipul</td><td>5</td><td>Waalaikumsalam, Ustad. Aamiin, semoga Ustad juga.</td></tr>
+          <tr><td>Pak Damar</td><td>21</td><td>Siap, Pak RT. Depan warteg saya sapu.</td></tr>
+          <tr><td>Mei</td><td>6</td><td>Nampan barunya model apa, Mei?</td></tr>
+          <tr><td>Laras</td><td>66</td><td>Pagi, Laras. Kain barunya warna apa?</td></tr>
+          <tr><td>Tirto</td><td>70</td><td>Siap, Dok. Air putih dan tidur cukup.</td></tr>
+          <tr><td>Rani</td><td>73</td><td>Halo, Rani. Kamu juga ya.</td></tr>
+          <tr><td>Dani</td><td>73</td><td>Selamat pagi! Semangat patrolinya.</td></tr>
+          <tr><td>Putri</td><td>73</td><td>Toko sudah buka. Hari ini aku mulai dengan menata kartu ucapan.</td></tr>
+          <tr><td>Bang Jaka</td><td>6</td><td>Waduh, ganti baju dulu, Bang.</td></tr>
+          <tr><td>Mas Agus</td><td>5</td><td>Siap, Mas. Saya sapu sekarang.</td></tr>
+          <tr><td>Bu Yuli</td><td>6</td><td>Siap, Bu. Saya cek tanahnya.</td></tr>
+          <tr><td>Dimas</td><td>72</td><td>Susah juga ya kerjanya.</td></tr>
+          <tr><td>Wulan</td><td>74</td><td>Kepala kantornya galak?</td></tr>
         </tbody>
       </table>
-      <p>Jumlah seluruhnya <strong>508 pesan</strong>. Isi ke-508 pesan tidak ditranskrip di wiki.
+</div>
+      <p>Jumlah seluruhnya <strong>663 pesan</strong>. Isi ke-663 pesan tidak ditranskrip di wiki.
       Contoh di tabel diambil dari pilihan balasan yang tercatat di dalam data, jadi teksnya
-      kalimat pemain, bukan kalimat balasan dari NPC (warga di dalam game). Tiga pengirim baru
-      juga punya balasan umum di <code>sms_balas_data.gd</code>, masing-masing tiga pilihan,
-      dan pola SMS acak sendiri di <code>sms_acak.gd</code>.</p>
+      kalimat pemain, bukan kalimat balasan dari warga. Tiga pengirim baru juga punya balasan
+      umum, masing-masing tiga pilihan, dan pola SMS acak sendiri.</p>
 
       <h2>Aturan yang terbaca dari isi program</h2>
       <ul>
         <li><strong>Pesan terjadwal menurut hari.</strong> Daftar pesan diperiksa setiap kali
         tanggal berganti, dan sekali lagi saat layar SMS pertama kali siap. Pesan yang harinya
-        sudah tiba (termasuk hari ini) dan belum pernah dikirim akan dikirim satu kali. Setelah pemeriksaan itu,
-        program juga memeriksa SMS romantis harian dan undangan dari Tirto.</li>
+        sudah tiba (termasuk hari ini) dan belum pernah dikirim akan dikirim satu kali. Setelah
+        pemeriksaan itu, program juga memeriksa SMS romantis harian dan undangan dari Tirto.</li>
         <li><strong>Pesan yang menunggu fase tertentu.</strong> Tiap pesan punya catatan fase
         (bagian hari, misalnya pagi atau malam) kapan boleh muncul. Pesan tanpa catatan fase
         dianggap fase 0. Kalau data kalender tidak ada atau fase itu sudah tercapai, pesan
@@ -114,10 +119,13 @@
         sudah tercapai. Antrean lalu ditulis ulang sehingga hanya menyisakan pesan dari hari
         yang sama, jadi pesan dari hari lain ikut hilang dari antrean pada pergantian fase itu.</li>
         <li><strong>Pesan yang bisa dibalas.</strong> Pesan sistem, pesan pesanan, pesan yang
-        sudah punya balasan, dan pesan yang memuat teks <code>(Pilih Terima atau Tolak</code>
-        tidak bisa dibalas. Pengirimnya juga harus punya data balasan. Yang dipakai adalah pesan
-        terbaru dari pengirim itu, karena pesan baru masuk di urutan paling atas. Kalau pesan
-        terbaru tidak lolos pemeriksaan, tidak ada pilihan balasan yang muncul.</li>
+        sudah punya balasan, dan pesan yang memuat teks "(Pilih Terima atau Tolak)" tidak bisa
+        dibalas. Pengirimnya juga harus punya data balasan. Yang dipakai adalah pesan terbaru
+        dari pengirim itu, karena pesan baru masuk di urutan paling atas. Kalau pesan terbaru
+        tidak lolos pemeriksaan, tidak ada pilihan balasan yang muncul.</li>
+        <li><strong>Batas isi kotak masuk.</strong> Tiap pengirim maksimal menyimpan
+        <strong>10 pesan</strong> di kotak masuk. Pesan lama dari pengirim yang sama dibuang
+        dari antrean tampilan saat batas terlampaui.</li>
         <li><strong>Pilihan balasan.</strong> Balasan dibagi tiga kategori: pacar, romantis, dan
         umum. Kategori pacar dipakai kalau pesan bertanda romantis dan kamu sedang berpacaran
         dengan pengirimnya. Kategori romantis dipakai kalau pesan bertanda romantis, pengirimnya
@@ -127,35 +135,39 @@
         daftar balasan pacar untuk kategori pacar.</li>
       </ul>
       <p>Pemicu tiap pesan belum diperiksa satu per satu. Sebagian pesan punya catatan fase dan
-      hari, tetapi wiki belum merincinya. Aturan umum dibaca dari <code>sms_inbox.gd</code> dan
-      <code>sms_balas.gd</code>. Sebagian data waktu ada di <code>sms_balas_pesan.gd</code>.</p>
+      hari, tetapi wiki belum merincinya. Aturan umum diambil dari kode program, dan sebagian
+      data waktu ada di data pesan.</p>
 
-      <h2>Pengirim sistem 0.3A</h2>
+      <h2>Pengirim sistem</h2>
       <p>Selain warga, beberapa pengirim mengirim SMS otomatis bertanda sistem. Pesan sistem
-      tidak bisa dibalas. Pengirim baru di 0.3A:</p>
-      <table class="price-table scroll-x">
+      tidak bisa dibalas. Berikut pengirim sistem yang tercatat:</p>
+      <div class="table-wrap">
+<table class="price-table scroll-x">
         <thead><tr><th>Pengirim</th><th>Pemicu</th><th>Contoh isi</th></tr></thead>
         <tbody>
-          <tr><td><code>Mesin Auto Feeder</code></td><td>Auto Feeder terpasang di kandang, pakan di Kotak Penyimpanan habis, dan kandang berisi hewan</td><td><em>"Pakan Ternak di Kotak Penyimpanan Kandang Sapi sudah habis. Isi lagi supaya hewanmu tidak kelaparan."</em> Versi Kandang Ayam sama, diganti nama kandang dan sapaan ayammu.</td></tr>
-          <tr><td><code>Kandang Sapi</code></td><td>Anak hewan lahir dari breeding</td><td><em>"Anak sapi lahir di kandang! Masih kecil, jadi belum bisa diperas."</em> Ada juga versi anak kambing (belum bisa diperas) dan anak domba (belum bisa dicukur).</td></tr>
-          <tr><td><code>Toko Bangunan Jaya Abadi</code></td><td>Proyek selesai: perbaiki atau upgrade Kandang Sapi/Ayam, dan pembangunan Warteg Level 2</td><td><em>"[panggilan], Kandang Sapi sudah selesai Bapak perbaiki. Silakan diisi hewan."</em> Untuk Warteg Level 2: <em>"Kabar baik, [panggilan]! Pembangunan Warteg Level 2 sudah selesai..."</em></td></tr>
-          <tr><td><code>Bang Jaka</code></td><td>Laporan harian selama Bang Jaka kamu pekerjakan melaut: 7 hari kerja setelah perahunya dibeli, upah dibayar di muka</td><td><em>"Hasil mancing Abang hari ke-1 dari 7, [panggilan]:"</em> lalu daftar ikan, <em>"Total [jumlah] ikan, sudah masuk ke tasmu."</em> Di hari ke-7 ditambah <em>"Ini hari terakhir. Abang libur 2 hari dulu, ya."</em></td></tr>
+          <tr><td>Mesin Auto Feeder</td><td>Auto Feeder terpasang di kandang, pakan di Kotak Penyimpanan habis, dan kandang berisi hewan</td><td><em>"Pakan Ternak di Kotak Penyimpanan Kandang Sapi sudah habis. Isi lagi supaya hewanmu tidak kelaparan."</em> Versi Kandang Ayam sama, diganti nama kandang dan sapaan ayammu.</td></tr>
+          <tr><td>Kandang Sapi</td><td>Anak hewan lahir dari breeding</td><td><em>"Anak sapi lahir di kandang! Masih kecil, jadi belum bisa diperas."</em> Ada juga versi anak kambing (belum bisa diperas) dan anak domba (belum bisa dicukur).</td></tr>
+          <tr><td>Toko Bangunan Jaya Abadi</td><td>Proyek selesai: perbaiki atau upgrade Kandang Sapi/Ayam, dan pembangunan Warteg Level 2</td><td><em>"[panggilan], Kandang Sapi sudah selesai Bapak perbaiki. Silakan diisi hewan."</em> Untuk Warteg Level 2: <em>"Kabar baik, [panggilan]! Pembangunan Warteg Level 2 sudah selesai..."</em></td></tr>
+          <tr><td>Bang Jaka</td><td>Laporan harian selama Bang Jaka kamu pekerjakan melaut: 7 hari kerja setelah perahunya dibeli, upah dibayar di muka</td><td><em>"Hasil mancing Abang hari ke-1 dari 7, [panggilan]:"</em> lalu daftar ikan, <em>"Total [jumlah] ikan, sudah masuk ke tasmu."</em> Di hari ke-7 ditambah <em>"Ini hari terakhir. Abang libur 2 hari dulu, ya."</em></td></tr>
         </tbody>
       </table>
+</div>
 
       <h3>Pesanan online</h3>
-      <p>Pesanan online lewat HP (khusus VIP) di 0.3A masih <strong>langsung masuk</strong>,
+      <p>Pesanan online lewat HP (khusus VIP) di 0.3B masih <strong>langsung masuk</strong>,
       belum H+1. Lima toko yang bisa dipesan: Kang Cecep, Bu Lala, Mei, Bu Yuli (bibit), dan
       Mas Agus (pakan). Ongkir Rp 8.000 per toko per hari; setelah transaksi pertama ke toko
-      itu di hari yang sama, ongkir berikutnya gratis. SMS kedatangan sudah punya template di
-      <code>order_online.gd</code>, dikirim atas nama toko, bertanda sistem, dan berbunyi:
+      itu di hari yang sama, ongkir berikutnya gratis. SMS kedatangan sudah punya template,
+      dikirim atas nama toko, bertanda sistem, dan berbunyi:
       <em>"Pesanan onlinemu sudah sampai! [daftar barang]. Sudah masuk stok warung. Terima
       kasih sudah belanja, [panggilan]!"</em> (khusus Mei: "perabot warungmu"). Namun karena
-      pesanan online 0.3A langsung masuk, SMS kedatangan ini belum terkirim.</p>
+      pesanan online 0.3B langsung masuk, SMS kedatangan ini belum terkirim.</p>
 
       <h2>Ringkasan</h2>
-      <p>SMS romantis lama tetap menjadi bagian dari enam jalur di <a href="romansa.html">Romansa</a>, sedangkan balasan umum memakai 18 pengirim dan 508 pesan di halaman ini. Kalau kamu menanyakan poin, status pacar, atau adegan yang
-      terkunci untuk kategori <code>pacar</code>, lihat <a href="pacaran.html">Pacaran</a>.</p>
+      <p>SMS romantis tetap menjadi bagian dari delapan jalur di <a href="romansa.html">Romansa</a>,
+      sedangkan balasan umum memakai 20 pengirim dan 663 pesan di halaman ini. Kalau kamu
+      menanyakan poin, status pacar, atau adegan yang terkunci untuk kategori pacar, lihat
+      <a href="pacaran.html">Pacaran</a>.</p>
     </div>
   </article>
 
@@ -166,6 +178,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=30"></script>
+<script src="../assets/js/app.js?v=31"></script>
 </body>
 </html>

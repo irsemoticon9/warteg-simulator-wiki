@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Menu &amp; Harga · Warteg Simulator Wiki</title>
-<meta name="description" content="Data menu Warteg Simulator v0.3A: 30 menu plus minyak, harga jual, modal, porsi, stok, peluang dipesan, resep lauk, 11 minuman, dan pasar mingguan.">
+<meta name="description" content="Data menu Warteg Simulator v0.3B: 30 menu plus minyak, harga jual, modal, porsi, stok, peluang dipesan, resep lauk, 11 minuman, dan pasar mingguan.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Menu &amp; Harga · Warteg Simulator Wiki">
-<meta property="og:description" content="Data menu Warteg Simulator v0.3A: 30 menu plus minyak, harga jual, modal, porsi, stok, peluang dipesan, resep lauk, 11 minuman, dan pasar mingguan.">
+<meta property="og:description" content="Data menu Warteg Simulator v0.3B: 30 menu plus minyak, harga jual, modal, porsi, stok, peluang dipesan, resep lauk, 11 minuman, dan pasar mingguan.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/menu-harga.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=30">
+<link rel="stylesheet" href="../assets/css/style.css?v=31">
 </head>
 <body data-page="menu-harga">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -37,21 +37,19 @@
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>Menu &amp; Harga</h1>
-      <p class="lede">0.3A punya 30 menu warteg dan satu barang persediaan, yaitu minyak
-      goreng. Semua angka di halaman ini diambil dari berkas data menu (<code>menu.tres</code>)
-      yang berhasil dipulihkan. Kalau satu nilai tidak ditulis di berkas itu, game memakai angka
-      bawaan dari skripnya.</p>
+      <p class="lede">0.3B punya 30 menu warteg dan satu barang persediaan, yaitu minyak
+      goreng. Semua angka di halaman ini diambil dari data menu bawaan game 0.3B. Kalau satu
+      nilai tidak ditulis di data itu, game memakai angka bawaan aturan menu.</p>
 
-      <div class="callout"><b>Sumber data:</b> <code>menu.tres</code> berhasil dipulihkan sebagai
-      format berkas Godot (RSRC 4.7) dan berisi 30 menu serta satu perlengkapan. Harga, modal, stok, bahan, dan peluang
-      di tabel diambil dari berkas itu. Tanda 'bawaan' berarti nilainya tidak ditulis di berkas,
-      jadi game memakai angka dari <code>menu_item.gd</code> (skrip aturan tiap menu).</div>
+      <div class="callout"><b>Sumber data:</b> data menu 0.3B berhasil dipulihkan dan berisi
+      30 menu serta satu perlengkapan. Harga, modal, stok, bahan, dan peluang di tabel diambil
+      dari data itu. Tanda 'bawaan' berarti nilainya tidak ditulis di data, jadi game memakai
+      angka bawaan aturan menu.</div>
 
       <h2>Daftar menu</h2>
-      <p>Nama dan rincian 30 menu diambil dari <code>menu.tres</code>. Daftar nomor menu di
-      <code>kuis_bank.gd</code> hanya berisi nomornya. Harga di bawah adalah harga dasar sebelum
-      kamu mengubahnya.</p>
-      <table class="price-table scroll-x">
+      <p>Harga di bawah adalah harga dasar sebelum kamu mengubahnya.</p>
+      <div class="table-wrap">
+<table class="price-table scroll-x">
         <thead><tr><th>Menu</th><th class="num">Harga dasar</th><th class="num">Modal</th><th class="num">Stok awal</th><th class="num">Peluang</th><th>Bahan</th></tr></thead>
         <tbody>
           <tr><td>Nasi</td><td class="rp">4.000</td><td class="rp">2.000</td><td class="num">10</td><td class="num">0,9</td><td>Beras</td></tr>
@@ -86,12 +84,12 @@
           <tr><td>Lalapan</td><td class="rp">2.000</td><td class="rp">1.000</td><td class="num">0</td><td class="num">0,25</td><td>Sayur lalapan</td></tr>
         </tbody>
       </table>
+</div>
       <ul>
-        <li>Kalau satu nilai tidak ditulis di berkas menu, game memakai bawaan
-        <code>MenuItem</code> (aturan dasar satu menu): harga 3.000, modal 1.500, 5 porsi per
-        pembelian, stok 15, hari ke-1, dan peluang 0,3.</li>
-        <li>Jumlah porsi per pembelian (<code>porsi_per_beli</code>) tersimpan khusus untuk Nasi
-        dan kedua sambal, masing-masing 10. 27 menu lain memakai bawaan 5.</li>
+        <li>Kalau satu nilai tidak ditulis di data menu, game memakai aturan dasar: harga
+        3.000, modal 1.500, 5 porsi per pembelian, stok 15, hari ke-1, dan peluang 0,3.</li>
+        <li>Jumlah porsi per pembelian khusus untuk Nasi dan kedua sambal, masing-masing 10.
+        27 menu lain memakai bawaan 5.</li>
         <li>Peluang dipesan (seberapa sering pembeli memilih menu itu) tersimpan untuk 22 menu.
         Nasi paling besar (0,9), disusul Telur (0,4). 8 menu memakai bawaan 0,3.</li>
         <li>Bahan dan stok dibeli dari Bu Lala atau Kang Cecep. Rinciannya ada di
@@ -101,12 +99,17 @@
       </ul>
 
       <h2>Panggangan dari Mei</h2>
-      <p><code>Panggangan</code>, <code>id_alat=panggangan</code>. Kalau perabot ini dimiliki,
-      <code>PengaturanWarung</code> bisa memilih <code>Goreng + Panggang</code>,
-      <code>Goreng saja</code>, atau <code>Panggang saja</code>. <code>Panggangan</code>
-      <code>maks=2</code>, harga Rp150.000, tanpa minyak.</p>
-      <p>Menu panggang <code>Ayam Panggang</code>, <code>Ikan Panggang</code>, dan
-      <code>Daging Steak</code>. <code>Daging Steak</code> memakai bahan <code>empal_goreng</code>.</p>
+      <p>Kalau Panggangan dari Mei sudah dimiliki, Pengaturan Warung bisa memilih
+      <strong>Goreng + Panggang</strong>, <strong>Goreng saja</strong>, atau
+      <strong>Panggang saja</strong>. Panggangan bisa dimiliki sampai 2 buah, harga
+      Rp150.000, dan tidak memakai minyak.</p>
+      <p>Menu panggang ada tiga: Ayam Panggang, Ikan Panggang, dan Daging Steak. Daging Steak
+      memakai bahan empal goreng.</p>
+
+      <h2>Pelanggan pasangan di 0.3B</h2>
+      <p>Pelanggan yang sudah dinikahi membayar <strong>2× total</strong> kalau harga masih di
+      bawah batas mahal, memakai ucapan kasih sayang saat bayar, puas, meleset, agak mahal,
+      atau batal. Bungkus sendiri sekarang tidak lagi mensyaratkan warteg tanpa pegawai.</p>
 
       <h2>Bentuk lauk di piring</h2>
       <p>Tampilan lauk yang dipakai game saat plating. Berguna kalau kamu lupa nama lauk dan
@@ -146,7 +149,8 @@
       HP, dan biayanya dipotong dari saldo bank, bukan dari uang tunai di laci. Totalnya ada 16
       resep yang bisa dibuka. Harga keenam belas resep ada di tabel di bawah, semuanya dipotong
       dari saldo bank.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Resep</th><th class="num">Harga</th><th>Resep</th><th class="num">Harga</th></tr></thead>
         <tbody>
           <tr><td>Oncom</td><td class="rp">30.000</td><td>Tahu Goreng</td><td class="rp">37.500</td></tr>
@@ -159,11 +163,13 @@
           <tr><td>Udang Pedas</td><td class="rp">150.000</td><td>Empal Goreng</td><td class="rp">225.000</td></tr>
         </tbody>
       </table>
+</div>
 
       <h2>Minuman (11 resep)</h2>
       <p>Minuman baru muncul sebagai pesanan setelah gerai minuman berdiri, yaitu setelah Warteg
       Level 2 selesai. Harga normalnya sebagai berikut.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Minuman</th><th class="num">Harga Normal</th><th>Suhu</th><th>Minuman</th><th class="num">Harga Normal</th><th>Suhu</th></tr></thead>
         <tbody>
           <tr><td>Es Teh</td><td class="rp">5.000</td><td>es</td><td>Teh Manis Panas</td><td class="rp">4.000</td><td>panas</td></tr>
@@ -174,6 +180,7 @@
           <tr><td>Jeruk Hangat</td><td class="rp">7.000</td><td>panas</td><td class="num"></td><td class="num"></td><td class="num"></td></tr>
         </tbody>
       </table>
+</div>
       <ul>
         <li>Harga terendah adalah modal yang dibulatkan ke atas ke kelipatan 500, minimal Rp 500.
         Harga tertinggi empat kali harga normal, dengan langkah Rp 500.</li>
@@ -205,14 +212,15 @@
       <h2>Jumlah lauk minimal</h2>
       <p>Wiki mencatat syarat <strong>4 lauk</strong> untuk warteg 200 bintang dan
       <strong>5 lauk</strong> untuk 300 bintang. Wiki bawaan game tidak lagi menyebut
-      syarat itu. Pemeriksaan data 0.3A juga tidak menemukan logika yang memakainya, jadi
+      syarat itu. Pemeriksaan data 0.3B juga tidak menemukan logika yang memakainya, jadi
       wiki ini tidak menampilkannya sebagai aturan aktif.</p>
 
       <h2>Menu yang lagi tren</h2>
-      <p><code>TrenMakanan</code> tiap minggu memilih satu atau dua menu yang jadi buruan warga.
-      Kabarnya ditayangkan di TV dalam game. Saat menu itu sedang tren, pembeli lebih sering
-      memesannya dan lebih toleran kalau harga naik.</p>
-      <table class="price-table">
+      <p>Tiap minggu, satu atau dua menu dipilih jadi buruan warga dan ditayangkan di TV dalam
+      game. Saat menu itu sedang tren, pembeli lebih sering memesannya dan lebih toleran kalau
+      harga naik.</p>
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Hal</th><th>Nilai</th><th>Keterangan</th></tr></thead>
         <tbody>
           <tr><td>Periode</td><td class="num">7 hari</td><td><code>PERIODE=7</code></td></tr>
@@ -223,11 +231,13 @@
           <tr><td>Cara baca</td><td colspan="2">Tren menaikkan peluang pesanan, bukan otomatis menaikkan harga. Harga tetap kamu atur sendiri.</td></tr>
         </tbody>
       </table>
+</div>
 
       <h2>Harga pasar mingguan</h2>
       <p>Harga modal bahan berubah setiap minggu game. Harga jual ikan dan serangga juga berubah,
       dengan aturan sendiri.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Hal</th><th>Nilai</th><th>Keterangan</th></tr></thead>
         <tbody>
           <tr><td>Periode</td><td class="num">7 hari</td><td>Satu pengali berlaku untuk satu minggu game</td></tr>
@@ -239,12 +249,14 @@
           <tr><td>Hasil tetap</td><td colspan="2">Nomor minggu menjadi penentu angka acak, jadi minggu yang sama selalu memberi harga yang sama</td></tr>
         </tbody>
       </table>
+</div>
       <p>Panel kelola menampilkan tanda naik atau turun beserta persentase selisih dari harga
       normal. Catatan Pasar dari Mei memakai harga wajar hasil pengali mingguan ini untuk memberi
       saran harga.</p>
 
       <h2>Minyak goreng</h2>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Hal</th><th>Nilai</th></tr></thead>
         <tbody>
           <tr><td>Harga</td><td class="rp">18.000 per liter, bawaan <code>supply_item.gd</code> (skrip aturan satu botol minyak)</td></tr>
@@ -255,6 +267,7 @@
           <tr><td>Beli di</td><td>Bu Lala di Pasar, atau lewat Order Online VIP</td></tr>
         </tbody>
       </table>
+</div>
       <p>Wajan tidak bisa dipakai kalau minyak habis. Satu botol isi ulang menambah 10 kali
       masak. Angka 20 adalah titik awal pengisian bar minyak, bukan batas maksimum, jadi stok bisa
       melebihi 20 setelah kamu membeli. Data simpanan lama yang mencatat minyak 0 akan dibaca
@@ -269,6 +282,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=30"></script>
+<script src="../assets/js/app.js?v=31"></script>
 </body>
 </html>

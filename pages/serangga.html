@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Serangga · Warteg Simulator Wiki</title>
-<meta name="description" content="Panduan Tangkap Serangga di Warteg Simulator v0.3A: aturan 30 detik, 5 tangkapan (7 VIP), 25 jenis serangga dengan harga, bobot, musim, dan pola gerak.">
+<meta name="description" content="Panduan Tangkap Serangga di Warteg Simulator v0.3B: aturan 30 detik, 5 tangkapan (7 VIP), 25 jenis serangga dengan harga, bobot, musim, dan pola gerak.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Serangga · Warteg Simulator Wiki">
-<meta property="og:description" content="Panduan Tangkap Serangga di Warteg Simulator v0.3A: aturan 30 detik, 5 tangkapan (7 VIP), 25 jenis serangga dengan harga, bobot, musim, dan pola gerak.">
+<meta property="og:description" content="Panduan Tangkap Serangga di Warteg Simulator v0.3B: aturan 30 detik, 5 tangkapan (7 VIP), 25 jenis serangga dengan harga, bobot, musim, dan pola gerak.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/serangga.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=30">
+<link rel="stylesheet" href="../assets/css/style.css?v=31">
 </head>
 <body data-page="serangga">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -37,7 +37,7 @@
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>Serangga</h1>
-      <p class="lede">Tangkap serangga berlangsung di Puncak Gunung selama 30 detik. Data 0.3A
+      <p class="lede">Tangkap serangga berlangsung di Puncak Gunung selama 30 detik. Data 0.3B
       memuat <strong>25 jenis</strong> dengan pola gerak berbeda; wiki lama menyebut delapan
       jenis. Aturannya dan cara membaca gerak tiap serangga dicatat di bawah.</p>
 
@@ -69,16 +69,19 @@
       kolom di data serangga, jadi tidak ikut menyaring. Dari 25 jenis: <strong>8</strong> bisa
       muncul di semua musim, <strong>8</strong> khusus Musim Cerah, dan <strong>9</strong> khusus
       Musim Hujan. Jenis yang muncul diundi menurut bobotnya (peluang relatif).</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Syarat</th><th>Nilai 1</th><th>Nilai 2</th><th>Nilai 4</th><th>Semua</th></tr></thead>
         <tbody>
           <tr><td>Fase</td><td>Pagi</td><td>Siang</td><td>Malam</td><td class="num">7</td></tr>
           <tr><td>Musim</td><td>Panas</td><td>Cerah</td><td>Hujan</td><td class="num">7</td></tr>
         </tbody>
       </table>
+</div>
 
       <h2>Tabel 25 serangga</h2>
-      <table class="price-table scroll-x">
+      <div class="table-wrap">
+<table class="price-table scroll-x">
         <thead><tr><th class="thumb-td"></th><th>Nama</th><th class="num">Harga Jual</th><th class="num">Bobot</th><th>Fase</th><th>Musim</th><th>Pola Gerak</th><th class="num">Kecepatan</th><th class="num">Ukuran</th></tr></thead>
         <tbody>
           <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/serangga-jangkrik.webp" alt="Jangkrik" width="44" height="44" loading="lazy"></td><td>Jangkrik</td><td class="rp">2.000</td><td class="num">26,0</td><td>Pagi + Malam</td><td>semua</td><td>Lompat jeda</td><td class="num">190,0</td><td class="num">0,9</td></tr>
@@ -108,6 +111,7 @@
           <tr><td class="thumb-td"><img class="thumb" src="../assets/img/game/serangga-kumbang-rusa.webp" alt="Kumbang Rusa" width="44" height="44" loading="lazy"></td><td>Kumbang Rusa</td><td class="rp">28.000</td><td class="num">1,0</td><td>Malam</td><td>Hujan</td><td>Merayap</td><td class="num">60,0</td><td class="num">1,5</td></tr>
         </tbody>
       </table>
+</div>
 
       <div class="callout"><b>Kumbang Badak:</b> tidak muncul dalam kemunculan biasa. Ada peluang
       <strong>20%</strong> per sesi, atau <strong>30%</strong> kalau memakai Syal Rajutan Laras.
@@ -124,7 +128,8 @@
       <h2>Cara menjaring tiap pola</h2>
       <p>Pola yang melompat-lompat dan yang melesat hanya bisa dijaring <strong>saat diam</strong>.
       Selama badannya melayang di udara, jaring tidak mengenainya.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Pola</th><th>Patokan angkanya</th><th>Cara menjaring</th></tr></thead>
         <tbody>
           <tr><td>Lompat</td><td class="num">lompatan 120-200 px, durasi 0,36 detik, diam 0,7-1,5 detik</td><td>Tunggu sampai mendarat, lalu tap sedikit di depan titik pendaratannya. Saat panik, jeda diamnya dipangkas setengah.</td></tr>
@@ -136,6 +141,7 @@
           <tr><td>Kedip</td><td class="num">hanya bisa dijaring saat nyala &gt; 0,55</td><td>Kunang-kunang tembus jaring saat ekornya redup. Sabar, tap tepat ketika badannya terang.</td></tr>
         </tbody>
       </table>
+</div>
       <div class="callout warn"><b>Jangan asal tap:</b> setiap jaring meleset mengusir semua serangga
       dalam radius 190 px dan mempercepat mereka 2× selama 0,9 detik. Di area padat, satu tap gegabah
       bisa mengosongkan layar.</div>
@@ -149,6 +155,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=30"></script>
+<script src="../assets/js/app.js?v=31"></script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Belanja &amp; Inventory · Warteg Simulator Wiki</title>
-<meta name="description" content="Tempat belanja di Warteg Simulator v0.3A: jam buka pedagang, bahan pasar, Toko Ternak Mas Agus dan Toko Bibit Bu Yuli, perabot dengan diskon 15%, Warteg Level 2, pakaian Butik Cantika, hadiah, dan vitamin.">
+<meta name="description" content="Tempat belanja di Warteg Simulator v0.3B: jam buka pedagang, bahan pasar, Toko Ternak Mas Agus dan Toko Bibit Bu Yuli, perabot dengan diskon 15%, Warteg Level 2, pakaian Butik Cantika, hadiah, dan vitamin.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Belanja &amp; Inventory · Warteg Simulator Wiki">
-<meta property="og:description" content="Tempat belanja di Warteg Simulator v0.3A: jam buka pedagang, bahan pasar, Toko Ternak Mas Agus dan Toko Bibit Bu Yuli, perabot dengan diskon 15%, Warteg Level 2, pakaian Butik Cantika, hadiah, dan vitamin.">
+<meta property="og:description" content="Tempat belanja di Warteg Simulator v0.3B: jam buka pedagang, bahan pasar, Toko Ternak Mas Agus dan Toko Bibit Bu Yuli, perabot dengan diskon 15%, Warteg Level 2, pakaian Butik Cantika, hadiah, dan vitamin.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/belanja-inventory.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=30">
+<link rel="stylesheet" href="../assets/css/style.css?v=31">
 </head>
 <body data-page="belanja-inventory">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -47,7 +47,8 @@
       "Tutup" atau "Segera hadir". Data kafe dan toko hadiah ikut dipulihkan, tetapi node kasirnya hanya
       memakai pemicu jarak (<code>MapDoor</code>) tanpa aturan jam. Karena itu jam buka yang tidak
       ada sumbernya tidak dicantumkan di sini.</p>
-      <table class="price-table scroll-x">
+      <div class="table-wrap">
+<table class="price-table scroll-x">
         <thead><tr><th>Tempat</th><th>Penjaga</th><th>Buka</th></tr></thead>
         <tbody>
           <tr><td>Pasar</td><td>Bu Lala</td><td>Pagi &amp; Siang, libur Senin</td></tr>
@@ -64,6 +65,7 @@
           <tr><td>Warungmu sendiri</td><td>Kamu</td><td>Siang &amp; Malam, sesuai jatah action (tindakan)</td></tr>
         </tbody>
       </table>
+</div>
       <p>Rincian hewan, pakan, dan breeding ada di <a href="ternak.html">Ternak &amp; Breeding</a>,
       bibit dan alat kebun di <a href="ladang.html">Ladang &amp; Kebun</a>, sedangkan katalog lengkap
       kedua toko baru ada di <a href="toko-ternak-bibit.html">Toko Ternak &amp; Bibit</a>.</p>
@@ -79,7 +81,8 @@
       ratusan terdekat, termasuk untuk pesanan online. Modal dasar berasal dari
       <code>menu.tres</code> yang berhasil dipulihkan, misalnya Beras Rp 2.000, Ayam potong
       Rp 6.000, dan Cabai merah Rp 500. Enam menu tanpa nilai modal memakai bawaan Rp 1.500.</p>
-      <table class="price-table scroll-x">
+      <div class="table-wrap">
+<table class="price-table scroll-x">
         <thead><tr><th>Bahan</th><th>Dijual di</th><th>Dipakai untuk</th></tr></thead>
         <tbody>
           <tr><td>Beras</td><td>Bu Lala</td><td>Nasi</td></tr>
@@ -103,6 +106,7 @@
           <tr><td>Minyak goreng</td><td>Bu Lala</td><td>10 kali masak per botol</td></tr>
         </tbody>
       </table>
+</div>
       <div class="callout"><b>Kalau muncul pesan bahan habis:</b> cek stok menu yang disebut.
       Beli <strong>Orek Tempe</strong> dari Bu Lala, bukan tempe mentah terpisah. Satu porsi yang
       dibeli langsung masuk stok. Orek tidak perlu digoreng, jadi siap dipasang di nampan.</div>
@@ -110,7 +114,8 @@
       <h2>Bahan minuman</h2>
       <p>Setelah Warteg Level 2 selesai, Bu Lala juga menjual tujuh bahan ini. Satu gelas
       memakai 300 ml, jadi isi kemasan di bawah menentukan berapa gelas yang bisa kamu buat.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Bahan</th><th class="num">Harga</th><th class="num">Isi</th></tr></thead>
         <tbody>
           <tr><td>Teh</td><td class="rp">8.000</td><td>2.000 ml</td></tr>
@@ -122,6 +127,7 @@
           <tr><td>Es Batu</td><td class="rp">8.000</td><td>80 kubus</td></tr>
         </tbody>
       </table>
+</div>
 
       <h2>Perabot &amp; alat dari Mei</h2>
       <div class="callout"><b>Diskon pembuka:</b> semua perabot diskon <strong>15%</strong> selama
@@ -129,7 +135,8 @@
       Sisa hari penawarannya ditampilkan di toko.</div>
       <p>Daftar harga normal diambil dari <code>perabot_list.tres</code> yang berhasil dipulihkan.
       Harga unit berikutnya naik sesuai jumlah perabot yang sudah kamu punya.</p>
-      <table class="price-table scroll-x">
+      <div class="table-wrap">
+<table class="price-table scroll-x">
         <thead><tr><th>Perabot</th><th class="num">Harga normal</th><th class="num">Awal</th><th class="num">Maks</th><th>Fungsi</th></tr></thead>
         <tbody>
           <tr><td>Nampan Stainless</td><td class="rp">30.000, 35.000, 40.000, 50.000, 60.000, 65.000, 70.000, 75.000, 80.000, 85.000, 90.000, 95.000, 100.000, 105.000, 110.000, 115.000, 120.000, 125.000, 130.000, 135.000, 140.000</td><td class="num">3</td><td class="num">24</td><td>Maksimal 8 tanpa Etalase Tambahan; +8 per etalase</td></tr>
@@ -147,6 +154,7 @@
           <tr><td>Dispenser Takar Otomatis</td><td class="rp">250.000</td><td class="num">0</td><td class="num">1</td><td>Setelah Level 2, kondisi awalnya mati</td></tr>
         </tbody>
       </table>
+</div>
       <p>Nilai Awal dan Maks hanya tersimpan di berkas data untuk Nampan dan Penggorengan. Perabot
       lain memakai bawaan <code>PerabotItem</code> (aturan dasar perabot), yaitu 0 dan 1. Kolom
       Fungsi diringkas dari deskripsi di berkas itu.</p>
@@ -155,7 +163,8 @@
       langsung masuk perabot warung saat dibayar. Order Online Mei hanya menerima QRIS.</p>
 
       <h2>Warteg Level 2</h2>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Hal</th><th>Nilai</th></tr></thead>
         <tbody>
           <tr><td>Harga</td><td class="rp">2.500.000</td></tr>
@@ -165,12 +174,14 @@
           <tr><td>Paket dari Bu Lala</td><td>Es batu, kopi, teh, susu, gula, gula aren, jeruk</td></tr>
         </tbody>
       </table>
+</div>
 
       <h2>Pakaian dari Butik Cantika</h2>
       <p>Butik di Jalan Serba Ada buka di semua fase. Pakaian diganti lewat Lemari di Kamar, dan
       pemain VIP bisa mengatur jadwal pakaian per hari. Pengaturan akun dan pakaian VIP ada di
       <a href="akun-cloud.html">Akun, Cloud &amp; Login</a>.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Kategori</th><th>Harga</th><th>Daftar</th></tr></thead>
         <tbody>
           <tr><td>Standar</td><td class="rp">100.000, 150.000, 300.000</td><td>Celemek + Cardigan/Kemeja Hoodie. Cewek 5 set. Cowok 4 set.</td></tr>
@@ -180,6 +191,7 @@
           <tr><td>Special Launch Edition</td><td class="rp">paket terpisah</td><td>Cowok dan cewek, dibuka lewat Special Launch Kit</td></tr>
         </tbody>
       </table>
+</div>
       <ul>
         <li>Hanya pakaian sesuai gender pemain yang muncul di Lemari.</li>
         <li>Kalau pakaian aktif tidak valid atau masih terkunci, game kembali ke pakaian bawaan.</li>
@@ -197,7 +209,8 @@
       <span class="chip bad">−2</span>. Sebagian warga memakai +10/+2/−3, kado murah yang disukai
       tetap +5, dan ulang tahun menggandakan poin. Angka lengkapnya ada di
       <a href="relasi-hadiah.html">Relasi &amp; Kado</a>.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Hadiah</th><th class="num">Harga</th><th>Hadiah</th><th class="num">Harga</th></tr></thead>
         <tbody>
           <tr><td>Gantungan Kunci Lucu</td><td class="rp">10.000</td><td>Buku Catatan Cantik</td><td class="rp">15.000</td></tr>
@@ -212,6 +225,7 @@
           <tr><td>Termos Stainless</td><td class="rp">75.000</td><td>Kotak Musik</td><td class="rp">80.000</td></tr>
         </tbody>
       </table>
+</div>
       <p>Selera tiap warga tercatat di data hadiah dan data NPC. Detailnya ada di
       <a href="relasi-hadiah.html">Relasi &amp; Kado</a>.</p>
 
@@ -219,13 +233,15 @@
       <p>Pak Joko di Toko Bangunan Jaya Abadi, Jalan Serba Ada, menjual dua gerobak dan
       mengabarkannya lewat SMS. Proyek lain seperti kandang, perahu, dan upgrade kandang ada di
       <a href="toko-ternak-bibit.html">Toko Ternak &amp; Bibit</a>.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Gerobak</th><th class="num">Harga</th><th>Syarat dan aturan</th></tr></thead>
         <tbody>
           <tr><td>Gerobak Kopi</td><td class="rp">1.500.000</td><td>Dijual setelah Warteg Level 2 selesai, stoknya hanya satu. Taruh dari Tas di luar ruangan, bukan di depan warteg atau Lapangan.</td></tr>
           <tr><td>Gerobak Ikan</td><td class="rp">500.000</td><td>Dijual sejak awal, stoknya hanya satu, hanya bisa ditaruh di Pasar atau Dermaga. Ikan diambil dari tasmu dan harganya bisa diatur sendiri.</td></tr>
         </tbody>
       </table>
+</div>
       <p>Harga ikan di gerobak dibulatkan kelipatan Rp 500, paling rendah Rp 1.000, dan paling
       tinggi empat kali harga wajar. Pelanggan memilih ikan, lalu kamu memotongnya sesuai
       pesanan.</p>
@@ -239,7 +255,7 @@
       menaruh furnitur dan kasur, lalu meniduri kasur untuk memulai hari baru. Di belakang rumah
       juga bisa dibangun peternakan dan ladang lewat Pak Joko, rinciannya di
       <a href="ternak.html">Ternak &amp; Breeding</a> dan <a href="ladang.html">Ladang &amp; Kebun</a>.</p>
-      <p>Versi 0.3A mencatat <strong>61 furnitur</strong> di <code>furnitur.tres</code>, terbagi
+      <p>Versi 0.3B mencatat <strong>61 furnitur</strong> di <code>furnitur.tres</code>, terbagi
       menjadi 7 item kamar, 16 tamu, 9 dapur, 9 dekorasi, dan 20 dinding. Ada
       <strong>8 tema ruang</strong> yang bisa diganti dengan biaya Rp 1.000.000 per ganti:
       Peach Hangat (bawaan), Gading &amp; Kayu, Hijau Sage, Biru Langit, Rose &amp; Marmer,
@@ -252,17 +268,26 @@
         <li><figure><img src="../assets/img/game/kasur.webp" alt="Kasur" width="240" height="180" loading="lazy"><figcaption>Kasur<span class="sub">tempat tidur</span></figcaption></figure></li>
       </ul>
 
+      <h2>Item 0.3B di inventory</h2>
+      <ul>
+        <li><strong>Pelindung Tanaman</strong> dipasang per petak di ladang agar tidak layu saat ganti musim, ditampilkan sebagai Perlengkapan ladang.</li>
+        <li><strong>Kartu Ganti Nama Ternak</strong> Rp 10.000, tombol <em>Gunakan</em> membuka panel ganti nama satu hewan; versi besar hasil ternak dihitung saat menjual atau menyerahkan quest.</li>
+        <li>Harga jual langsung hasil ternak dan kebun di panel inventory mengikuti <code>GerobakSayur.jual_langsung</code>, dan detail bibit menampilkan musim serta lama tumbuh.</li>
+      </ul>
+
       <h2>Vitamin dari Puskesmas</h2>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Hal</th><th>Nilai</th></tr></thead>
         <tbody>
           <tr><td>Harga</td><td class="rp">35.000</td></tr>
           <tr><td>Efek</td><td>Memulihkan <span class="chip good">1 action</span> di fase berjalan</td></tr>
           <tr><td>Syarat pakai</td><td>Action tersisa lebih sedikit dari jatah fase. Kalau energi masih penuh atau warung masih buka, vitamin tidak bisa dipakai</td></tr>
-          <tr><td>Batas harian</td><td>Maksimal 3 kali sehari</td></tr>
+          <tr><td>Batas harian</td><td>Maksimal 2 kali sehari, VIP 3 kali (<code>Vitamin.MAKS_BIASA</code> / <code>MAKS_VIP</code>)</td></tr>
           <tr><td>Syarat beli</td><td>Dokter Tirto harus berada di dalam Puskesmas</td></tr>
         </tbody>
       </table>
+</div>
       <p>Vitamin berguna saat jatah action (tindakan per fase) habis padahal masih ada pesanan
       atau antrean. Pemain VIP punya 3 action per fase, jadi lebih jarang membutuhkannya.</p>
     </div>
@@ -275,6 +300,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=30"></script>
+<script src="../assets/js/app.js?v=31"></script>
 </body>
 </html>

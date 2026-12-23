@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Akun, Cloud &amp; Hadiah Harian · Warteg Simulator Wiki</title>
-<meta name="description" content="Panduan akun Warteg Simulator 0.3A: cloud save 5 slot, backup otomatis tiap 7 hari, hadiah login harian, ganti nama 12 karakter, 11 outfit premium Rp 5.000 (iOS Rp 9.000), dan jadwal outfit VIP.">
+<meta name="description" content="Panduan akun Warteg Simulator 0.3B: cloud save 10 slot, backup otomatis tiap 7 hari, hadiah login harian, ganti nama 12 karakter, 20 outfit premium Rp 5.000 (iOS Rp 9.000), dan jadwal outfit VIP.">
 <link rel="icon" href="../assets/img/icon.png">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warteg Simulator Wiki">
 <meta property="og:title" content="Akun, Cloud &amp; Hadiah Harian · Warteg Simulator Wiki">
-<meta property="og:description" content="Panduan akun Warteg Simulator 0.3A: cloud save 5 slot, backup otomatis tiap 7 hari, hadiah login harian, ganti nama 12 karakter, 11 outfit premium Rp 5.000 (iOS Rp 9.000), dan jadwal outfit VIP.">
+<meta property="og:description" content="Panduan akun Warteg Simulator 0.3B: cloud save 10 slot, backup otomatis tiap 7 hari, hadiah login harian, ganti nama 12 karakter, 20 outfit premium Rp 5.000 (iOS Rp 9.000), dan jadwal outfit VIP.">
 <meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/akun-cloud.html">
 <meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=30">
+<link rel="stylesheet" href="../assets/css/style.css?v=31">
 </head>
 <body data-page="akun-cloud">
 <a class="skip-link" href="#konten">Langsung ke konten</a>
@@ -37,22 +37,24 @@
     <div id="crumb-root"></div>
     <div class="article-card">
       <h1>Akun, Cloud &amp; Hadiah Harian</h1>
-      <p class="lede">Simpananmu bisa dicadangkan ke cloud, dibagi ke 5 slot, dan dipulihkan di
+      <p class="lede">Simpananmu bisa dicadangkan ke cloud, dibagi ke 10 slot, dan dipulihkan di
       perangkat lain. Di luar itu ada hadiah login harian, pengaturan nama, serta pakaian
-      premium dan jadwal outfit khusus VIP. Semua angka di halaman ini mengikuti skrip 0.3A.</p>
+      premium dan jadwal outfit khusus VIP. Semua angka di halaman ini mengikuti skrip 0.3B.</p>
 
-      <h2>5 slot save dan cadangan cloud</h2>
-      <table class="price-table">
+      <h2>10 slot save dan cadangan cloud</h2>
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Hal</th><th>Nilai</th><th>Keterangan</th></tr></thead>
         <tbody>
-          <tr><td>Jumlah slot</td><td>5 slot</td><td>Slot 1 sampai 5, masing-masing satu berkas save terpisah</td></tr>
+          <tr><td>Jumlah slot</td><td>10 slot</td><td>Slot 1 sampai 10 (<code>SaveGame.SLOT_JUMLAH</code>), masing-masing satu berkas save terpisah</td></tr>
           <tr><td>Layanan cloud</td><td colspan="2">Google Play Games di Android, iCloud di iOS, atau Firebase. Tiap perangkat memilih backend yang tersedia; layanan yang tidak tersedia ditandai <em>Layanan cloud tidak tersedia</em></td></tr>
           <tr><td>Isi cadangan</td><td colspan="2">Berkas save utuh. Sebelum diunggah, game mencatat ringkasan: hari, musim, fase, uang tunai, nama, perangkat, dan versi</td></tr>
         </tbody>
       </table>
+</div>
       <p>Cadangan dan pemulihan dilakukan per slot, bukan sekaligus. Menu <strong>Backup save
       file</strong> mengunggah slot yang kamu pilih. Menu <strong>Sinkronkan Save File</strong>
-      membandingkan kelima slot lebih dulu, lalu menunjukkan slot mana yang sudah sama, mana yang
+      membandingkan kesepuluh slot lebih dulu, lalu menunjukkan slot mana yang sudah sama, mana yang
       perlu diunggah, dan mana yang bertabrakan.</p>
 
       <h2>Kapan cloud menimpa perangkat</h2>
@@ -64,34 +66,40 @@
         <li><strong>Beda perangkat dan isinya berbeda</strong>: dianggap konflik. Tidak ada yang otomatis ditimpa; kamu harus memilih manual. Kalau ingin menimpa cloud dengan save perangkat, konfirmasinya menyebut kedua ringkasan agar tidak salah pilih.</li>
         <li><strong>Slot yang sedang dimainkan</strong> tidak bisa diunduh. Keluar ke layar judul dulu, lalu pulihkan dari sana.</li>
         <li><strong>Data cloud rusak</strong>: unduhan dibatalkan dan save lokal tidak diubah. Pesannya <em>Data cloud rusak, save lokal tidak diubah.</em></li>
+        <li><strong>Menautkan akun Google di 0.3B</strong> (<code>CloudAlur.sesudah_tautkan</code>): kalau HP ini sudah punya save lokal, game memilih pesan <em>Akun Google Tertaut</em> dan tidak menimpa apa pun. Buka Pengaturan &gt; Simpan &amp; Muat, lalu pilih <strong>Sinkronkan save file</strong> kalau mau mengambil save dari akun Google. Kalau belum ada save lokal, penautan langsung menjalankan sinkronisasi.</li>
       </ul>
       <div class="callout"><b>Belum ada simpanan cloud?</b> Pesannya <em>Belum ada save di cloud</em>
       (Android) atau <em>Belum ada save di iCloud</em>. Lakukan backup lebih dulu dari perangkat
       lama. Kalau baru saja backup, tunggu beberapa menit sebelum mencoba di perangkat lain.</div>
 
       <h2>Backup otomatis</h2>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Aturan</th><th class="num">Nilai</th><th>Penjelasan</th></tr></thead>
         <tbody>
-          <tr><td>Jeda antar backup</td><td class="num">7 hari</td><td>Dihitung dari hari game. Jam tidak dipakai</td></tr>
+          <tr><td>Jeda antar backup</td><td class="num">7 hari</td><td>Dihitung dari hari game. Jam tidak dipakai (<code>CloudOtomatis.SELANG</code>); setelah akun Google tertaut, jedanya <strong>3 hari</strong> (<code>SELANG_GOOGLE</code>)</td></tr>
           <tr><td>Jeda setelah gagal</td><td class="num">3 hari</td><td>Kalau backup sebelumnya gagal, game mencoba lagi paling cepat 3 hari kemudian</td></tr>
           <tr><td>Pemicu</td><td colspan="2">Setelah bangun tidur dan saat pengecekan berkala. Ada jeda 2 detik setelah simpan agar berkas tidak setengah tertulis</td></tr>
           <tr><td>Dilewati</td><td colspan="2">Kalau cloud lebih baru atau slot berstatus konflik, backup otomatis tidak menimpa apa pun</td></tr>
         </tbody>
       </table>
+</div>
       <p>Pesan hasilnya berbentuk <em>Backup otomatis hari 14: ...</em>. Kalau kamu belum pernah
-      menyambungkan layanan cloud, backup otomatis tidak berjalan.</p>
+      menyambungkan layanan cloud, backup otomatis tidak berjalan. Setiap selesai menulis cadangan,
+      game memakai <code>HakBeli.pakai(v[\"beli\"])</code> agar pembelian yang tersimpan di save tetap sah.</p>
 
       <h2>Hadiah login harian</h2>
       <p>Panel hadiah berjudul <strong>BANTUAN UMKM</strong> dengan subjudul <strong>Program
       Dana Bantuan Usaha Warteg Rakyat</strong>. Hadiahnya berulang dalam siklus 5 hari dan
       hanya untuk pemain non-VIP.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Hari ke</th><th class="num">1</th><th class="num">2</th><th class="num">3</th><th class="num">4</th><th class="num">5</th></tr></thead>
         <tbody>
           <tr><td>Uang tunai</td><td class="rp">10.000</td><td class="rp">20.000</td><td class="rp">30.000</td><td class="rp">50.000</td><td class="rp">100.000</td></tr>
         </tbody>
       </table>
+</div>
       <ul>
         <li>Satu klaim per hari game. Uang masuk ke dompet tunai.</li>
         <li>Kalau satu hari terlewat, hitungan kembali ke hari 1. Siklus juga diulang dari hari 1 setelah hari ke-5 diklaim.</li>
@@ -100,7 +108,8 @@
       <h3>Hadiah VIP</h3>
       <p>Pemain VIP mendapat paket bahan warung tiap hari dalam siklus yang sama, ditambah satu
       baju khusus di hari ke-2.</p>
-      <table class="price-table">
+      <div class="table-wrap">
+<table class="price-table">
         <thead><tr><th>Hari ke</th><th>Paket bahan</th><th class="num">Jumlah</th></tr></thead>
         <tbody>
           <tr><td>1</td><td>Nasi</td><td class="num">5</td></tr>
@@ -110,6 +119,7 @@
           <tr><td>5</td><td>Lalapan</td><td class="num">5</td></tr>
         </tbody>
       </table>
+</div>
       <p>Baju hari ke-2 hanya diberikan sekali. Kalau pakaiannya sudah kamu punya, hadiah
       diganti paket bahan. Hadiah VIP yang belum sempat diambil masih bisa diklaim sampai
       siklus berganti. Siklus direset setelah 5 kotak selesai atau kalau satu hari terlewat.</p>
@@ -123,21 +133,29 @@
       </ul>
 
       <h2>Outfit premium</h2>
-      <p>Selain pakaian yang dibeli dengan uang game, ada 11 set pakaian premium yang dibayar
+      <p>Selain pakaian yang dibeli dengan uang game, ada 20 set pakaian premium yang dibayar
       dengan uang asli lewat pembelian dalam aplikasi: <strong>Rp 5.000</strong> per set di
       Android, dan <strong>Rp 9.000</strong> di iOS. Pembelian tercatat di perangkat, dan bisa
       dipulihkan atau disinkronkan ulang lewat tombolnya kalau ganti perangkat.</p>
-      <table class="price-table">
-        <thead><tr><th>Cowok (5 set)</th><th>Cewek (6 set)</th></tr></thead>
+      <div class="table-wrap">
+<table class="price-table">
+        <thead><tr><th>Cowok (8 set)</th><th>Cewek (12 set)</th></tr></thead>
         <tbody>
           <tr><td>Jaket Petualang</td><td>Gaun Pelayan Klasik</td></tr>
           <tr><td>Setelan Butler</td><td>Cardigan Lavender</td></tr>
           <tr><td>Kemeja Putih Santai</td><td>Overall Bunga</td></tr>
           <tr><td>Flanel Anak Band</td><td>Baret Beruang</td></tr>
           <tr><td>Gaya Liburan</td><td>Hoodie Kuping Kucing</td></tr>
-          <tr><td>-</td><td>Hijab Mawar Pita</td></tr>
+          <tr><td>Blazer Camel</td><td>Hijab Mawar Pita</td></tr>
+          <tr><td>Jaket Varsity</td><td>Kebaya Sakura</td></tr>
+          <tr><td>Kemeja Daun Santai</td><td>Pelaut Mint</td></tr>
+          <tr><td>-</td><td>Dress Bunga Coral</td></tr>
+          <tr><td>-</td><td>Tweed Korea</td></tr>
+          <tr><td>-</td><td>Gaun Satin Marun</td></tr>
+          <tr><td>-</td><td>Jaket Kulit Street</td></tr>
         </tbody>
       </table>
+</div>
       <p>Daftar ini termasuk yang tampil di panel toko pakaian. Daftar lengkap IAP lain, Kartu
       Mitra Mei, dan manfaat VIP ada di <a href="vip-iplan.html">VIP &amp; IAP</a>.</p>
 
@@ -158,6 +176,6 @@
   <span><b>Unofficial Wiki</b></span>
   <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
 </footer>
-<script src="../assets/js/app.js?v=30"></script>
+<script src="../assets/js/app.js?v=31"></script>
 </body>
 </html>

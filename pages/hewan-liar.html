@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hewan Liar · Warteg Simulator Wiki</title>
+<meta name="description" content="Hewan liar di Warteg Simulator 0.3B: 4 jenis (Kucing Hitam Putih, Kucing Krem, Anjing Belang Cokelat, Anjing Kuning), peta kemunculan, pola harian, perilaku, suara, dan reaksi saat disapa.">
+<link rel="icon" href="../assets/img/icon.png">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Warteg Wiki">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Warteg Simulator Wiki">
+<meta property="og:title" content="Hewan Liar · Warteg Simulator Wiki">
+<meta property="og:description" content="Hewan liar di Warteg Simulator 0.3B: 4 jenis (Kucing Hitam Putih, Kucing Krem, Anjing Belang Cokelat, Anjing Kuning), peta kemunculan, pola harian, perilaku, suara, dan reaksi saat disapa.">
+<meta property="og:url" content="https://irsemoticon9.github.io/warteg-simulator-wiki/pages/hewan-liar.html">
+<meta property="og:image" content="https://irsemoticon9.github.io/warteg-simulator-wiki/assets/img/og-banner.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Warteg Simulator Wiki">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f7f3e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f140f" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=31">
+</head>
+<body data-page="hewan-liar">
+<a class="skip-link" href="#konten">Langsung ke konten</a>
+<div id="shell-root"></div>
+
+<main class="wrap with-toc" id="konten">
+  <article class="article">
+    <div id="crumb-root"></div>
+    <div class="article-card">
+      <h1>Hewan Liar</h1>
+      <p class="lede">Sejak 0.3B ada empat hewan liar yang muncul di peta kota: dua kucing dan
+      dua anjing. Hewan ini bukan peliharaan dan tidak bisa ditangkap. Kamu hanya bisa
+      menyapa, mendengar suaranya, lalu membaca reaksinya.</p>
+
+      <h2>Daftar jenis dan peta kemunculan</h2>
+      <p>Ada empat jenis hewan liar. Dua kucing muncul di taman, jalan, pasar, sekolah, dan
+      sekitar gereja. Dua anjing lebih sering terlihat di pantai, lapangan, dermaga, dan jalur
+      gunung. Tiap jenis punya daftar peta sendiri; peta yang tidak tercantum tidak akan
+      memunculkan jenis itu.</p>
+      <div class="table-wrap">
+<table class="price-table">
+        <thead><tr><th>Jenis</th><th>Peta kemunculan</th><th>Suara</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Kucing Hitam Putih</td>
+            <td>Taman, Jalan 1, Pasar, Sekolah, Gereja &amp; Adopsi, Jalan 2</td>
+            <td>meong 1 sampai 3</td>
+          </tr>
+          <tr>
+            <td>Kucing Krem</td>
+            <td>Taman, Lapangan, Jalan 2, Pasar, Gereja &amp; Adopsi, Jalan 1</td>
+            <td>meong 1 sampai 3</td>
+          </tr>
+          <tr>
+            <td>Anjing Belang Cokelat</td>
+            <td>Gereja &amp; Adopsi, Pantai, Lapangan, Jalan Serba Ada, Taman</td>
+            <td>guk 1 sampai 3</td>
+          </tr>
+          <tr>
+            <td>Anjing Kuning</td>
+            <td>Pantai, Kaki Gunung, Puncak Gunung, Dermaga, Gereja &amp; Adopsi, Jalan 2, Pasar</td>
+            <td>guk 1 sampai 3</td>
+          </tr>
+        </tbody>
+      </table>
+</div>
+      <p>Tiap peta punya bobot kemunculan sendiri, jadi ada jenis yang lebih sering muncul di
+      suatu tempat. Peta yang tidak ada di daftar tidak akan memunculkan jenis itu.</p>
+
+      <h2>Kapan dan di mana muncul</h2>
+      <p>Kemunculan hewan liar diundi per hari dan per fase waktu. Hari dan fase yang sama
+      selalu memberi jenis dan peta yang sama, termasuk setelah memuat ulang simpanan. Jadi
+      selama hari dan fase tidak berubah, hewan yang kamu temui tidak berganti.</p>
+      <ul>
+        <li>Setiap jenis yang petanya kena undian muncul satu ekor. Kalau beberapa jenis dapat
+        peta yang sama, mereka bisa muncul bersamaan.</li>
+        <li>Daftar hewan disusun ulang saat peta, hari, atau fase berganti. Selama pemain
+        sedang sibuk atau ada adegan berjalan, daftar tidak diperbarui.</li>
+        <li>Posisi awal dipilih acak di petak yang bisa dilewati, minimal 220 piksel dari
+        pemain dan 140 piksel dari pintu peta. Kalau tidak ada titik yang cocok, jenis itu
+        batal muncul.</li>
+      </ul>
+      <h3>Bonus dekat Wulan</h3>
+      <p>Ada peluang khusus saat Wulan sedang berada di Gereja &amp; Adopsi.
+      Sebelum undian peta biasa, permainan mengecek posisi Wulan. Kalau peluang khususnya
+      kena, hewan langsung muncul di peta Wulan dan tidak memakai undian peta biasa.</p>
+
+      <h2>Perilaku di peta</h2>
+      <p>Tiap hewan liar berpindah di antara empat keadaan: diam, jalan, duduk, dan tidur.
+      Setelah diam beberapa saat, permainan mengundi perilaku berikutnya:</p>
+      <ul>
+        <li><strong>Tidur</strong>, bertahan 8 sampai 20 detik. Hewan yang sedang tidur
+        langsung bangun kalau kamu mendekat lebih dari 150 piksel.</li>
+        <li><strong>Duduk</strong>, bertahan 4 sampai 10 detik. Duduk dan tidur punya gambar
+        tersendiri.</li>
+        <li><strong>Jalan</strong> ke titik acak 80 sampai 300 piksel di sekitar posisinya,
+        asal titik itu bisa dilewati. Kecepatan dan tinggi badannya mengikuti data jenis.</li>
+        <li>Kalau tidak dapat titik tujuan, ia kembali diam 1 sampai 3 detik.</li>
+      </ul>
+      <p>Animasi berdiri dan berjalan punya arah belakang, depan, dan samping. Saat disapa,
+      hewan menoleh ke arah pemain lalu melompat kecil 14 piksel.</p>
+
+      <h2>Menyapa hewan liar</h2>
+      <p>Dekati sampai masuk jangkauan interaksi, lalu tekan tombol interaksi. Label yang
+      muncul adalah nama tampilnya, misalnya "Kucing Hitam Putih". Saat disapa, hewan memilih
+      satu suara acak dan memainkannya dengan nada sedikit berubah, lalu menampilkan satu
+      kalimat narasi. Tiap jenis punya empat variasi reaksi, dan nama hewan mengisi tanda
+      <code>%s</code> di kalimat.</p>
+      <div class="table-wrap">
+<table class="price-table">
+        <thead><tr><th>Jenis</th><th>Contoh reaksi</th></tr></thead>
+        <tbody>
+          <tr><td>Kucing Hitam Putih</td><td>%s menggosokkan kepalanya ke kakimu, lalu duduk menjilat kaki.</td></tr>
+          <tr><td>Kucing Krem</td><td>%s mendengkur keras begitu kamu mengelus kepalanya.</td></tr>
+          <tr><td>Anjing Belang Cokelat</td><td>%s menyambutmu dengan ekor berkibas sampai pantatnya ikut goyang.</td></tr>
+          <tr><td>Anjing Kuning</td><td>%s menggonggong riang lalu berputar mengejar ekornya.</td></tr>
+        </tbody>
+      </table>
+</div>
+      <p>Menyapa hewan liar tidak memberi barang, uang, atau poin. Tidak ada tombol tangkap
+      atau jaring, dan hewan liar tidak masuk tas. Beberapa adegan khusus memakai model kucing
+      hitam putih sebagai pemeran, misalnya adegan kucing muncul di gereja atau roti muncul.
+      Itu bagian dari cerita, bukan kemunculan harian.</p>
+      <p>Untuk hewan yang benar-benar bisa dipelihara, lihat
+      <a href="peliharaan.html">Peliharaan</a>. Jadwal Wulan dan warga lain ada di
+      <a href="npc.html">NPC &amp; Pelanggan</a>.</p>
+    </div>
+  </article>
+
+  <aside><div class="toc-note" id="toc-root"></div></aside>
+</main>
+
+<footer class="footer wrap">
+  <span><b>Unofficial Wiki</b></span>
+  <span>Fan-made by <a href="https://www.threads.com/@irsemoticon_" target="_blank" rel="noopener">Irse Surya Bagaskara</a></span>
+</footer>
+<script src="../assets/js/app.js?v=31"></script>
+</body>
+</html>

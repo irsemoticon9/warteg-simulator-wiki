@@ -16,16 +16,17 @@
       { id: "index", href: "index.html", title: "Beranda", desc: "Peta lengkap wiki" }
     ]},
     { id: "quest", label: "Quest & Cerita", items: [
-      { id: "cerita-utama", href: "pages/cerita-utama.html", title: "Cerita & Cutscene", desc: "175 adegan khusus dan pemicunya", kw: "cutscene cerita alur adegan cerita utama cerita serangga cara menyelesaikan syarat hp bintang relasi agus yuli jaka ayam kabur bakar ikan tata rak bibit" },
+      { id: "cerita-utama", href: "pages/cerita-utama.html", title: "Cerita & Cutscene", desc: "175 adegan 0.3A dan pemicunya", kw: "cutscene cerita alur adegan cerita utama cerita serangga cara menyelesaikan syarat hp bintang relasi agus yuli jaka ayam kabur bakar ikan tata rak bibit" },
       { id: "quest-harian", href: "pages/quest-harian.html", title: "Quest Harian", desc: "Papan quest, hadiah, denda", kw: "quest papan batas waktu batal pesanan sms bungkus ikan serangga denda reputasi cara menyelesaikan langkah antar penerima" },
       { id: "event-kampung", href: "pages/event-kampung.html", title: "Event Kampung", desc: "6 acara, lomba, hadiah", kw: "agustusan 17an lomba kampung kerupuk balap karung cerdas cermat hadiah" }
     ]},
     { id: "karakter", label: "Karakter", items: [
-      { id: "npc", href: "pages/npc.html", title: "NPC & Pelanggan", desc: "18 warga, jadwal, peran", kw: "npc warga profil jadwal lokasi peta pelanggan kontak hp bang jaka mas agus bu yuli pindah jadwal" },
+      { id: "npc", href: "pages/npc.html", title: "NPC & Pelanggan", desc: "21 warga, jadwal, peran", kw: "npc warga profil jadwal lokasi peta pelanggan kontak hp bang jaka mas agus bu yuli pindah jadwal dimas wulan pendeta yohanes ulang tahun" },
       { id: "relasi-hadiah", href: "pages/relasi-hadiah.html", title: "Relasi & Kado", desc: "Poin, preferensi, ulang tahun", kw: "relasi poin kado hadiah toko pelangi selera suka tidak suka ulang tahun teman" },
-      { id: "romansa", href: "pages/romansa.html", title: "Romansa", desc: "6 jalur, tier dialog", kw: "romansa cinta rani dani tier dialog pacar" },
-      { id: "pacaran", href: "pages/pacaran.html", title: "Pacaran", desc: "Poin, Mawar, jalur romantis", kw: "pacaran pacar jadian ditolak putus hati pink mawar cokelat pahit romantis gender" },
-      { id: "sms", href: "pages/sms.html", title: "SMS & Balasan", desc: "18 pengirim, balasan chat", kw: "sms balasan pesan chat pengirim romantis sms romantis inbox mesin auto feeder kandang sapi toko bangunan jaya abadi" }
+      { id: "romansa", href: "pages/romansa.html", title: "Romansa", desc: "8 jalur, tingkat obrolan", kw: "romansa cinta rani dani laras putri bima tirto dimas wulan tier dialog pacar lamaran" },
+      { id: "pacaran", href: "pages/pacaran.html", title: "Pacaran", desc: "Poin, Mawar, jalur romantis", kw: "pacaran pacar jadian ditolak putus hati pink mawar cokelat pahit romantis gender nikah lamaran" },
+      { id: "pernikahan-rumah-tangga", href: "pages/pernikahan-rumah-tangga.html", title: "Pernikahan & Rumah Tangga", desc: "Lamaran, 8 calon, nafkah", kw: "nikah pernikahan rumah tangga lamaran cincin nikah hati ungu nafkah pasangan suami istri dimas wulan akad gereja hijab" },
+      { id: "sms", href: "pages/sms.html", title: "SMS & Balasan", desc: "20 pengirim, balasan chat", kw: "sms balasan pesan chat pengirim romantis sms romantis inbox mesin auto feeder kandang sapi toko bangunan jaya abadi dimas wulan" }
     ]},
     { id: "ekonomi", label: "Data & Ekonomi", items: [
       { id: "warteg-shop", href: "pages/warteg-shop.html", title: "Buka Warung", desc: "Loop inti: etalase, masak, layani", tag: "INTI", kw: "warung buka etalase masak goreng wajan layani pelanggan tutup shift nasi bungkus" },
@@ -39,18 +40,21 @@
       { id: "ternak", href: "pages/ternak.html", title: "Ternak & Breeding", desc: "Kandang, pakan, hati, anak", kw: "ternak peternakan kandang sapi ayam domba kambing breeding kawin susu telur wol pakan hati alat auto feeder collect" },
       { id: "ladang", href: "pages/ladang.html", title: "Ladang & Kebun", desc: "24 tanaman, 6 petak, sprinkler", kw: "ladang kebun tanam bibit panen petak musim layu siram cangkul sprinkler sayur buah" },
       { id: "toko-ternak-bibit", href: "pages/toko-ternak-bibit.html", title: "Toko Ternak & Bibit", desc: "Mas Agus, Bu Yuli, alat, Jaka", kw: "toko ternak bibit mas agus bu yuli pak joko bangunan perahu jaka memancing kerja gerobak kandang upgrade" },
-      { id: "akun-cloud", href: "pages/akun-cloud.html", title: "Akun, Cloud & Hadiah Harian", desc: "5 slot cloud, login, outfit", kw: "cloud save backup sinkron login harian hadiah profil ganti nama outfit jadwal vip slot" }
+      { id: "peliharaan", href: "pages/peliharaan.html", title: "Peliharaan", desc: "9 hewan, adopsi, teman peta", kw: "peliharaan hewan adopsi kucing anjing capybara ferret rakun adopsi hewan nama pilihan obrolan" },
+      { id: "gerobak-sayur", href: "pages/gerobak-sayur.html", title: "Gerobak Sayur", desc: "16 slot, harga, pegawai", kw: "gerobak sayur jualan sayur hasil kebun telur susu wol slot harga wajar pegawai shift" },
+      { id: "hewan-liar", href: "pages/hewan-liar.html", title: "Hewan Liar", desc: "4 jenis, peta, suara", kw: "hewan liar kucing anjing kucing hitam putih kucing krem anjing beagle anjing kampung suara jalan taman" },
+      { id: "akun-cloud", href: "pages/akun-cloud.html", title: "Akun, Cloud & Hadiah Harian", desc: "10 slot cloud, login, outfit", kw: "cloud save backup sinkron login harian hadiah profil ganti nama outfit jadwal vip slot" }
     ]},
     { id: "koleksi", label: "Koleksi & Mini-Game", items: [
       { id: "ikan-mancing", href: "pages/ikan-mancing.html", title: "Ikan & Mancing", desc: "DB ikan, syarat, umpan", kw: "mancing ikan pancing umpan dermaga joran reel" },
       { id: "serangga", href: "pages/serangga.html", title: "Serangga", desc: "25 jenis, pola gerak, harga", kw: "serangga jaring kupu kupu belalang capung tangkap" },
-      { id: "minigame", href: "pages/minigame.html", title: "Semua Mini-Game", desc: "18 konteks, 56 bantuan Mei", kw: "minigame kerupuk karung penalti cerdas cermat iqro hiragana kerja sampingan tata rak bibit tangkap anak ayam bakar ikan giring" }
+      { id: "minigame", href: "pages/minigame.html", title: "Semua Mini-Game", desc: "18 konteks, 57 bantuan Mei", kw: "minigame kerupuk karung penalti cerdas cermat iqro hiragana kerja sampingan tata rak bibit tangkap anak ayam bakar ikan giring" }
     ]},
     { id: "panduan", label: "Panduan", items: [
       { id: "vip-iplan", href: "pages/vip-iplan.html", title: "VIP, IAP & Iklan", desc: "Keuntungan VIP, kit, iklan", kw: "vip iap iklan special launch kit beli premium" },
       { id: "kalender-waktu", href: "pages/kalender-waktu.html", title: "Kalender & Waktu", desc: "Musim, fase, action, cuaca", kw: "kalender musim hari fase pagi siang malam action energi cuaca hujan panas cerah lewati rumah tidur kamar kasur" },
       { id: "tips-trik", href: "pages/tips-trik.html", title: "Tips & Trik", desc: "Strategi awal & efisiensi", kw: "tips trik strategi hemat cepat untung pemula" },
-      { id: "changelog", href: "pages/changelog.html", title: "Catatan Versi", desc: "Perubahan antar versi game", kw: "changelog catatan versi update pembaruan 0.3a 0.2f 0.2b 0.1c 0.1b 0.1a" }
+      { id: "changelog", href: "pages/changelog.html", title: "Catatan Versi", desc: "Perubahan antar versi game", kw: "changelog catatan versi update pembaruan 0.3b 0.2f 0.2b 0.1c 0.1b 0.1a" }
     ]}
   ];
 
@@ -79,9 +83,9 @@
       '<header class="masthead"><div class="wrap masthead-row">' +
       '<a class="brand" href="' + px + 'index.html">' +
       '<img src="' + px + 'assets/img/icon.png" alt="" width="40" height="40">' +
-      '<span><strong>Warteg Simulator</strong><small>UNOFFICIAL WIKI · 0.3A</small></span></a>' +
+      '<span><strong>Warteg Simulator</strong><small>UNOFFICIAL WIKI · 0.3B</small></span></a>' +
       '<div class="masthead-search">' + ICONS.search +
-      '<input id="search-input" type="search" placeholder="Cari panduan" aria-label="Cari panduan">' +
+      '<input id="search-input" type="search" placeholder="Cari panduan" aria-label="Cari panduan" autocomplete="off" spellcheck="false">' +
       '<div id="search-out"></div></div>' +
       '<button class="icon-btn" id="theme-btn" aria-label="Ganti tema terang/gelap">' + ICONS.sun + "</button>" +
       '<button class="icon-btn install-btn" id="install-btn" aria-label="Install wiki" hidden>' + ICONS.install + "</button>" +
@@ -181,7 +185,7 @@
       html += '<a href="#' + h.id + '">' + h.textContent + "</a>";
     });
     note.innerHTML = html + "</nav>" +
-      '<div class="rail-note"><b>Sumber:</b> dipanen langsung dari kode game v0.3A (decompile). Angka adalah nilai asli, bukan perkiraan.</div>';
+      '<div class="rail-note"><b>Sumber:</b> kode game v0.3B yang dibongkar dari APK. Angka di halaman ini nilai asli, bukan perkiraan.</div>';
     var links = note.querySelectorAll("nav a");
     var obs = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -289,12 +293,15 @@
     var tables = document.querySelectorAll(".price-table");
     for (var i = 0; i < tables.length; i++) {
       (function (t) {
-        var wrap = document.createElement("div");
-        wrap.className = "table-wrap";
-        t.parentNode.insertBefore(wrap, t);
-        wrap.appendChild(t);
+        var wrap = t.parentNode;
+        if (!wrap || !wrap.classList || !wrap.classList.contains("table-wrap")) {
+          wrap = document.createElement("div");
+          wrap.className = "table-wrap";
+          t.parentNode.insertBefore(wrap, t);
+          wrap.appendChild(t);
+        }
         function sync() {
-          var scroll = t.scrollWidth > t.clientWidth + 1;
+          var scroll = wrap.scrollWidth > wrap.clientWidth + 1;
           wrap.classList.toggle("is-scroll", scroll);
           if (scroll) {
             t.setAttribute("tabindex", "0");
@@ -308,6 +315,7 @@
         }
         sync();
         window.addEventListener("resize", sync);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(sync);
       })(tables[i]);
     }
   }
